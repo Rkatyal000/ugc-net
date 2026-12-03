@@ -88,10 +88,11 @@ def parse(path, sections, n):
 
 p1 = parse(sys.argv[1], P1_SECTIONS, 50)
 p2 = parse(sys.argv[2], P2_SECTIONS, 100)
+MOCK = "Fresh Full Practice Mock"
 data = {
-    "paper1": {"id": "paper1", "title": "Paper I", "subtitle": "General Paper on Teaching & Research Aptitude",
+    "paper1": {"id": "paper1", "mock": MOCK, "title": "Paper I", "subtitle": "General Paper on Teaching & Research Aptitude",
                "minutes": 60, "marksPerQ": 2, "questions": p1},
-    "paper2": {"id": "paper2", "title": "Paper II", "subtitle": "Code 90 — Political Science incl. International Relations",
+    "paper2": {"id": "paper2", "mock": MOCK, "title": "Paper II", "subtitle": "Code 90 — Political Science incl. International Relations",
                "minutes": 120, "marksPerQ": 2, "questions": p2},
 }
 with open(sys.argv[3], "w") as f:

@@ -2,6 +2,7 @@
 window.PAPERS = {
  "paper1": {
   "id": "paper1",
+  "mock": "Fresh Full Practice Mock",
   "title": "Paper I",
   "subtitle": "General Paper on Teaching & Research Aptitude",
   "minutes": 60,
@@ -661,6 +662,7 @@ window.PAPERS = {
  },
  "paper2": {
   "id": "paper2",
+  "mock": "Fresh Full Practice Mock",
   "title": "Paper II",
   "subtitle": "Code 90 — Political Science incl. International Relations",
   "minutes": 120,

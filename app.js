@@ -218,7 +218,7 @@
     <header class="hero-band">
       <div class="hero-inner">
         <div class="hero-copy">
-          <span class="eyebrow"><span class="dot"></span>December 2026 cycle · Full-length mock</span>
+          <span class="eyebrow"><span class="dot"></span>New paper: ${esc(PAPERS.paper1.mock || "Full-length mock")} · ${PAPERS.paper1.questions.length + PAPERS.paper2.questions.length} questions</span>
           <h1>Practise UGC-NET the way the <em>real exam</em> feels.</h1>
           <p class="lead">Paper I and Paper II (Code 90 — Political Science) on a real exam clock. The paper submits automatically when time runs out, and you get a section-by-section report on what to work on next.</p>
           <div class="hero-stats">
@@ -259,7 +259,7 @@
           <article class="paper-card accent-${k + 1}">
             <div class="pc-top">
               <span class="pc-num">${k ? "II" : "I"}</span>
-              <div><div class="pc-label">${esc(p.title)}</div><h3>${esc(p.subtitle)}</h3></div>
+              <div><div class="pc-label">${esc(p.title)}${p.mock ? ` · ${esc(p.mock)}` : ""}</div><h3>${esc(p.subtitle)}</h3></div>
             </div>
             <div class="facts">
               <div><b>${p.questions.length}</b><span>Questions</span></div>
@@ -350,7 +350,7 @@
         You answered ${prev.correct + prev.wrong} of ${prev.total} questions. Your full result will be shown after ${esc(P.title)}.
       </div>` : ""}
       <div class="card ready-card">
-        <span class="badge">${esc(P.title)}${session.order.length > 1 ? ` · part ${session.idx + 1} of ${session.order.length}` : ""}</span>
+        <span class="badge">${esc(P.title)}${P.mock ? ` · ${esc(P.mock)}` : ""}${session.order.length > 1 ? ` · part ${session.idx + 1} of ${session.order.length}` : ""}</span>
         <h2 style="margin-top:.6em">${esc(P.subtitle)}</h2>
         <div class="facts">
           <div><b>${P.questions.length}</b><span>Questions</span></div>
@@ -506,7 +506,7 @@
         <div class="score-hero">
           <div class="ring" style="--p:${P};--ring:${pass ? "var(--ok)" : "var(--bad)"}"><div><div><b>${marks}</b><span>out of ${max}</span></div></div></div>
           <div>
-            <span class="badge">Result · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
+            <span class="badge">Result${PAPERS.paper1.mock ? ` · ${esc(PAPERS.paper1.mock)}` : ""} · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
             <h1 style="margin:.4em 0 .2em">${esc(session.name)}, you scored ${P}%</h1>
             <span class="verdict ${pass ? "pass" : "fail"}">${pass ? "Above" : "Below"} the ${QUALIFY_PCT}% qualifying mark</span>
             <p class="small muted" style="margin:.6em 0 0">UGC-NET minimum aggregate: ${QUALIFY_PCT}% for General/EWS, 35% for reserved categories. Final cut-offs for JRF and Assistant Professor are higher and vary each cycle.</p>
