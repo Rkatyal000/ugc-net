@@ -34,6 +34,7 @@ Other options: drag the folder onto https://app.netlify.com/drop, or import the 
 | `app.js` | Exam engine: timer, auto-submit, palette, scoring, analysis |
 | `questions.js` | The 150 questions, answers, explanations and section tags (generated) |
 | `tests/app.test.js` | End-to-end test suite |
+| `tools/blueprint.py` | Syllabus blueprint: areas, question counts, the comprehension passage, the DI table and supplementary questions |
 | `tools/parse_pdfs.py` | Regenerates `questions.js` from the practice-paper PDFs' text |
 
 ## Tests
@@ -47,6 +48,6 @@ Extract the PDF text (e.g. with `pypdf`) and run:
 ```bash
 python3 tools/parse_pdfs.py paper1.txt paper2.txt questions.js
 ```
-Section tags are assigned in `tools/parse_pdfs.py` (`P1_SECTIONS`, `P2_SECTIONS`).
+The paper layout follows the syllabus blueprint in `tools/blueprint.py` (Paper I: 10 areas, Paper II: 13 areas); the build fails if any area's count is off.
 
 *Practice material. This is not an official NTA paper.*

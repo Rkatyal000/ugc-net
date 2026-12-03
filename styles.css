@@ -226,6 +226,17 @@ table.tbl td.num, table.tbl th.num { text-align: right; font-variant-numeric: ta
 .counts div:nth-child(3) b { color: var(--mark); }
 .pal-backdrop { display: none; }
 
+/* ---------- passages / tables in questions ---------- */
+.passage { background: #f7f8fd; border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; font-size: .97rem; color: var(--ink-2); max-height: 42vh; overflow: auto; }
+.passage p { margin: 0; line-height: 1.7; }
+.passage-title { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--brand); margin-bottom: 8px; }
+.passage-tbl { max-width: 420px; background: #fff; border-radius: 8px; }
+.tbl-wrap { overflow-x: auto; }
+details.passage { max-height: none; padding: 10px 14px; margin-bottom: 10px; }
+details.passage summary { cursor: pointer; font-weight: 600; font-size: .85rem; color: var(--brand); }
+details.passage[open] summary { margin-bottom: 8px; }
+.chip b { color: var(--brand); margin-left: 2px; }
+
 /* ---------- modal / toast ---------- */
 .modal-bg { position: fixed; inset: 0; background: rgba(15, 14, 45, .55); backdrop-filter: blur(3px); display: grid; place-items: center; z-index: 50; padding: 20px; animation: fade .15s; }
 .modal { background: #fff; border-radius: 18px; padding: 28px; max-width: 480px; width: 100%; box-shadow: var(--shadow-lg); animation: pop .18s; }

@@ -4,30 +4,37 @@
   "use strict";
 
   const PAPERS = window.PAPERS;
-  const SESSION_KEY = "ugcnet.session.v2"; // v2: new question bank (Dec 2026); old in-progress tests are discarded
+  const SESSION_KEY = "ugcnet.session.v3"; // v3: syllabus-blueprint paper (Dec 2026); older in-progress tests are discarded
   const HISTORY_KEY = "ugcnet.history.v1";
   const QUALIFY_PCT = 40; // NTA minimum aggregate for General/EWS (35% for reserved categories)
   const LETTERS = ["A", "B", "C", "D"];
 
   const TIPS = {
-    "Teaching Aptitude": "Revise formative vs summative vs diagnostic assessment, Bloom's revised taxonomy levels, and learner-centred methods (inquiry-based learning, authentic assessment).",
-    "Research Aptitude": "Revise research designs (phenomenology, experimental), sampling types, variables, hypotheses, confidence intervals, chi-square vs t-tests, meta-analysis and research ethics. This unit carries the most questions.",
-    "Comprehension & Communication": "Practise identifying a passage's central idea. Revise feedback, types of noise (semantic, physical) and barriers to listening.",
-    "Reasoning & Mathematics": "Practise syllogisms with Venn diagrams, logical fallacies (affirming the consequent), number series, ratios and successive percentage changes.",
-    "Data Interpretation": "Practise percentage change, mean/median and correlation. Do 10 timed DI sets a week.",
-    "ICT": "Revise operating systems vs languages, HTTPS/HTTP/FTP/SMTP, phishing, bandwidth, OER, and synchronous vs asynchronous learning.",
+    "Teaching Aptitude": "Revise formative vs summative vs diagnostic assessment, Bloom's revised taxonomy, and learner-centred methods (inquiry-based learning, authentic assessment).",
+    "Research Aptitude": "Revise research designs, sampling types, variables, literature review and research ethics.",
+    "Comprehension": "Practise one unseen passage a day. Find the central idea first, then the author's attitude, then the details. Answer only from the passage, not from what you already know.",
+    "Communication": "Revise feedback, types of noise (semantic, physical, psychological), barriers to listening and the limits of text-only media.",
+    "Mathematical Reasoning": "Practise number series, ratios, successive percentage changes and averages under time pressure, aiming for under 60 seconds per question.",
+    "Logical Reasoning": "Practise syllogisms with Venn diagrams, fallacies (affirming the consequent), letter coding and the Indian pramanas (pratyaksha, anumana, upamana, shabda).",
+    "Data Interpretation": "Do one table or chart set daily: totals, percentage change, averages and ratios. Simplify before you calculate.",
+    "ICT": "Revise operating systems vs languages, HTTPS/HTTP/FTP/SMTP, phishing and bandwidth.",
     "People, Development & Environment": "Revise renewable energy, eutrophication, polluter-pays, greenhouse gases, the SDGs (2015) and Article 48A.",
-    "Higher Education System": "Revise the roles of UGC and NAAC, inclusive access, and NEP 2020's key provisions.",
-    "IR Theories & Concepts": "Compare realism (classical, structural, defensive), liberalism, constructivism, critical theory and the English School on anarchy, institutions and key thinkers. Revise security dilemma, democratic peace and collective security vs defence.",
+    "Higher Education System": "Revise the roles of UGC and NAAC, NEP 2020 (GER 50% by 2035, ABC, multiple entry–exit), SWAYAM and inclusive access.",
+    "IR Theories, Concepts & Approaches": "Compare realism (classical, structural, defensive), liberalism, constructivism, the English School and dependency theory on anarchy, institutions and key thinkers.",
     "International History & Chronology": "Build a single timeline (1648 → today) of treaties, wars, doctrines and summits, and revise it daily.",
-    "Books, Authors & Thinkers": "Make flashcards of author → book → core idea (Morgenthau, Carr, Waltz, Bull, Keohane, Nye, Said, Fanon, Wallerstein, Huntington, Fukuyama).",
-    "Strategic & Security Studies": "Revise Clausewitz, Mahan, Liddell Hart, Douhet and Kautilya's mandala, plus deterrence, MAD, minimum credible deterrence, CBMs and hybrid warfare.",
-    "UN & Global Governance": "Revise UN Charter articles, UN organs and the veto, ICJ vs ICC, Bretton Woods/WTO, specialised agencies, R2P, arms-control treaties (NPT, CTBT, CWC/OPCW, IAEA) and G20/BRICS milestones.",
-    "India's Foreign Policy": "Revise Look → Act East, the Gujral Doctrine, Neighbourhood First, strategic autonomy, the Simla Agreement, the India–US nuclear deal, IPOI and the Quad.",
-    "South & Southeast Asia, Indo-Pacific": "Revise SAARC, BIMSTEC, SCO and ASEAN (members, years, founding documents), the Treaty of Amity and Cooperation, UNCLOS and the South China Sea.",
-    "West Asia & Africa": "Revise the GCC (members, 1981), the Abraham Accords, the JCPOA, OAU → AU, and AfCFTA.",
-    "Europe, Russia & Americas": "Revise EU milestones (Rome, Maastricht, euro), NATO Article 5, the CIS, the Two Plus Four Treaty, the Monroe Doctrine and the OAS.",
+    "Strategic Studies, Conflict & Security": "Revise Clausewitz, Mahan, Liddell Hart and Kautilya's mandala, plus deterrence, MAD, minimum credible deterrence, CBMs and hybrid warfare.",
+    "UN, International Organisations & Global Governance": "Revise UN Charter articles, UN organs and the veto, ICJ vs ICC, Bretton Woods/WTO, R2P, NPT and the idea of global governance.",
+    "India's Foreign Policy & Bilateral Relations": "Revise Panchsheel, Look → Act East, Connect Central Asia, the Gujral Doctrine, Neighbourhood First, strategic autonomy, Simla, the India–US nuclear deal, IPOI and the Quad.",
+    "South Asia": "Revise SAARC and BIMSTEC, the Indus Waters Treaty, the India–Bangladesh land boundary, the Kartarpur Corridor and China's port projects in the region.",
+    "Southeast Asia & Indo-Pacific": "Revise ASEAN (Bangkok Declaration 1967, Jakarta secretariat, members), the TAC, RCEP, UNCLOS and the 2016 South China Sea award.",
+    "West Asia": "Revise the GCC, Camp David, Oslo, the Abraham Accords, the JCPOA and Chabahar.",
+    "Africa": "Revise OAU (1963) → AU (2002, Addis Ababa), AfCFTA and the end of apartheid (1994).",
+    "Europe, Russia & Former Soviet Region": "Revise EU milestones (Maastricht, the euro), NATO Article 5, the CIS, the Two Plus Four Treaty and the SCO.",
+    "Americas": "Revise the Monroe Doctrine, the OAS, NAFTA → USMCA (2020) and Mercosur (1991).",
+    "Thinkers, Books & Authors": "Make flashcards of author → book → core idea (Waltz, Bull, Keohane, Huntington, Said, Wallerstein, Cox).",
+    "Contemporary International Developments": "Read a monthly current-affairs digest covering G20, BRICS and NATO membership changes and new connectivity corridors (e.g. IMEC).",
   };
+
 
 
   const app = document.getElementById("app");
@@ -64,6 +71,25 @@
     return a;
   }
   function shuffledIdx(rand) { return shuffle([0, 1, 2, 3], rand); }
+  // passage / table sets stay together (in their own order); everything else is shuffled freely
+  function shuffleBlocks(qs, rand) {
+    const blocks = [];
+    qs.forEach((q, i) => {
+      const last = blocks[blocks.length - 1];
+      if (q.group && last && last.group === q.group) last.idx.push(i);
+      else blocks.push({ group: q.group, idx: [i] });
+    });
+    return shuffle(blocks, rand).flatMap(b => b.idx);
+  }
+  function passageHTML(P, q, compact) {
+    const g = q.group && P.groups && P.groups[q.group];
+    if (!g) return "";
+    const body = (g.text ? `<p>${esc(g.text)}</p>` : "") + (g.table ? `<div class="tbl-wrap"><table class="tbl passage-tbl"><thead><tr>${g.table.headers.map((h, i) => `<th${i ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead>
+      <tbody>${g.table.rows.map(r => `<tr>${r.map((c, i) => `<td${i ? ' class="num"' : ""}>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "");
+    return compact
+      ? `<details class="passage"><summary>${g.table ? "Show the data table" : "Show the passage"}</summary><div class="passage-title">${esc(g.title)}</div>${body}</details>`
+      : `<div class="passage"><div class="passage-title">${esc(g.title)}</div>${body}</div>`;
+  }
   function sectionsOf(paper) {
     const seen = [];
     paper.questions.forEach(q => { if (!seen.includes(q.section)) seen.push(q.section); });
@@ -81,7 +107,7 @@
     order.forEach(id => {
       const perm = {};
       PAPERS[id].questions.forEach(q => { perm[q.n] = shuffledIdx(rand); });
-      const order = shuffle(PAPERS[id].questions.map((_, i) => i), rand);
+      const order = shuffleBlocks(PAPERS[id].questions, rand);
       papers[id] = { status: "pending", answers: {}, marked: {}, visited: {}, time: {}, cur: 0, perm, order };
     });
     session = { name, mode, order, idx: 0, papers, createdAt: Date.now(), phase: "ready" };
@@ -266,7 +292,7 @@
               <div><b>${p.questions.length * p.marksPerQ}</b><span>Marks</span></div>
               <div><b>${p.minutes / 60} hr${p.minutes > 60 ? "s" : ""}</b><span>Time limit</span></div>
             </div>
-            <div class="chips">${sectionsOf(p).map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>
+            <div class="chips">${sectionsOf(p).map(s => `<span class="chip">${esc(s)} <b>${p.questions.filter(q => q.section === s).length}</b></span>`).join("")}</div>
           </article>`).join("")}
         </div>
       </section>
@@ -404,6 +430,7 @@
             <span class="badge">${esc(q.section)}</span>
             <span class="marks-pill">+${P.marksPerQ} · no negative</span>
           </div>
+          ${passageHTML(P, q)}
           <div class="qtext">${esc(q.q)}</div>
           <div role="radiogroup" aria-label="Options">
             ${perm.map((orig, i) => `
@@ -629,6 +656,7 @@
         return `<div class="rv">
           <div class="rvhead"><span><b>${esc(i.paper.P.title)} · Q${i.pos}</b> · ${esc(i.q.section)}${i.marked ? " · marked" : ""}</span>
           <span><span class="st-pill ${i.status}">${i.status === "c" ? "✓ Correct +2" : i.status === "w" ? "✗ Wrong 0" : "– Not attempted 0"}</span> · ${fmtDur(i.t)}</span></div>
+          ${passageHTML(i.paper.P, i.q, true)}
           <div class="rvq">${esc(i.q.q)}</div>
           ${perm.map((orig, k) => {
             const cls = orig === i.q.answer ? "correct" : orig === i.a ? "wrong" : "";

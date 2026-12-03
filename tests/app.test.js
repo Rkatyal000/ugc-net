@@ -11,7 +11,7 @@ const ROOT = path.join(__dirname, "..");
 const HTML = fs.readFileSync(path.join(ROOT, "index.html"), "utf8").replace(/<script src="[^"]+"><\/script>/g, "");
 const QJS = fs.readFileSync(path.join(ROOT, "questions.js"), "utf8");
 const APP = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
-const KEY = "ugcnet.session.v2";
+const KEY = "ugcnet.session.v3";
 const HKEY = "ugcnet.history.v1";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -319,4 +319,41 @@ test("reload between papers lands on the Paper II start screen; Back from a not-
   assert.equal(t3.state(), null);
   assert.ok(t3.$("#nm"));
   t.stop(); t2.stop(); t3.stop();
+});
+
+test("papers follow the syllabus blueprint exactly", () => {
+  const { w, stop } = boot();
+  const count = P => { const c = {}; P.questions.forEach(q => (c[q.section] = (c[q.section] || 0) + 1)); return c; };
+  assert.deepEqual(count(w.PAPERS.paper1), {
+    "Teaching Aptitude": 5, "Research Aptitude": 5, "Comprehension": 5, "Communication": 4, "Mathematical Reasoning": 5,
+    "Logical Reasoning": 5, "Data Interpretation": 5, "ICT": 4, "People, Development & Environment": 6, "Higher Education System": 6,
+  });
+  assert.deepEqual(count(w.PAPERS.paper2), {
+    "IR Theories, Concepts & Approaches": 12, "International History & Chronology": 10, "Strategic Studies, Conflict & Security": 10,
+    "UN, International Organisations & Global Governance": 10, "India's Foreign Policy & Bilateral Relations": 12, "South Asia": 8,
+    "Southeast Asia & Indo-Pacific": 8, "West Asia": 7, "Africa": 5, "Europe, Russia & Former Soviet Region": 6, "Americas": 4,
+    "Thinkers, Books & Authors": 4, "Contemporary International Developments": 4,
+  });
+  stop();
+});
+
+test("comprehension and DI sets stay together after shuffling and show their passage/table", () => {
+  for (let run = 0; run < 5; run++) {
+    const t = boot(); t.start("paper1");
+    const P = t.w.PAPERS.paper1, order = t.state().papers.paper1.order;
+    for (const g of ["reading", "di"]) {
+      const pos = order.map((qi, p) => (P.questions[qi].group === g ? p : -1)).filter(p => p >= 0);
+      assert.equal(pos.length, 5, g);
+      assert.equal(pos[4] - pos[0], 4, `${g} set should be contiguous: ${pos}`);
+      t.click(`[data-act=goto][data-i="${pos[0]}"]`);
+      assert.ok(t.$(".passage"), "passage block shown");
+      if (g === "di") assert.equal(t.$$(".passage-tbl tbody tr").length, 5);
+      else assert.match(t.$(".passage p").textContent, /open access/i);
+    }
+    // a normal question has no passage
+    const plain = order.findIndex(qi => !P.questions[qi].group);
+    t.click(`[data-act=goto][data-i="${plain}"]`);
+    assert.equal(t.$(".passage"), null);
+    t.stop();
+  }
 });
