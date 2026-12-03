@@ -35,6 +35,7 @@ Other options: drag the folder onto https://app.netlify.com/drop, or import the 
 | `questions.js` | The 150 questions, answers, explanations and section tags (generated) |
 | `tests/app.test.js` | End-to-end test suite |
 | `tools/blueprint.py` | Syllabus blueprint: areas, question counts, the comprehension passage, the DI table and supplementary questions |
+| `tools/audit.py` | Question-bank audit (version comparison + integrity checks) |
 | `tools/parse_pdfs.py` | Regenerates `questions.js` from the practice-paper PDFs' text |
 
 ## Tests
@@ -42,6 +43,12 @@ End-to-end tests load the real app into jsdom and drive it like a student: click
 ```bash
 cd tests && npm install && npm test
 ```
+
+## Auditing the question bank
+```bash
+python3 tools/audit.py
+```
+Compares the current paper with earlier versions in git history and checks every question: blueprint counts, 4 unique options, a valid answer, an explanation, no duplicates, shuffle-safe options, and the DI and maths answers recomputed from the data.
 
 ## Updating questions
 Extract the PDF text (e.g. with `pypdf`) and run:
