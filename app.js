@@ -10,22 +10,25 @@
   const LETTERS = ["A", "B", "C", "D"];
 
   const TIPS = {
-    "Teaching Aptitude": "Revise levels of teaching (memory, understanding, reflective), learner-centred methods, and formative vs summative evaluation.",
-    "Research Aptitude": "Revise sampling types, variables, hypothesis, Type I/II errors, p-values, validity/reliability and research ethics. This unit carries the most questions.",
-    "Communication": "Revise the communication process, types of barriers (semantic, physical, psychological), and directions of organisational communication.",
-    "Logical Reasoning": "Practise syllogisms with Venn diagrams, conditional statements (converse/inverse/contrapositive) and tautology/contradiction.",
-    "Data Interpretation": "Practise mean/median/mode, SD, correlation, and choosing the right chart. Do 10 timed DI sets a week.",
-    "ICT": "Revise internet protocols (HTTP/HTTPS/FTP/SMTP), cyber-security terms, e-learning platforms (MOOCs, SWAYAM, LMS) and abbreviations.",
-    "People, Development & Environment": "Revise sustainable development, biodiversity levels, greenhouse gases, renewable energy and environmental principles/summits.",
-    "Higher Education System": "Revise UGC/NAAC/AICTE roles, NEP 2020 key provisions (5+3+3+4, multidisciplinary HEIs), and GER definitions.",
-    "Chronology & Diplomatic History": "Build a single timeline sheet (1648 → today) of treaties, wars, summits and organisations; revise it daily.",
-    "Books, Authors & Thinkers": "Make flashcards of author → book → core idea for realists, liberals, constructivists, critical and postcolonial thinkers.",
-    "IR Theories & Concepts": "Compare each theory on: unit of analysis, view of anarchy, role of institutions, and key thinkers. Use a comparison table.",
-    "International Organisations & Law": "Revise UN Charter articles, UN organs, ICJ vs ICC, arms-control treaties (NPT/CTBT/Tlatelolco) and regional bodies with HQs and years.",
-    "Strategic & Security Studies": "Revise Clausewitz, Mahan, deterrence (punishment vs denial), compellence, MAD and second-strike logic.",
-    "India's Foreign Policy & Indo-Pacific": "Revise non-alignment → strategic autonomy, Look/Act East, Gujral Doctrine, QUAD and Indo-Pacific frameworks.",
-    "Current Affairs 2026": "Read a monthly current-affairs compilation for summits, bilateral dialogues (2+2), hosts and themes of the last 12 months.",
+    "Teaching Aptitude": "Revise formative vs summative vs diagnostic assessment, Bloom's revised taxonomy levels, and learner-centred methods (inquiry-based learning, authentic assessment).",
+    "Research Aptitude": "Revise research designs (phenomenology, experimental), sampling types, variables, hypotheses, confidence intervals, chi-square vs t-tests, meta-analysis and research ethics. This unit carries the most questions.",
+    "Comprehension & Communication": "Practise identifying a passage's central idea. Revise feedback, types of noise (semantic, physical) and barriers to listening.",
+    "Reasoning & Mathematics": "Practise syllogisms with Venn diagrams, logical fallacies (affirming the consequent), number series, ratios and successive percentage changes.",
+    "Data Interpretation": "Practise percentage change, mean/median and correlation. Do 10 timed DI sets a week.",
+    "ICT": "Revise operating systems vs languages, HTTPS/HTTP/FTP/SMTP, phishing, bandwidth, OER, and synchronous vs asynchronous learning.",
+    "People, Development & Environment": "Revise renewable energy, eutrophication, polluter-pays, greenhouse gases, the SDGs (2015) and Article 48A.",
+    "Higher Education System": "Revise the roles of UGC and NAAC, inclusive access, and NEP 2020's key provisions.",
+    "IR Theories & Concepts": "Compare realism (classical, structural, defensive), liberalism, constructivism, critical theory and the English School on anarchy, institutions and key thinkers. Revise security dilemma, democratic peace and collective security vs defence.",
+    "International History & Chronology": "Build a single timeline (1648 → today) of treaties, wars, doctrines and summits, and revise it daily.",
+    "Books, Authors & Thinkers": "Make flashcards of author → book → core idea (Morgenthau, Carr, Waltz, Bull, Keohane, Nye, Said, Fanon, Wallerstein, Huntington, Fukuyama).",
+    "Strategic & Security Studies": "Revise Clausewitz, Mahan, Liddell Hart, Douhet and Kautilya's mandala, plus deterrence, MAD, minimum credible deterrence, CBMs and hybrid warfare.",
+    "UN & Global Governance": "Revise UN Charter articles, UN organs and the veto, ICJ vs ICC, Bretton Woods/WTO, specialised agencies, R2P, arms-control treaties (NPT, CTBT, CWC/OPCW, IAEA) and G20/BRICS milestones.",
+    "India's Foreign Policy": "Revise Look → Act East, the Gujral Doctrine, Neighbourhood First, strategic autonomy, the Simla Agreement, the India–US nuclear deal, IPOI and the Quad.",
+    "South & Southeast Asia, Indo-Pacific": "Revise SAARC, BIMSTEC, SCO and ASEAN (members, years, founding documents), the Treaty of Amity and Cooperation, UNCLOS and the South China Sea.",
+    "West Asia & Africa": "Revise the GCC (members, 1981), the Abraham Accords, the JCPOA, OAU → AU, and AfCFTA.",
+    "Europe, Russia & Americas": "Revise EU milestones (Rome, Maastricht, euro), NATO Article 5, the CIS, the Two Plus Four Treaty, the Monroe Doctrine and the OAS.",
   };
+
 
   const app = document.getElementById("app");
   let session = load(SESSION_KEY);

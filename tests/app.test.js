@@ -256,7 +256,7 @@ test("mixed answers: totals, per-section numbers, review filters and history all
   assert.equal(t.$(".ring b").textContent, String(exp.correct * 2));
   // section table rows
   const rows = t.$$("table.tbl tbody tr").filter(r => r.cells.length === 8);
-  assert.equal(rows.length, 15);
+  assert.equal(rows.length, Object.keys(exp.sec).length);
   for (const r of rows) {
     const name = r.cells[0].textContent, s = exp.sec[name];
     assert.ok(s, "unknown section " + name);

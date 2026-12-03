@@ -1,71 +1,89 @@
-"""Parse the UGC-NET practice-paper text (extracted from the PDFs) into questions.js."""
+"""Parse the UGC-NET "Fresh Full Practice Mock" papers (text extracted from the PDFs) into questions.js.
+
+Usage:  python3 tools/parse_pdfs.py paper1.txt paper2.txt questions.js
+
+Format handled: "Q12. question" / "(1) option" ... "(4) option" / "Answer key" with "12. 3" lines /
+"Answer explanations" with "Q12 — Option 3: <option text>. <explanation>".
+The PDFs only give a topic blueprint, so each question's section is assigned below by hand.
+"""
 import json, re, sys
 
+def r(a, b): return list(range(a, b + 1))
+
 P1_SECTIONS = {
-    "Teaching Aptitude": [1, 2, 35],
-    "Research Aptitude": [3, 4, 5, 6, 16, 17, 18, 19, 36, 37, 38, 39, 40, 41],
-    "Communication": [7, 8, 42, 43],
-    "Logical Reasoning": [9, 10, 11, 12],
-    "Data Interpretation": [13, 14, 15, 44, 45, 46],
-    "ICT": [20, 21, 22, 23, 24, 47, 48],
-    "People, Development & Environment": [25, 26, 27, 28, 29],
-    "Higher Education System": [30, 31, 32, 33, 34, 49, 50],
+    "Teaching Aptitude": [1, 2, 28, 29, 50],
+    "Research Aptitude": [3, 4, 5, 30, 31, 33, 34, 40, 41, 44, 45, 47, 48],
+    "Comprehension & Communication": [6, 7, 8, 35, 46],
+    "Reasoning & Mathematics": r(9, 13) + [38, 39],
+    "Data Interpretation": [14, 15, 32, 49],
+    "ICT": r(16, 19) + [36, 37, 43],
+    "People, Development & Environment": r(20, 25),
+    "Higher Education System": [26, 27, 42],
 }
 P2_SECTIONS = {
-    "Chronology & Diplomatic History": list(range(1, 22)) + [89, 90],
-    "Books, Authors & Thinkers": list(range(22, 41)) + [98],
-    "IR Theories & Concepts": list(range(41, 59)) + [91, 95, 97],
-    "International Organisations & Law": list(range(59, 70)) + [94, 96, 99, 100],
-    "Strategic & Security Studies": [70, 71, 72, 73, 92],
-    "India's Foreign Policy & Indo-Pacific": [74, 75, 76, 77, 88, 93],
-    "Current Affairs 2026": list(range(78, 88)),
+    "IR Theories & Concepts": r(1, 10) + r(77, 82) + [88],
+    "International History & Chronology": r(11, 20),
+    "Books, Authors & Thinkers": r(21, 30),
+    "Strategic & Security Studies": r(31, 38) + [87, 89, 90],
+    "UN & Global Governance": r(39, 48) + r(83, 86) + [91, 92, 93, 96, 97, 100],
+    "India's Foreign Policy": r(55, 60) + [75, 94, 98, 99],
+    "South & Southeast Asia, Indo-Pacific": [50, 51, 53, 54, 61, 62, 76, 95],
+    "West Asia & Africa": [49, 52, 63, 64, 65, 66, 74],
+    "Europe, Russia & Americas": r(67, 73),
 }
 
+NOISE = re.compile(r"^(Original UGC-NET practice material.*|Page \d+)$")
+
 def clean(text):
-    out = []
-    for ln in text.splitlines():
-        s = ln.strip()
-        if not s or s.startswith("UGC-NET December") or re.fullmatch(r"Page \d+", s):
-            continue
-        out.append(s)
-    return out
+    return [s.strip().replace("*", "") for s in text.splitlines()
+            if s.strip() and not NOISE.match(s.strip())]
 
 def parse(path, sections, n):
     lines = clean(open(path).read())
-    qstart = lines.index("QUESTION PAPER") + 1
-    kstart = lines.index("ANSWER KEY")
-    estart = lines.index("ANSWER EXPLANATIONS")
+    qstart = next(i for i, s in enumerate(lines) if s.startswith("Q1. "))
+    kstart = lines.index("Answer key")
+    estart = lines.index("Answer explanations")
     qs, cur, field = {}, None, None
     for s in lines[qstart:kstart]:
         m = re.match(r"Q(\d+)\.\s*(.*)", s)
-        o = re.match(r"([A-D])\.\s*(.*)", s)
+        o = re.match(r"\(([1-4])\)\s*(.*)", s)
         if m:
             cur = {"n": int(m.group(1)), "q": m.group(2), "opts": {}}
             qs[cur["n"]] = cur; field = "q"
         elif o and cur is not None:
-            field = o.group(1); cur["opts"][field] = o.group(2)
+            field = int(o.group(1)); cur["opts"][field] = o.group(2)
         elif cur is not None:  # wrapped line
             if field == "q": cur["q"] += " " + s
             else: cur["opts"][field] += " " + s
-    key = dict((int(a), b) for a, b in re.findall(r"(\d+)\.\s*([A-D])", " ".join(lines[kstart + 1:estart])))
+    key = {}
+    for s in lines[kstart + 1:estart]:
+        m = re.fullmatch(r"(\d+)\.\s*([1-4])", s)
+        if m: key[int(m.group(1))] = int(m.group(2))
     expl, cur = {}, None
     for s in lines[estart + 1:]:
-        m = re.match(r"Q(\d+)\s*—\s*([A-D])\.", s)
+        if s.startswith("Performance review sheet"): break
+        m = re.match(r"Q(\d+)\s*—\s*Option\s*([1-4]):\s*(.*)", s)
         if m:
-            cur = int(m.group(1)); expl[cur] = ""
-            if key[cur] != m.group(2): sys.exit(f"{path}: key mismatch Q{cur}")
+            cur = int(m.group(1)); expl[cur] = m.group(3)
+            if key[cur] != int(m.group(2)): sys.exit(f"{path}: key mismatch Q{cur}")
         elif cur is not None:
-            expl[cur] = (expl[cur] + " " + s).strip()
+            expl[cur] += " " + s
     sec_of = {q: name for name, qn in sections.items() for q in qn}
-    assert sorted(sec_of) == list(range(1, n + 1)), "section map incomplete"
+    assert sorted(sec_of) == r(1, n), "section map must cover every question exactly once"
+    assert sum(len(v) for v in sections.values()) == n, "a question is in two sections"
     assert len(qs) == n and len(key) == n and len(expl) == n, (len(qs), len(key), len(expl))
     res = []
-    for i in range(1, n + 1):
+    for i in r(1, n):
         q = qs[i]
-        assert list(q["opts"]) == ["A", "B", "C", "D"], i
-        res.append({"n": i, "section": sec_of[i], "q": q["q"],
-                    "options": [q["opts"][k] for k in "ABCD"],
-                    "answer": "ABCD".index(key[i]), "explanation": expl[i]})
+        assert sorted(q["opts"]) == [1, 2, 3, 4], f"Q{i} options"
+        opts = [q["opts"][k] for k in (1, 2, 3, 4)]
+        ans = key[i] - 1
+        e = expl[i].strip()
+        # explanations restate the correct option first ("<option text>. <why>"); keep only the why
+        if e.startswith(opts[ans]):
+            rest = e[len(opts[ans]):].lstrip(". ").strip()
+            e = rest or e
+        res.append({"n": i, "section": sec_of[i], "q": q["q"], "options": opts, "answer": ans, "explanation": e})
     return res
 
 p1 = parse(sys.argv[1], P1_SECTIONS, 50)
@@ -77,6 +95,6 @@ data = {
                "minutes": 120, "marksPerQ": 2, "questions": p2},
 }
 with open(sys.argv[3], "w") as f:
-    f.write("// Generated by tools/parse_pdfs.py from the practice-paper PDFs. Do not edit by hand.\n")
+    f.write("// Generated by tools/parse_pdfs.py from the 'Fresh Full Practice Mock' PDFs. Do not edit by hand.\n")
     f.write("window.PAPERS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
 print("ok", len(p1), len(p2))
