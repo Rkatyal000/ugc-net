@@ -4,7 +4,7 @@
   "use strict";
 
   const PAPERS = window.PAPERS;
-  const SESSION_KEY = "ugcnet.session.v1";
+  const SESSION_KEY = "ugcnet.session.v2"; // v2: new question bank (Dec 2026); old in-progress tests are discarded
   const HISTORY_KEY = "ugcnet.history.v1";
   const QUALIFY_PCT = 40; // NTA minimum aggregate for General/EWS (35% for reserved categories)
   const LETTERS = ["A", "B", "C", "D"];

@@ -11,7 +11,7 @@ const ROOT = path.join(__dirname, "..");
 const HTML = fs.readFileSync(path.join(ROOT, "index.html"), "utf8").replace(/<script src="[^"]+"><\/script>/g, "");
 const QJS = fs.readFileSync(path.join(ROOT, "questions.js"), "utf8");
 const APP = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
-const KEY = "ugcnet.session.v1";
+const KEY = "ugcnet.session.v2";
 const HKEY = "ugcnet.history.v1";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
