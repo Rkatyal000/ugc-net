@@ -1,7 +1,7 @@
 // End-to-end tests: load the real index.html + questions.js + app.js into jsdom
 // and drive the UI exactly as a student would (clicks, keys, timer, reloads).
 // Run:  cd tests && npm install && npm test
-const { test } = require("node:test");
+const { test, after } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("fs");
 const path = require("path");
@@ -16,13 +16,22 @@ const HKEY = "ugcnet.history.v1";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Boot the app. `storage` carries localStorage across "reloads"; `tweak` edits PAPERS before app.js runs.
+const OPEN = [];
+after(() => OPEN.forEach(w => { try { w.close(); } catch (e) {} })); // a failing test must not leave exam timers running
 function boot({ storage = {}, tweak } = {}) {
   const dom = new JSDOM(HTML, { runScripts: "outside-only", url: "https://ugc-net.test/", pretendToBeVisual: true });
   const w = dom.window;
+  OPEN.push(w);
   w.print = () => {};
   for (const [k, v] of Object.entries(storage)) w.localStorage.setItem(k, v);
   w.eval(QJS);
-  if (tweak) tweak(w.PAPERS);
+  // tests address "the papers of the test being taken": the saved session's test, else the newest (Day 2)
+  const active = () => {
+    const raw = w.localStorage.getItem(KEY), s = raw && JSON.parse(raw);
+    return (w.TESTS.find(t => t.id === (s && s.testId)) || w.TESTS[0]).papers;
+  };
+  Object.defineProperty(w, "PAPERS", { get: active, configurable: true });
+  if (tweak) tweak(w.TESTS[0].papers, w.TESTS);
   w.eval(APP);
   const d = w.document;
   const $ = s => d.querySelector(s);
@@ -43,7 +52,11 @@ function boot({ storage = {}, tweak } = {}) {
     assert.equal(btn.querySelector("span:last-child").textContent, shown().q.options[orig]);
     btn.click();
   };
-  const start = (mode, name = "Tester") => { $("#nm").value = name; click(`[data-act=start][data-mode=${mode}]`); click("[data-act=begin]"); };
+  const start = (mode, name = "Tester", test) => {
+    $("#nm").value = name;
+    click(test ? `[data-act=start][data-mode=${mode}][data-test=${test}]` : `[data-act=start][data-mode=${mode}]`);
+    click("[data-act=begin]");
+  };
   const stop = () => { w.close(); };
   return { w, d, $, $$, click, key, state, dump, shown, pick, start, stop };
 }
@@ -347,8 +360,8 @@ test("comprehension and DI sets stay together after shuffling and show their pas
       assert.equal(pos[4] - pos[0], 4, `${g} set should be contiguous: ${pos}`);
       t.click(`[data-act=goto][data-i="${pos[0]}"]`);
       assert.ok(t.$(".passage"), "passage block shown");
-      if (g === "di") assert.equal(t.$$(".passage-tbl tbody tr").length, 5);
-      else assert.match(t.$(".passage p").textContent, /open access/i);
+      if (g === "di") assert.equal(t.$$(".passage-tbl tbody tr").length, P.groups.di.table.rows.length);
+      else assert.ok(t.$(".passage p").textContent.length > 400, "reading passage text shown");
     }
     // a normal question has no passage
     const plain = order.findIndex(qi => !P.questions[qi].group);
@@ -356,4 +369,71 @@ test("comprehension and DI sets stay together after shuffling and show their pas
     assert.equal(t.$(".passage"), null);
     t.stop();
   }
+});
+
+
+test("Day 1 (4 Dec) is exactly the frozen paper and Day 2 (5 Dec) is a different, harder paper", () => {
+  const { w, stop } = boot();
+  const frozen = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "day1.json"), "utf8"));
+  const [d2, d1] = w.TESTS;
+  assert.equal(d1.id, "day1"); assert.equal(d1.date, "2026-12-04");
+  assert.equal(d2.id, "day2"); assert.equal(d2.date, "2026-12-05");
+  assert.deepEqual(JSON.parse(JSON.stringify(d1.papers)), frozen, "Day 1 must be byte-for-byte the frozen bank");
+  const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, "");
+  for (const pid of ["paper1", "paper2"]) {
+    const d1q = new Set(d1.papers[pid].questions.map(q => norm(q.q + q.options.join(""))));
+    const repeats = d2.papers[pid].questions.filter(q => d1q.has(norm(q.q + q.options.join(""))));
+    assert.equal(repeats.length, 0, `${pid}: Day 2 repeats Day 1 questions`);
+  }
+  // harder: Day 2 Paper II uses NTA multi-part formats heavily
+  const multi = d2.papers.paper2.questions.filter(q => q.items || q.lists || q.group).length;
+  assert.ok(multi >= 45, "Day 2 Paper II should be at least 45% multi-part formats, got " + multi);
+  stop();
+});
+
+test("day picker: each day's buttons start that day's paper and history records the day", () => {
+  const t = boot();
+  assert.equal(t.$$(".day-card").length, 2);
+  assert.match(t.$(".day-card").textContent, /Day 2/);
+  t.$("#nm").value = "Day One";
+  t.click("[data-act=start][data-mode=paper1][data-test=day1]");
+  assert.equal(t.state().testId, "day1");
+  assert.match(t.$(".badge").textContent, /Day 1/);
+  t.click("[data-act=begin]");
+  assert.equal(t.$(".qtext").textContent, t.w.TESTS[1].papers.paper1.questions[t.state().papers.paper1.order[0]].q);
+  t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+  assert.match(t.$(".result-hero .badge").textContent, /Day 1/);
+  const h = JSON.parse(t.w.localStorage.getItem(HKEY));
+  assert.equal(h[0].testId, "day1");
+  // retake stays on the same day
+  t.click("[data-act=retake]");
+  assert.equal(t.state().testId, "day1");
+  t.stop();
+});
+
+test("an in-progress session saved before the day series (no testId) resumes as Day 1", () => {
+  const t = boot(); t.start("paper1", "Old", "day1");
+  const store = t.dump();
+  const s = JSON.parse(store[KEY]); delete s.testId; store[KEY] = JSON.stringify(s);
+  const t2 = boot({ storage: store });
+  const d1 = t2.w.TESTS.find(x => x.id === "day1").papers.paper1;
+  assert.equal(t2.$(".qtext").textContent, d1.questions[s.papers.paper1.order[0]].q);
+  t.stop(); t2.stop();
+});
+
+test("match-the-list and statement questions render their lists, and options shuffle safely", () => {
+  const t = boot(); t.start("paper2");
+  const P = t.w.PAPERS.paper2, order = t.state().papers.paper2.order;
+  const mpos = order.findIndex(qi => P.questions[qi].lists);
+  t.click(`[data-act=goto][data-i="${mpos}"]`);
+  assert.equal(t.$$(".match-tbl tbody tr").length, 4);
+  assert.match(t.$(".match-tbl").textContent, /III\./);
+  const spos = order.findIndex(qi => P.questions[qi].items && P.questions[qi].items.length >= 4);
+  t.click(`[data-act=goto][data-i="${spos}"]`);
+  assert.ok(t.$$(".q-item").length >= 4);
+  // picking the correct coded option still scores
+  const q = P.questions[order[spos]];
+  t.pick(q.answer);
+  assert.equal(t.state().papers.paper2.answers[q.n], q.answer);
+  t.stop();
 });

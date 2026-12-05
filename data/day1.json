@@ -1,0 +1,2182 @@
+{
+ "paper1": {
+  "id": "paper1",
+  "mock": "Fresh Full Practice Mock",
+  "title": "Paper I",
+  "subtitle": "General Paper on Teaching & Research Aptitude",
+  "minutes": 60,
+  "marksPerQ": 2,
+  "groups": {
+   "reading": {
+    "title": "Read the passage and answer the questions that follow.",
+    "text": "Universities have long been described as guardians of knowledge, but in a digital age the more important question is not who stores knowledge but who can reach it. When research is locked behind expensive subscriptions, scholars in well-funded institutions move ahead while others wait, even when public money paid for the original work. Open access publishing attempts to correct this imbalance by making peer-reviewed research freely available to anyone with an internet connection. Critics argue that open access merely shifts costs from readers to authors, since many journals now charge publication fees that poorer researchers cannot afford. This criticism is valid, yet it does not defeat the principle; it shows that access must be designed with equity at both ends of the process. Institutional repositories, publicly funded journals and fee waivers are attempts to do exactly this. The deeper lesson is that openness is not a technical switch but a policy choice. A library that opens its doors but charges an entry fee at the reading room has not truly opened at all."
+   },
+   "di": {
+    "title": "Study the table and answer the questions that follow. Enrolment in five universities (in hundreds of students).",
+    "table": {
+     "headers": [
+      "University",
+      "2021",
+      "2022",
+      "2023"
+     ],
+     "rows": [
+      [
+       "P",
+       "40",
+       "50",
+       "60"
+      ],
+      [
+       "Q",
+       "30",
+       "36",
+       "45"
+      ],
+      [
+       "R",
+       "50",
+       "45",
+       "55"
+      ],
+      [
+       "S",
+       "20",
+       "25",
+       "32"
+      ],
+      [
+       "T",
+       "60",
+       "64",
+       "70"
+      ]
+     ]
+    }
+   }
+  },
+  "questions": [
+   {
+    "n": 1,
+    "src": 1,
+    "section": "Teaching Aptitude",
+    "q": "Which of the following best distinguishes formative assessment from summative assessment?",
+    "options": [
+     "It is conducted only at the end of a course",
+     "It provides ongoing feedback to improve learning",
+     "It is used exclusively for certification",
+     "It cannot include classroom activities"
+    ],
+    "answer": 1,
+    "explanation": "Formative assessment is continuous and diagnostic; its main purpose is to improve teaching and learning while the course is in progress."
+   },
+   {
+    "n": 2,
+    "src": 2,
+    "section": "Teaching Aptitude",
+    "q": "A teacher asks learners to compare two theories, identify their assumptions and defend a conclusion. Which level of the revised Bloom taxonomy is most directly involved?",
+    "options": [
+     "Remember",
+     "Understand",
+     "Evaluate",
+     "Apply"
+    ],
+    "answer": 2,
+    "explanation": "Evaluating involves making judgements using criteria and defending a position."
+   },
+   {
+    "n": 3,
+    "src": 28,
+    "section": "Teaching Aptitude",
+    "q": "Which teaching approach places learners in an active role through investigation and problem solving?",
+    "options": [
+     "Pure dictation",
+     "Inquiry-based learning",
+     "Mechanical repetition only",
+     "One-way lecturing in every session"
+    ],
+    "answer": 1,
+    "explanation": "Inquiry-based learning engages students in asking questions, investigating evidence and constructing explanations."
+   },
+   {
+    "n": 4,
+    "src": 29,
+    "section": "Teaching Aptitude",
+    "q": "A teacher uses a diagnostic test before beginning a unit mainly to:",
+    "options": [
+     "Assign final grades",
+     "Identify prior knowledge and learning gaps",
+     "Rank institutions nationally",
+     "Replace all later assessment"
+    ],
+    "answer": 1,
+    "explanation": "Diagnostic assessment identifies learners' existing knowledge, misconceptions and support needs."
+   },
+   {
+    "n": 5,
+    "src": 50,
+    "section": "Teaching Aptitude",
+    "q": "A teacher asks students to create a policy brief applying course concepts to a current public problem. This is best described as:",
+    "options": [
+     "Authentic assessment",
+     "rote memorisation",
+     "Norm-referenced testing only",
+     "A purely diagnostic test"
+    ],
+    "answer": 0,
+    "explanation": "Authentic assessment asks learners to apply knowledge to a realistic task or context."
+   },
+   {
+    "n": 6,
+    "src": 3,
+    "section": "Research Aptitude",
+    "q": "Which research design is most suitable for exploring how first-generation university students experience online learning?",
+    "options": [
+     "Experimental design",
+     "Phenomenological qualitative design",
+     "Purely bibliometric design",
+     "Ecological modelling"
+    ],
+    "answer": 1,
+    "explanation": "Phenomenology explores the lived experiences and meanings attached to a phenomenon."
+   },
+   {
+    "n": 7,
+    "src": 5,
+    "section": "Research Aptitude",
+    "q": "A researcher selects every tenth name from an ordered list after choosing a random starting point. This is:",
+    "options": [
+     "Quota sampling",
+     "Snowball sampling",
+     "Systematic random sampling",
+     "Purposive sampling"
+    ],
+    "answer": 2,
+    "explanation": "Systematic sampling selects units at a fixed interval after a random start."
+   },
+   {
+    "n": 8,
+    "src": 31,
+    "section": "Research Aptitude",
+    "q": "In a research study, the variable manipulated by the researcher is the:",
+    "options": [
+     "Dependent variable",
+     "Independent variable",
+     "Extraneous outcome",
+     "Sampling frame"
+    ],
+    "answer": 1,
+    "explanation": "The independent variable is manipulated or treated as the presumed cause; the dependent variable is measured as an outcome."
+   },
+   {
+    "n": 9,
+    "src": 33,
+    "section": "Research Aptitude",
+    "q": "Which statement about a literature review is most accurate?",
+    "options": [
+     "It merely lists article titles",
+     "It synthesises existing knowledge and identifies gaps",
+     "It replaces the need for research questions",
+     "It should include only sources supporting the researcher"
+    ],
+    "answer": 1,
+    "explanation": "A literature review critically synthesises prior work, debates, methods and gaps."
+   },
+   {
+    "n": 10,
+    "src": 44,
+    "section": "Research Aptitude",
+    "q": "The key purpose of a code of research ethics is to:",
+    "options": [
+     "Maximise publication count",
+     "Protect participants and promote responsible research conduct",
+     "Ensure every hypothesis is accepted",
+     "Remove the need for informed consent"
+    ],
+    "answer": 1,
+    "explanation": "Research ethics safeguards participants' rights, welfare, privacy and the integrity of research."
+   },
+   {
+    "n": 11,
+    "src": null,
+    "section": "Comprehension",
+    "group": "reading",
+    "q": "The central concern of the passage is:",
+    "options": [
+     "Equitable access to research knowledge",
+     "The history of university libraries",
+     "The technical design of digital repositories",
+     "Reducing the number of academic journals"
+    ],
+    "answer": 0,
+    "explanation": "The passage repeatedly returns to who can reach knowledge and how access can be made fair."
+   },
+   {
+    "n": 12,
+    "src": null,
+    "section": "Comprehension",
+    "group": "reading",
+    "q": "According to the passage, critics of open access argue that it:",
+    "options": [
+     "Lowers the quality of peer review",
+     "Shifts costs from readers to authors",
+     "Makes libraries unnecessary",
+     "Violates copyright law"
+    ],
+    "answer": 1,
+    "explanation": "The passage states that critics say open access 'merely shifts costs from readers to authors' through publication fees."
+   },
+   {
+    "n": 13,
+    "src": null,
+    "section": "Comprehension",
+    "group": "reading",
+    "q": "The author's attitude towards the critics' argument is best described as:",
+    "options": [
+     "Complete agreement that open access should be abandoned",
+     "Dismissal of the argument as irrelevant",
+     "Acceptance that it is valid but not decisive against open access",
+     "Indifference"
+    ],
+    "answer": 2,
+    "explanation": "The author calls the criticism 'valid' but says it 'does not defeat the principle'."
+   },
+   {
+    "n": 14,
+    "src": null,
+    "section": "Comprehension",
+    "group": "reading",
+    "q": "The example of a library that charges an entry fee at the reading room suggests that:",
+    "options": [
+     "Libraries should charge for reading rooms",
+     "Access with hidden barriers is not genuine openness",
+     "Physical libraries are better than digital ones",
+     "Reading rooms are no longer needed"
+    ],
+    "answer": 1,
+    "explanation": "The analogy shows that formal openness with a cost barrier is not true openness."
+   },
+   {
+    "n": 15,
+    "src": null,
+    "section": "Comprehension",
+    "group": "reading",
+    "q": "Which of the following does the passage mention as a way to build equity into access?",
+    "options": [
+     "Higher subscription prices",
+     "Restricting repositories to senior scholars",
+     "Fee waivers",
+     "Abolishing peer review"
+    ],
+    "answer": 2,
+    "explanation": "Institutional repositories, publicly funded journals and fee waivers are named as equity measures."
+   },
+   {
+    "n": 16,
+    "src": 7,
+    "section": "Communication",
+    "q": "In communication, feedback primarily helps the sender to:",
+    "options": [
+     "Eliminate the receiver",
+     "Determine whether the message was understood",
+     "Increase message length",
+     "Avoid choosing a channel"
+    ],
+    "answer": 1,
+    "explanation": "Feedback closes the communication loop and indicates how the receiver interpreted the message."
+   },
+   {
+    "n": 17,
+    "src": 8,
+    "section": "Communication",
+    "q": "Which situation is an example of semantic noise?",
+    "options": [
+     "A faulty microphone",
+     "A word having different meanings for sender and receiver",
+     "A power outage",
+     "A crowded lecture hall"
+    ],
+    "answer": 1,
+    "explanation": "Semantic noise arises from differences in interpretation of words, symbols or expressions."
+   },
+   {
+    "n": 18,
+    "src": 35,
+    "section": "Communication",
+    "q": "Which of the following is a barrier to effective listening?",
+    "options": [
+     "Paraphrasing",
+     "Attentive eye contact",
+     "Prejudging the speaker",
+     "Asking clarifying questions"
+    ],
+    "answer": 2,
+    "explanation": "Prejudgement prevents the listener from processing the message openly."
+   },
+   {
+    "n": 19,
+    "src": 46,
+    "section": "Communication",
+    "q": "A message sent through a medium that cannot carry non-verbal cues may be more vulnerable to:",
+    "options": [
+     "Ambiguity in tone and intent",
+     "Improved bandwidth",
+     "Higher sampling precision",
+     "Reduced need for feedback"
+    ],
+    "answer": 0,
+    "explanation": "Text-only communication may omit facial expression and vocal tone, increasing interpretive ambiguity."
+   },
+   {
+    "n": 20,
+    "src": 10,
+    "section": "Mathematical Reasoning",
+    "q": "Find the next number: 3, 8, 15, 24, 35, __.",
+    "options": [
+     "46",
+     "48",
+     "50",
+     "52"
+    ],
+    "answer": 1,
+    "explanation": "The differences are 5, 7, 9, 11; the next difference is 13, giving 48."
+   },
+   {
+    "n": 21,
+    "src": 11,
+    "section": "Mathematical Reasoning",
+    "q": "A class has 40 students. 60% are women. If 25% of the women and 50% of the men participate in a debate, how many students participate?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ],
+    "answer": 0,
+    "explanation": "There are 24 women and 16 men. Participants = 25% of 24 (6) plus 50% of 16 (8), giving 14."
+   },
+   {
+    "n": 22,
+    "src": 12,
+    "section": "Mathematical Reasoning",
+    "q": "If the ratio of two numbers is 5:7 and their sum is 96, the larger number is:",
+    "options": [
+     "35",
+     "42",
+     "56",
+     "60"
+    ],
+    "answer": 2,
+    "explanation": "The total ratio is 12; one part is 8. The larger number is 7 × 8 = 56."
+   },
+   {
+    "n": 23,
+    "src": 13,
+    "section": "Mathematical Reasoning",
+    "q": "A price rises by 20% and then falls by 20%. The net change is:",
+    "options": [
+     "No change",
+     "4% decrease",
+     "4% increase",
+     "2% decrease"
+    ],
+    "answer": 1,
+    "explanation": "100 rises to 120, then falls to 96; the net change is a 4% decrease."
+   },
+   {
+    "n": 24,
+    "src": 15,
+    "section": "Mathematical Reasoning",
+    "q": "The mean of 4, 7, 9, 10 and 15 is:",
+    "options": [
+     "8",
+     "9",
+     "10",
+     "11"
+    ],
+    "answer": 1,
+    "explanation": "The sum is 45; divided by 5 gives 9."
+   },
+   {
+    "n": 25,
+    "src": 9,
+    "section": "Logical Reasoning",
+    "q": "If all diplomats are negotiators and some negotiators are economists, which conclusion necessarily follows?",
+    "options": [
+     "All diplomats are economists",
+     "Some diplomats are economists",
+     "No diplomat is an economist",
+     "No definite relation between diplomats and economists follows"
+    ],
+    "answer": 3,
+    "explanation": "The set of diplomats is contained in negotiators, but the economists within negotiators may or may not be diplomats."
+   },
+   {
+    "n": 26,
+    "src": 38,
+    "section": "Logical Reasoning",
+    "q": "The fallacy of affirming the consequent has which form?",
+    "options": [
+     "If P then Q; Q; therefore P",
+     "If P then Q; P; therefore Q",
+     "P or Q; not P; therefore Q",
+     "All A are B; x is A; therefore x is B"
+    ],
+    "answer": 0,
+    "explanation": "From 'if P then Q' and 'Q', P does not necessarily follow because Q may have other causes."
+   },
+   {
+    "n": 27,
+    "src": 39,
+    "section": "Logical Reasoning",
+    "q": "If the statement 'No treaties are informal agreements' is true, which statement must also be true?",
+    "options": [
+     "All informal agreements are treaties",
+     "No informal agreement is a treaty",
+     "Some treaties are informal agreements",
+     "All treaties are informal agreements"
+    ],
+    "answer": 1,
+    "explanation": "The statement denies overlap between the sets of treaties and informal agreements; its equivalent conversion is that no informal agreement is a treaty."
+   },
+   {
+    "n": 28,
+    "src": null,
+    "section": "Logical Reasoning",
+    "q": "In Nyaya philosophy, valid knowledge obtained through comparison or similarity is called:",
+    "options": [
+     "Pratyaksha",
+     "Anumana",
+     "Upamana",
+     "Shabda"
+    ],
+    "answer": 2,
+    "explanation": "Upamana (comparison) is the pramana by which an unknown thing is known through its similarity to a known thing."
+   },
+   {
+    "n": 29,
+    "src": null,
+    "section": "Logical Reasoning",
+    "q": "If CAT is coded as DBU, how is DOG coded in the same language?",
+    "options": [
+     "EPH",
+     "CNF",
+     "EOH",
+     "DPH"
+    ],
+    "answer": 0,
+    "explanation": "Each letter moves one place forward: C→D, A→B, T→U; so D→E, O→P, G→H gives EPH."
+   },
+   {
+    "n": 30,
+    "src": null,
+    "section": "Data Interpretation",
+    "group": "di",
+    "q": "What was the total enrolment of all five universities in 2023?",
+    "options": [
+     "25,200",
+     "26,000",
+     "26,200",
+     "27,200"
+    ],
+    "answer": 2,
+    "explanation": "60 + 45 + 55 + 32 + 70 = 262 hundred = 26,200 students."
+   },
+   {
+    "n": 31,
+    "src": null,
+    "section": "Data Interpretation",
+    "group": "di",
+    "q": "Which university recorded the highest percentage increase in enrolment from 2021 to 2023?",
+    "options": [
+     "P",
+     "Q",
+     "S",
+     "T"
+    ],
+    "answer": 2,
+    "explanation": "P 50%, Q 50%, R 10%, S (20→32) 60%, T 16.7%. S is highest."
+   },
+   {
+    "n": 32,
+    "src": null,
+    "section": "Data Interpretation",
+    "group": "di",
+    "q": "Which university's enrolment fell in at least one year?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "T"
+    ],
+    "answer": 2,
+    "explanation": "R fell from 50 to 45 (hundred) between 2021 and 2022; all others rose every year."
+   },
+   {
+    "n": 33,
+    "src": null,
+    "section": "Data Interpretation",
+    "group": "di",
+    "q": "What was the average annual enrolment of University Q over the three years?",
+    "options": [
+     "3,500",
+     "3,700",
+     "3,900",
+     "4,100"
+    ],
+    "answer": 1,
+    "explanation": "(30 + 36 + 45) / 3 = 37 hundred = 3,700 students."
+   },
+   {
+    "n": 34,
+    "src": null,
+    "section": "Data Interpretation",
+    "group": "di",
+    "q": "What is the ratio of University P's enrolment to University T's enrolment in 2022?",
+    "options": [
+     "5 : 6",
+     "25 : 32",
+     "4 : 5",
+     "16 : 25"
+    ],
+    "answer": 1,
+    "explanation": "50 : 64 simplifies to 25 : 32."
+   },
+   {
+    "n": 35,
+    "src": 16,
+    "section": "ICT",
+    "q": "Which of the following is an example of an operating system?",
+    "options": [
+     "Python",
+     "Linux",
+     "HTML",
+     "SQL"
+    ],
+    "answer": 1,
+    "explanation": "Linux is an operating system; Python is a programming language, HTML a markup language and SQL a query language."
+   },
+   {
+    "n": 36,
+    "src": 17,
+    "section": "ICT",
+    "q": "A phishing message typically attempts to:",
+    "options": [
+     "Compress a file",
+     "Trick a user into revealing sensitive information",
+     "Improve network bandwidth",
+     "Encrypt a public website for accessibility"
+    ],
+    "answer": 1,
+    "explanation": "Phishing uses deceptive messages or websites to obtain credentials or other sensitive data."
+   },
+   {
+    "n": 37,
+    "src": 18,
+    "section": "ICT",
+    "q": "Which protocol is primarily used for secure web communication?",
+    "options": [
+     "HTTP",
+     "HTTPS",
+     "FTP",
+     "SMTP"
+    ],
+    "answer": 1,
+    "explanation": "HTTPS uses TLS to protect data exchanged between a browser and a web server."
+   },
+   {
+    "n": 38,
+    "src": 36,
+    "section": "ICT",
+    "q": "In a network, bandwidth refers to:",
+    "options": [
+     "The physical length of a cable",
+     "The data-carrying capacity of a connection",
+     "The number of computer screens",
+     "The age of a server"
+    ],
+    "answer": 1,
+    "explanation": "Bandwidth describes the capacity of a communication link, commonly expressed in bits per second."
+   },
+   {
+    "n": 39,
+    "src": 20,
+    "section": "People, Development & Environment",
+    "q": "Which of the following is a renewable source of energy?",
+    "options": [
+     "Coal",
+     "Natural gas",
+     "Solar energy",
+     "Petroleum"
+    ],
+    "answer": 2,
+    "explanation": "Solar energy is replenished naturally and is renewable."
+   },
+   {
+    "n": 40,
+    "src": 21,
+    "section": "People, Development & Environment",
+    "q": "Eutrophication in a lake is commonly caused by:",
+    "options": [
+     "Excess nutrient inputs",
+     "A decline in atmospheric nitrogen",
+     "Reduced sunlight alone",
+     "A decrease in water temperature"
+    ],
+    "answer": 0,
+    "explanation": "Excess nitrogen and phosphorus stimulate algal growth; decomposition can deplete dissolved oxygen."
+   },
+   {
+    "n": 41,
+    "src": 22,
+    "section": "People, Development & Environment",
+    "q": "The principle of 'polluter pays' means that:",
+    "options": [
+     "Pollution costs should be borne by the polluter",
+     "The state must subsidise all polluting industries",
+     "Consumers alone pay for environmental damage",
+     "Pollution is permitted if taxes are paid"
+    ],
+    "answer": 0,
+    "explanation": "The polluter should bear the costs of preventing, controlling and remedying pollution."
+   },
+   {
+    "n": 42,
+    "src": 23,
+    "section": "People, Development & Environment",
+    "q": "Which gas is the largest contributor to human-caused global warming in terms of total contribution?",
+    "options": [
+     "Carbon dioxide",
+     "Neon",
+     "Helium",
+     "Hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "Carbon dioxide is the largest contributor among long-lived anthropogenic greenhouse gases."
+   },
+   {
+    "n": 43,
+    "src": 24,
+    "section": "People, Development & Environment",
+    "q": "The Sustainable Development Goals were adopted by the United Nations in:",
+    "options": [
+     "2000",
+     "2005",
+     "2015",
+     "2020"
+    ],
+    "answer": 2,
+    "explanation": "The 2030 Agenda and its 17 SDGs were adopted in September 2015."
+   },
+   {
+    "n": 44,
+    "src": 25,
+    "section": "People, Development & Environment",
+    "q": "Which constitutional provision in India directs the state to protect and improve the environment?",
+    "options": [
+     "Article 14",
+     "Article 21",
+     "Article 48A",
+     "Article 368"
+    ],
+    "answer": 2,
+    "explanation": "Article 48A, a Directive Principle, directs the state to protect and improve the environment and safeguard forests and wildlife."
+   },
+   {
+    "n": 45,
+    "src": 26,
+    "section": "Higher Education System",
+    "q": "The University Grants Commission in India is primarily associated with:",
+    "options": [
+     "Regulating school board examinations",
+     "Coordination and maintenance of standards in university education",
+     "Conducting all civil services examinations",
+     "Accrediting every professional course directly"
+    ],
+    "answer": 1,
+    "explanation": "The UGC coordinates and maintains standards of university education and performs related statutory functions."
+   },
+   {
+    "n": 46,
+    "src": 27,
+    "section": "Higher Education System",
+    "q": "NAAC is principally concerned with:",
+    "options": [
+     "Assessment and accreditation of higher education institutions",
+     "Recruitment of school teachers",
+     "National-level banking regulation",
+     "Patent registration"
+    ],
+    "answer": 0,
+    "explanation": "NAAC assesses and accredits higher education institutions in India."
+   },
+   {
+    "n": 47,
+    "src": 42,
+    "section": "Higher Education System",
+    "q": "A university makes lecture recordings accessible with captions and transcripts. This most directly advances:",
+    "options": [
+     "Inclusive access",
+     "Academic ranking",
+     "Commercial advertising",
+     "Research plagiarism"
+    ],
+    "answer": 0,
+    "explanation": "Captions and transcripts support access for learners with hearing, language or varied learning needs."
+   },
+   {
+    "n": 48,
+    "src": null,
+    "section": "Higher Education System",
+    "q": "NEP 2020 aims to raise the Gross Enrolment Ratio in higher education (including vocational education) to:",
+    "options": [
+     "35% by 2030",
+     "50% by 2035",
+     "60% by 2040",
+     "75% by 2047"
+    ],
+    "answer": 1,
+    "explanation": "NEP 2020 sets a target of 50% GER in higher education, including vocational education, by 2035."
+   },
+   {
+    "n": 49,
+    "src": null,
+    "section": "Higher Education System",
+    "q": "SWAYAM is best described as:",
+    "options": [
+     "India's national platform for online courses (MOOCs)",
+     "A teacher-recruitment examination",
+     "A university ranking framework",
+     "A research-funding agency"
+    ],
+    "answer": 0,
+    "explanation": "SWAYAM, run by the Ministry of Education, hosts free online courses from school to postgraduate level."
+   },
+   {
+    "n": 50,
+    "src": null,
+    "section": "Higher Education System",
+    "q": "The Academic Bank of Credits (ABC) is designed to:",
+    "options": [
+     "Lend money to students for fees",
+     "Digitally store academic credits earned by students so they can be transferred and counted",
+     "Rank colleges by research output",
+     "Replace university examinations"
+    ],
+    "answer": 1,
+    "explanation": "ABC stores credits digitally, supporting multiple entry–exit and credit transfer as envisaged by NEP 2020."
+   }
+  ]
+ },
+ "paper2": {
+  "id": "paper2",
+  "mock": "Fresh Full Practice Mock",
+  "title": "Paper II",
+  "subtitle": "Code 90 — Political Science incl. International Relations",
+  "minutes": 120,
+  "marksPerQ": 2,
+  "groups": {},
+  "questions": [
+   {
+    "n": 1,
+    "src": 1,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Which assumption is central to classical realism as associated with Hans Morgenthau?",
+    "options": [
+     "International politics is insulated from human nature",
+     "Politics is governed by objective laws rooted in human nature",
+     "Economic interdependence eliminates conflict",
+     "Institutions always override power"
+    ],
+    "answer": 1,
+    "explanation": "Morgenthau links political behaviour to enduring features of human nature and treats interest defined in terms of power as a central analytical guide."
+   },
+   {
+    "n": 2,
+    "src": 2,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "In Kenneth Waltz's structural realism, the principal organising principle of the international system is:",
+    "options": [
+     "Hierarchy",
+     "Anarchy",
+     "Collective identity",
+     "World government"
+    ],
+    "answer": 1,
+    "explanation": "Neorealism treats the international system as anarchic: there is no central authority above sovereign states."
+   },
+   {
+    "n": 3,
+    "src": 3,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Which proposition best reflects defensive realism?",
+    "options": [
+     "States should maximise power without limit",
+     "Excessive expansion can provoke balancing and reduce security",
+     "All states seek ideological conversion",
+     "International institutions abolish anarchy"
+    ],
+    "answer": 1,
+    "explanation": "Defensive realism argues that overexpansion can trigger counter-balancing and undermine a state's security."
+   },
+   {
+    "n": 4,
+    "src": 4,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Robert Keohane and Joseph Nye's concept of complex interdependence highlights:",
+    "options": [
+     "Only military force matters",
+     "Multiple channels connect societies and military force may be less useful in some issue areas",
+     "States never cooperate",
+     "International institutions are irrelevant"
+    ],
+    "answer": 1,
+    "explanation": "Complex interdependence stresses multiple channels, the absence of a strict issue hierarchy and limited utility of military force in certain relations."
+   },
+   {
+    "n": 5,
+    "src": 5,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "For Alexander Wendt, the claim that 'anarchy is what states make of it' means that:",
+    "options": [
+     "Anarchy has one fixed behavioural consequence",
+     "State interaction and shared ideas shape the meaning of anarchy",
+     "Geography alone determines identity",
+     "International law creates a world state"
+    ],
+    "answer": 1,
+    "explanation": "Wendt's constructivism argues that meanings, identities and interests are socially constructed through interaction."
+   },
+   {
+    "n": 6,
+    "src": 7,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "The English School's concept of an 'international society' refers to:",
+    "options": [
+     "A world government with compulsory authority",
+     "States sharing rules, institutions and understandings despite anarchy",
+     "A system without diplomacy",
+     "A global market without states"
+    ],
+    "answer": 1,
+    "explanation": "The English School argues that states form an international society when they recognise common rules and institutions."
+   },
+   {
+    "n": 7,
+    "src": 8,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Which statement best captures the difference between a system-level and a unit-level explanation?",
+    "options": [
+     "System-level explanations focus on international structure; unit-level explanations focus on actors within it",
+     "Both mean the same thing",
+     "Unit-level explanations exclude domestic politics",
+     "System-level explanations focus only on individual leaders"
+    ],
+    "answer": 0,
+    "explanation": "System-level analysis explains outcomes through the structure and distribution of capabilities; unit-level analysis examines states, leaders or domestic factors."
+   },
+   {
+    "n": 8,
+    "src": 9,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "The 'security dilemma' occurs when:",
+    "options": [
+     "One state's defensive measures are interpreted by others as threatening, prompting reciprocal insecurity",
+     "All states share identical threat perceptions",
+     "A treaty automatically guarantees peace",
+     "Economic sanctions always succeed"
+    ],
+    "answer": 0,
+    "explanation": "Defensive actions can appear offensive to others, generating spirals of mistrust and arms competition."
+   },
+   {
+    "n": 9,
+    "src": 10,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Which of the following is most closely associated with the Copenhagen School's broadened security agenda?",
+    "options": [
+     "Securitisation",
+     "Democratic peace",
+     "Balance of trade",
+     "Dependency ratio"
+    ],
+    "answer": 0,
+    "explanation": "Securitisation theory examines how issues are framed as existential threats and moved into emergency politics."
+   },
+   {
+    "n": 10,
+    "src": 77,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "In dependency theory, underdevelopment is explained primarily through:",
+    "options": [
+     "The absence of cultural identity alone",
+     "Unequal structural relations between core and peripheral economies",
+     "A universal lack of natural resources",
+     "The complete absence of international trade"
+    ],
+    "answer": 1,
+    "explanation": "Dependency approaches focus on how unequal global economic structures reproduce dependence and underdevelopment."
+   },
+   {
+    "n": 11,
+    "src": 78,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "Which proposition is most consistent with democratic peace theory?",
+    "options": [
+     "Democracies never fight any wars",
+     "Mature liberal democracies are less likely to fight wars against one another",
+     "Democracies reject international institutions",
+     "Regime type has no relevance to conflict"
+    ],
+    "answer": 1,
+    "explanation": "Democratic peace theory argues that liberal democracies rarely wage war against other liberal democracies, while not claiming they never fight."
+   },
+   {
+    "n": 12,
+    "src": 79,
+    "section": "IR Theories, Concepts & Approaches",
+    "q": "A constructivist explanation of a state's foreign policy would give particular attention to:",
+    "options": [
+     "Identity, norms and shared meanings",
+     "Only the distribution of material capabilities",
+     "Geographical distance alone",
+     "The price of oil alone"
+    ],
+    "answer": 0,
+    "explanation": "Constructivists examine how identities, norms and intersubjective meanings shape interests and behaviour."
+   },
+   {
+    "n": 13,
+    "src": 11,
+    "section": "International History & Chronology",
+    "q": "Arrange the following in chronological order: (i) Treaty of Westphalia (ii) Congress of Vienna (iii) Treaty of Versailles (iv) UN Charter.",
+    "options": [
+     "i, ii, iii, iv",
+     "ii, i, iv, iii",
+     "i, iii, ii, iv",
+     "iii, ii, i, iv"
+    ],
+    "answer": 0,
+    "explanation": "Westphalia 1648; Vienna 1814–15; Versailles 1919; UN Charter 1945."
+   },
+   {
+    "n": 14,
+    "src": 12,
+    "section": "International History & Chronology",
+    "q": "The Congress of Vienna (1814–15) is most closely associated with:",
+    "options": [
+     "The creation of the League of Nations",
+     "Restoration and balance-of-power diplomacy after the Napoleonic Wars",
+     "The end of the Cold War",
+     "The founding of NATO"
+    ],
+    "answer": 1,
+    "explanation": "The Vienna settlement sought to restore dynastic legitimacy and establish a balance of power in post-Napoleonic Europe."
+   },
+   {
+    "n": 15,
+    "src": 13,
+    "section": "International History & Chronology",
+    "q": "The Treaty of Versailles was signed in:",
+    "options": [
+     "1914",
+     "1917",
+     "1919",
+     "1923"
+    ],
+    "answer": 2,
+    "explanation": "The Treaty of Versailles was signed on 28 June 1919."
+   },
+   {
+    "n": 16,
+    "src": 14,
+    "section": "International History & Chronology",
+    "q": "The policy of containment is most closely associated with the early Cold War strategy of:",
+    "options": [
+     "The United States",
+     "The Soviet Union",
+     "Non-Aligned Movement",
+     "The League of Nations"
+    ],
+    "answer": 0,
+    "explanation": "US containment aimed to prevent further expansion of Soviet influence."
+   },
+   {
+    "n": 17,
+    "src": 15,
+    "section": "International History & Chronology",
+    "q": "The Bandung Conference of 1955 is significant because it:",
+    "options": [
+     "Established the Warsaw Pact",
+     "Advanced Afro-Asian solidarity and anti-colonial cooperation",
+     "Created the European Union",
+     "Ended the Korean War"
+    ],
+    "answer": 1,
+    "explanation": "Bandung brought Asian and African states together around anti-colonialism, sovereignty and peaceful coexistence."
+   },
+   {
+    "n": 18,
+    "src": 16,
+    "section": "International History & Chronology",
+    "q": "Which event is generally regarded as a major symbolic marker of the end of the Cold War in Europe?",
+    "options": [
+     "Construction of the Berlin Wall",
+     "Fall of the Berlin Wall",
+     "Cuban Missile Crisis",
+     "Formation of NATO"
+    ],
+    "answer": 1,
+    "explanation": "The Berlin Wall opened in November 1989, becoming a powerful symbol of the collapse of the Cold War division of Europe."
+   },
+   {
+    "n": 19,
+    "src": 17,
+    "section": "International History & Chronology",
+    "q": "The Truman Doctrine was announced in:",
+    "options": [
+     "1945",
+     "1947",
+     "1955",
+     "1962"
+    ],
+    "answer": 1,
+    "explanation": "The Truman Doctrine was articulated in 1947, initially in relation to support for Greece and Turkey."
+   },
+   {
+    "n": 20,
+    "src": 18,
+    "section": "International History & Chronology",
+    "q": "Which sequence is chronologically correct?",
+    "options": [
+     "Korean War begins – Cuban Missile Crisis – Soviet invasion of Afghanistan – dissolution of USSR",
+     "Cuban Missile Crisis – Korean War begins – dissolution of USSR – Soviet invasion of Afghanistan",
+     "Soviet invasion of Afghanistan – Korean War begins – Cuban Missile Crisis – dissolution of USSR",
+     "Dissolution of USSR – Cuban Missile Crisis – Korean War begins – Soviet invasion of Afghanistan"
+    ],
+    "answer": 0,
+    "explanation": "The sequence is 1950, 1962, 1979 and 1991."
+   },
+   {
+    "n": 21,
+    "src": 19,
+    "section": "International History & Chronology",
+    "q": "The Non-Aligned Movement's first summit was held at:",
+    "options": [
+     "Belgrade, 1961",
+     "Cairo, 1955",
+     "Jakarta, 1967",
+     "New Delhi, 1971"
+    ],
+    "answer": 0,
+    "explanation": "The first NAM summit took place in Belgrade in 1961."
+   },
+   {
+    "n": 22,
+    "src": 20,
+    "section": "International History & Chronology",
+    "q": "Which agreement formally established the European Economic Community?",
+    "options": [
+     "Treaty of Rome",
+     "Maastricht Treaty",
+     "Lisbon Treaty",
+     "Treaty of Nice"
+    ],
+    "answer": 0,
+    "explanation": "The 1957 Treaty of Rome established the EEC; Maastricht later created the European Union."
+   },
+   {
+    "n": 23,
+    "src": 31,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "In Clausewitz's formulation, war is:",
+    "options": [
+     "An autonomous activity unrelated to politics",
+     "The continuation of politics by other means",
+     "A purely economic transaction",
+     "Always irrational and purposeless"
+    ],
+    "answer": 1,
+    "explanation": "Clausewitz famously described war as the continuation of political intercourse by other means."
+   },
+   {
+    "n": 24,
+    "src": 32,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "The concept of deterrence rests most directly on:",
+    "options": [
+     "The certainty that war will occur",
+     "The ability and credibility to impose unacceptable costs to dissuade an action",
+     "The abolition of military capability",
+     "The absence of communication"
+    ],
+    "answer": 1,
+    "explanation": "Deterrence seeks to prevent an action by convincing an adversary that its costs will outweigh benefits."
+   },
+   {
+    "n": 25,
+    "src": 33,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Mutually Assured Destruction (MAD) assumes that:",
+    "options": [
+     "One side can disarm the other without retaliation",
+     "Both sides retain a survivable retaliatory nuclear capability",
+     "Nuclear weapons are used only tactically",
+     "Missile defence makes retaliation impossible"
+    ],
+    "answer": 1,
+    "explanation": "MAD relies on the prospect of devastating retaliation by both sides, making a first strike irrational."
+   },
+   {
+    "n": 26,
+    "src": 34,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Which thinker is associated with the idea of 'indirect approach' in military strategy?",
+    "options": [
+     "B. H. Liddell Hart",
+     "Alfred Thayer Mahan",
+     "Giulio Douhet",
+     "J. F. C. Fuller"
+    ],
+    "answer": 0,
+    "explanation": "Liddell Hart developed the indirect approach, emphasising dislocation and avoiding direct strength-on-strength confrontation."
+   },
+   {
+    "n": 27,
+    "src": 35,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Alfred Thayer Mahan is most closely associated with:",
+    "options": [
+     "Sea power",
+     "Air power",
+     "Guerrilla warfare",
+     "Nuclear deterrence"
+    ],
+    "answer": 0,
+    "explanation": "Mahan emphasised command of the sea and maritime power as foundations of national influence."
+   },
+   {
+    "n": 28,
+    "src": 36,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Kautilya's Arthashastra discusses the mandala theory primarily in relation to:",
+    "options": [
+     "Patterns of interstate relations and statecraft",
+     "International monetary institutions",
+     "Collective security under the UN",
+     "Postcolonial identity"
+    ],
+    "answer": 0,
+    "explanation": "The mandala model analyses neighbouring states, potential allies and adversaries in strategic statecraft."
+   },
+   {
+    "n": 29,
+    "src": 37,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "The principle of 'minimum credible deterrence' in India's nuclear doctrine implies:",
+    "options": [
+     "An unlimited nuclear arsenal",
+     "A capability sufficient to deter, maintained at a restrained level",
+     "First use in every conflict",
+     "Nuclear disarmament without any retaliatory capacity"
+    ],
+    "answer": 1,
+    "explanation": "Minimum credible deterrence seeks a survivable and credible retaliatory capability without pursuing numerical parity."
+   },
+   {
+    "n": 30,
+    "src": 38,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Which treaty prohibits the emplacement of nuclear weapons and other weapons of mass destruction on the seabed and ocean floor?",
+    "options": [
+     "Seabed Arms Control Treaty",
+     "Outer Space Treaty",
+     "Partial Test Ban Treaty",
+     "Chemical Weapons Convention"
+    ],
+    "answer": 0,
+    "explanation": "The 1971 Seabed Arms Control Treaty prohibits placing nuclear weapons and other WMD on the seabed beyond a 12-mile coastal zone."
+   },
+   {
+    "n": 31,
+    "src": 89,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "Which of the following is an example of a confidence-building measure?",
+    "options": [
+     "Hotline communication between military commands",
+     "Surprise mobilisation without notification",
+     "Unannounced missile deployment",
+     "Suspension of all diplomatic contact"
+    ],
+    "answer": 0,
+    "explanation": "Hotlines and prior notification of military exercises reduce misperception and escalation risks."
+   },
+   {
+    "n": 32,
+    "src": 90,
+    "section": "Strategic Studies, Conflict & Security",
+    "q": "The term 'hybrid warfare' generally refers to:",
+    "options": [
+     "The use of conventional and unconventional means, including information and cyber tools, in a coordinated campaign",
+     "Only naval warfare",
+     "A war fought exclusively by mercenaries",
+     "A conflict without political objectives"
+    ],
+    "answer": 0,
+    "explanation": "Hybrid warfare combines military and non-military instruments, often blending conventional, irregular, cyber and information operations."
+   },
+   {
+    "n": 33,
+    "src": 39,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "Article 51 of the UN Charter recognises:",
+    "options": [
+     "The right of individual or collective self-defence if an armed attack occurs",
+     "The permanent veto of the General Assembly",
+     "The jurisdiction of the ICJ over all disputes",
+     "The power of the Secretary-General to declare war"
+    ],
+    "answer": 0,
+    "explanation": "Article 51 preserves the inherent right of individual or collective self-defence pending Security Council action."
+   },
+   {
+    "n": 34,
+    "src": 40,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The International Court of Justice differs from the International Criminal Court because the ICJ primarily:",
+    "options": [
+     "Tries individuals for genocide",
+     "Settles legal disputes between states and gives advisory opinions",
+     "Enforces trade sanctions",
+     "Investigates all armed conflicts"
+    ],
+    "answer": 1,
+    "explanation": "The ICJ is the principal judicial organ of the UN and hears contentious cases between states; the ICC prosecutes individuals."
+   },
+   {
+    "n": 35,
+    "src": 41,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "Which UN organ has primary responsibility for the maintenance of international peace and security?",
+    "options": [
+     "Economic and Social Council",
+     "Security Council",
+     "General Assembly",
+     "Secretariat"
+    ],
+    "answer": 1,
+    "explanation": "The UN Charter assigns primary responsibility for international peace and security to the Security Council."
+   },
+   {
+    "n": 36,
+    "src": 42,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The veto in the UN Security Council is held by:",
+    "options": [
+     "All elected members",
+     "The five permanent members",
+     "The Secretary-General",
+     "The General Assembly President"
+    ],
+    "answer": 1,
+    "explanation": "The P5—China, France, Russia, the UK and the US—hold the veto on substantive resolutions."
+   },
+   {
+    "n": 37,
+    "src": 43,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The World Trade Organization was established in:",
+    "options": [
+     "1944",
+     "1947",
+     "1995",
+     "2001"
+    ],
+    "answer": 2,
+    "explanation": "The WTO began operations on 1 January 1995, succeeding the GATT framework."
+   },
+   {
+    "n": 38,
+    "src": 44,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The Bretton Woods Conference led to the establishment of:",
+    "options": [
+     "IMF and International Bank for Reconstruction and Development",
+     "WTO and UNCTAD",
+     "NATO and OECD",
+     "WHO and UNESCO"
+    ],
+    "answer": 0,
+    "explanation": "The 1944 Bretton Woods Conference laid the foundations for the IMF and the IBRD, now part of the World Bank Group."
+   },
+   {
+    "n": 39,
+    "src": 46,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The principle of 'common but differentiated responsibilities' is most closely associated with:",
+    "options": [
+     "International environmental governance",
+     "Nuclear non-proliferation",
+     "Maritime boundary delimitation",
+     "International refugee law"
+    ],
+    "answer": 0,
+    "explanation": "The principle recognises shared environmental responsibilities while differentiating them according to capabilities and historical contributions."
+   },
+   {
+    "n": 40,
+    "src": 83,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The Responsibility to Protect (R2P) framework was endorsed politically at the UN World Summit in:",
+    "options": [
+     "1995",
+     "2000",
+     "2005",
+     "2015"
+    ],
+    "answer": 2,
+    "explanation": "The 2005 World Summit Outcome recognised the responsibility to protect populations from genocide, war crimes, ethnic cleansing and crimes against humanity."
+   },
+   {
+    "n": 41,
+    "src": 84,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "Which of the following best captures the idea of 'global governance'?",
+    "options": [
+     "A single world government with sovereign authority",
+     "Rules, institutions and practices through which global issues are managed without a world government",
+     "The end of state sovereignty",
+     "A system limited to international trade"
+    ],
+    "answer": 1,
+    "explanation": "Global governance describes coordination through formal and informal institutions and actors in the absence of a central world government."
+   },
+   {
+    "n": 42,
+    "src": 85,
+    "section": "UN, International Organisations & Global Governance",
+    "q": "The Non-Proliferation Treaty (NPT) entered into force in:",
+    "options": [
+     "1963",
+     "1968",
+     "1970",
+     "1995"
+    ],
+    "answer": 2,
+    "explanation": "The NPT opened for signature in 1968 and entered into force on 5 March 1970."
+   },
+   {
+    "n": 43,
+    "src": 55,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The 1972 Simla Agreement between India and Pakistan followed the:",
+    "options": [
+     "1965 war",
+     "1971 war",
+     "Kargil conflict",
+     "Pulwama attack"
+    ],
+    "answer": 1,
+    "explanation": "The Simla Agreement was signed in July 1972 after the 1971 India-Pakistan war."
+   },
+   {
+    "n": 44,
+    "src": 56,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The Gujral Doctrine is associated with India's policy towards:",
+    "options": [
+     "Neighbouring countries",
+     "The European Union",
+     "Latin America",
+     "The Arctic Council"
+    ],
+    "answer": 0,
+    "explanation": "The doctrine emphasised unilateral accommodation and non-reciprocity by India towards smaller South Asian neighbours."
+   },
+   {
+    "n": 45,
+    "src": 57,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The Look East Policy, initiated in the early 1990s, was later broadened as the:",
+    "options": [
+     "Act East Policy",
+     "Neighbourhood First Policy",
+     "Connect Central Asia Policy",
+     "Think West Policy"
+    ],
+    "answer": 0,
+    "explanation": "India's Look East approach was upgraded to Act East in 2014, with stronger emphasis on connectivity, security and implementation."
+   },
+   {
+    "n": 46,
+    "src": 58,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The India-US Civil Nuclear Initiative is commonly associated with the agreement reached in:",
+    "options": [
+     "2005–08",
+     "1991–93",
+     "2010–12",
+     "2018–20"
+    ],
+    "answer": 0,
+    "explanation": "The initiative was announced in 2005, with the 123 Agreement and Nuclear Suppliers Group waiver in 2008."
+   },
+   {
+    "n": 47,
+    "src": 59,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The Indo-Pacific Oceans Initiative (IPOI) was announced by India in:",
+    "options": [
+     "2014",
+     "2017",
+     "2019",
+     "2022"
+    ],
+    "answer": 2,
+    "explanation": "India announced the IPOI at the East Asia Summit in 2019."
+   },
+   {
+    "n": 48,
+    "src": 60,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The Quad comprises India, Japan, Australia and:",
+    "options": [
+     "United States",
+     "United Kingdom",
+     "France",
+     "Indonesia"
+    ],
+    "answer": 0,
+    "explanation": "The Quadrilateral Security Dialogue includes India, Japan, Australia and the United States."
+   },
+   {
+    "n": 49,
+    "src": 75,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The principle of 'strategic autonomy' in India's foreign policy most closely refers to:",
+    "options": [
+     "Avoiding all international partnerships",
+     "Retaining independent judgement and decision-making while engaging multiple partners",
+     "Joining a permanent military bloc",
+     "Replacing diplomacy with economic sanctions"
+    ],
+    "answer": 1,
+    "explanation": "Strategic autonomy emphasises independent choices and diversified partnerships rather than rigid bloc alignment."
+   },
+   {
+    "n": 50,
+    "src": 94,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "Which of the following best explains the concept of 'non-reciprocity' in the Gujral Doctrine?",
+    "options": [
+     "India expected equal concessions from smaller neighbours",
+     "India would extend unilateral accommodation to smaller neighbours in appropriate circumstances",
+     "India would avoid all regional diplomacy",
+     "India would place all neighbours under a common currency"
+    ],
+    "answer": 1,
+    "explanation": "Non-reciprocity meant India would not insist on strict quid pro quo from smaller neighbours in bilateral relations."
+   },
+   {
+    "n": 51,
+    "src": 98,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The 1991 economic reforms in India are most closely associated with:",
+    "options": [
+     "Liberalisation, privatisation and globalisation",
+     "Complete nationalisation of industry",
+     "Withdrawal from the world economy",
+     "Abolition of the rupee"
+    ],
+    "answer": 0,
+    "explanation": "The 1991 reforms initiated a major programme of liberalisation, deregulation and greater integration with the global economy."
+   },
+   {
+    "n": 52,
+    "src": 99,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "Which of the following is most closely associated with India's 'Neighbourhood First' policy?",
+    "options": [
+     "Prioritising engagement with immediate neighbours",
+     "Replacing the UN system",
+     "Ending connectivity projects",
+     "Restricting all regional trade"
+    ],
+    "answer": 0,
+    "explanation": "Neighbourhood First places India's immediate neighbourhood at the centre of diplomatic and development engagement."
+   },
+   {
+    "n": 53,
+    "src": null,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "The Panchsheel principles were first formally set out in the 1954 agreement between India and:",
+    "options": [
+     "Nepal",
+     "China",
+     "Sri Lanka",
+     "Myanmar"
+    ],
+    "answer": 1,
+    "explanation": "The five principles of peaceful coexistence appeared in the 1954 India–China agreement on trade with the Tibet region."
+   },
+   {
+    "n": 54,
+    "src": null,
+    "section": "India's Foreign Policy & Bilateral Relations",
+    "q": "India's 'Connect Central Asia' policy was announced in:",
+    "options": [
+     "2004",
+     "2008",
+     "2012",
+     "2016"
+    ],
+    "answer": 2,
+    "explanation": "It was outlined in 2012 (Bishkek) to deepen India's political, economic and connectivity links with Central Asia."
+   },
+   {
+    "n": 55,
+    "src": 51,
+    "section": "South Asia",
+    "q": "BIMSTEC connects countries around:",
+    "options": [
+     "Bay of Bengal",
+     "Black Sea",
+     "Baltic Sea",
+     "Mediterranean Sea"
+    ],
+    "answer": 0,
+    "explanation": "BIMSTEC is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation."
+   },
+   {
+    "n": 56,
+    "src": 53,
+    "section": "South Asia",
+    "q": "The South Asian Association for Regional Cooperation (SAARC) was established in:",
+    "options": [
+     "1985",
+     "1991",
+     "1997",
+     "2001"
+    ],
+    "answer": 0,
+    "explanation": "SAARC was established in December 1985 with its first summit in Dhaka."
+   },
+   {
+    "n": 57,
+    "src": 95,
+    "section": "South Asia",
+    "q": "Which pair is correctly matched?",
+    "options": [
+     "SAARC — Dhaka Declaration, 1985",
+     "ASEAN — Treaty of Rome, 1957",
+     "AU — Maastricht Treaty, 1992",
+     "NATO — Bandung Declaration, 1955"
+    ],
+    "answer": 0,
+    "explanation": "The first SAARC summit was held in Dhaka in December 1985; the other pairings mismatch institutions and treaties."
+   },
+   {
+    "n": 58,
+    "src": null,
+    "section": "South Asia",
+    "q": "The Indus Waters Treaty of 1960 between India and Pakistan was brokered by:",
+    "options": [
+     "The United Nations",
+     "The World Bank",
+     "The Commonwealth",
+     "The United States alone"
+    ],
+    "answer": 1,
+    "explanation": "The World Bank facilitated the treaty and remains a signatory with defined roles in dispute settlement."
+   },
+   {
+    "n": 59,
+    "src": null,
+    "section": "South Asia",
+    "q": "The India–Bangladesh Land Boundary Agreement was implemented in 2015 through the:",
+    "options": [
+     "100th Constitutional Amendment",
+     "73rd Constitutional Amendment",
+     "Simla Agreement",
+     "Farakka Accord"
+    ],
+    "answer": 0,
+    "explanation": "The 100th Amendment Act, 2015 gave effect to the exchange of enclaves under the 1974 agreement and 2011 protocol."
+   },
+   {
+    "n": 60,
+    "src": null,
+    "section": "South Asia",
+    "q": "The SAARC Secretariat is located in:",
+    "options": [
+     "Dhaka",
+     "Colombo",
+     "Kathmandu",
+     "New Delhi"
+    ],
+    "answer": 2,
+    "explanation": "The SAARC Secretariat was set up in Kathmandu in 1987."
+   },
+   {
+    "n": 61,
+    "src": null,
+    "section": "South Asia",
+    "q": "The Kartarpur Corridor, opened in 2019, connects India with a gurdwara in:",
+    "options": [
+     "Bangladesh",
+     "Pakistan",
+     "Nepal",
+     "Afghanistan"
+    ],
+    "answer": 1,
+    "explanation": "It links Dera Baba Nanak in Punjab with Gurdwara Darbar Sahib, Kartarpur, in Pakistan."
+   },
+   {
+    "n": 62,
+    "src": null,
+    "section": "South Asia",
+    "q": "Hambantota port, leased to a Chinese company in 2017, is located in:",
+    "options": [
+     "Myanmar",
+     "Maldives",
+     "Sri Lanka",
+     "Bangladesh"
+    ],
+    "answer": 2,
+    "explanation": "Sri Lanka leased Hambantota on a 99-year arrangement after difficulty servicing debt on the project."
+   },
+   {
+    "n": 63,
+    "src": 50,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "Which of the following countries is not a member of ASEAN?",
+    "options": [
+     "Thailand",
+     "Vietnam",
+     "Bangladesh",
+     "Indonesia"
+    ],
+    "answer": 2,
+    "explanation": "Thailand, Vietnam and Indonesia are ASEAN members; Bangladesh is not a member."
+   },
+   {
+    "n": 64,
+    "src": 61,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "The Treaty of Amity and Cooperation in Southeast Asia is associated with:",
+    "options": [
+     "ASEAN",
+     "SAARC",
+     "NATO",
+     "OAS"
+    ],
+    "answer": 0,
+    "explanation": "The TAC, signed in 1976, establishes principles such as mutual respect, non-interference and peaceful settlement among parties."
+   },
+   {
+    "n": 65,
+    "src": 62,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "The South China Sea dispute involves overlapping claims concerning maritime features and zones. Which legal framework is central to maritime entitlements?",
+    "options": [
+     "UNCLOS",
+     "NPT",
+     "CFE Treaty",
+     "Rome Statute"
+    ],
+    "answer": 0,
+    "explanation": "The UN Convention on the Law of the Sea provides the legal framework for maritime zones and entitlements."
+   },
+   {
+    "n": 66,
+    "src": 76,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "Which of the following best describes the 'Indo-Pacific' as a strategic concept?",
+    "options": [
+     "A purely geographical label with no policy meaning",
+     "A framework linking the Indian and Pacific Ocean regions through connectivity, security and economic interests",
+     "A formal military alliance",
+     "A treaty organisation created by the UN"
+    ],
+    "answer": 1,
+    "explanation": "The concept connects two oceanic theatres and frames debates about maritime security, connectivity, rules and regional order."
+   },
+   {
+    "n": 67,
+    "src": null,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "ASEAN was founded in 1967 through the:",
+    "options": [
+     "Bali Concord",
+     "Bangkok Declaration",
+     "Manila Declaration",
+     "Kuala Lumpur Declaration"
+    ],
+    "answer": 1,
+    "explanation": "The Bangkok Declaration of 8 August 1967 established ASEAN."
+   },
+   {
+    "n": 68,
+    "src": null,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "The ASEAN Secretariat is located in:",
+    "options": [
+     "Bangkok",
+     "Singapore",
+     "Jakarta",
+     "Manila"
+    ],
+    "answer": 2,
+    "explanation": "The ASEAN Secretariat is in Jakarta, Indonesia."
+   },
+   {
+    "n": 69,
+    "src": null,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "Which country withdrew from the Regional Comprehensive Economic Partnership (RCEP) negotiations in 2019?",
+    "options": [
+     "India",
+     "Japan",
+     "Australia",
+     "Vietnam"
+    ],
+    "answer": 0,
+    "explanation": "India withdrew in November 2019, citing concerns about trade deficits and market access."
+   },
+   {
+    "n": 70,
+    "src": null,
+    "section": "Southeast Asia & Indo-Pacific",
+    "q": "The 2016 South China Sea arbitration award under UNCLOS was in a case brought by:",
+    "options": [
+     "Vietnam against China",
+     "The Philippines against China",
+     "Malaysia against China",
+     "Indonesia against China"
+    ],
+    "answer": 1,
+    "explanation": "The Philippines initiated the case; the tribunal ruled that China's 'nine-dash line' had no legal basis under UNCLOS."
+   },
+   {
+    "n": 71,
+    "src": 52,
+    "section": "West Asia",
+    "q": "Which country is not a member of the Gulf Cooperation Council?",
+    "options": [
+     "Oman",
+     "Qatar",
+     "Iraq",
+     "Bahrain"
+    ],
+    "answer": 2,
+    "explanation": "The GCC comprises Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates; Iraq is not a member."
+   },
+   {
+    "n": 72,
+    "src": 63,
+    "section": "West Asia",
+    "q": "The Abraham Accords initially normalised relations between Israel and:",
+    "options": [
+     "United Arab Emirates and Bahrain",
+     "Iran and Iraq",
+     "Saudi Arabia and Qatar",
+     "Egypt and Jordan"
+    ],
+    "answer": 0,
+    "explanation": "The 2020 Abraham Accords established diplomatic normalisation between Israel and the UAE and Bahrain, with other arrangements following."
+   },
+   {
+    "n": 73,
+    "src": 64,
+    "section": "West Asia",
+    "q": "The Gulf Cooperation Council was established in:",
+    "options": [
+     "1971",
+     "1981",
+     "1991",
+     "2001"
+    ],
+    "answer": 1,
+    "explanation": "The GCC was founded in May 1981."
+   },
+   {
+    "n": 74,
+    "src": 74,
+    "section": "West Asia",
+    "q": "The 2015 Iran nuclear agreement was formally known as:",
+    "options": [
+     "Joint Comprehensive Plan of Action",
+     "Comprehensive Test Ban Treaty",
+     "Treaty on the Non-Proliferation of Nuclear Weapons",
+     "Strategic Arms Reduction Treaty"
+    ],
+    "answer": 0,
+    "explanation": "The JCPOA was concluded in 2015 between Iran and the E3/EU+3."
+   },
+   {
+    "n": 75,
+    "src": null,
+    "section": "West Asia",
+    "q": "The Camp David Accords of 1978 were concluded between Israel and:",
+    "options": [
+     "Jordan",
+     "Syria",
+     "Egypt",
+     "Lebanon"
+    ],
+    "answer": 2,
+    "explanation": "The US-mediated Camp David Accords led to the 1979 Egypt–Israel peace treaty."
+   },
+   {
+    "n": 76,
+    "src": null,
+    "section": "West Asia",
+    "q": "The Oslo Accords (1993) were signed between Israel and:",
+    "options": [
+     "Egypt",
+     "The Palestine Liberation Organization",
+     "Jordan",
+     "Hezbollah"
+    ],
+    "answer": 1,
+    "explanation": "Oslo I established mutual recognition between Israel and the PLO and an interim self-government framework."
+   },
+   {
+    "n": 77,
+    "src": null,
+    "section": "West Asia",
+    "q": "Chabahar port, developed with Indian participation, is located in:",
+    "options": [
+     "Oman",
+     "Iran",
+     "Pakistan",
+     "UAE"
+    ],
+    "answer": 1,
+    "explanation": "Chabahar is on Iran's south-eastern coast and gives India a route to Afghanistan and Central Asia that bypasses Pakistan."
+   },
+   {
+    "n": 78,
+    "src": 49,
+    "section": "Africa",
+    "q": "The African Union replaced the:",
+    "options": [
+     "Organisation of African Unity",
+     "Economic Community of West African States",
+     "African Development Bank",
+     "Southern African Development Community"
+    ],
+    "answer": 0,
+    "explanation": "The African Union was formally launched in 2002, succeeding the OAU."
+   },
+   {
+    "n": 79,
+    "src": 65,
+    "section": "Africa",
+    "q": "The Organisation of African Unity was established in:",
+    "options": [
+     "1945",
+     "1963",
+     "1975",
+     "2002"
+    ],
+    "answer": 1,
+    "explanation": "The OAU was founded in 1963; it was succeeded by the African Union in 2002."
+   },
+   {
+    "n": 80,
+    "src": 66,
+    "section": "Africa",
+    "q": "The African Continental Free Trade Area (AfCFTA) primarily aims to:",
+    "options": [
+     "Create a continent-wide market for goods and services",
+     "Establish a common African army",
+     "Replace the African Union",
+     "Create a single currency immediately"
+    ],
+    "answer": 0,
+    "explanation": "AfCFTA seeks to deepen intra-African trade and economic integration through a continental market."
+   },
+   {
+    "n": 81,
+    "src": null,
+    "section": "Africa",
+    "q": "The headquarters of the African Union is in:",
+    "options": [
+     "Nairobi",
+     "Addis Ababa",
+     "Pretoria",
+     "Abuja"
+    ],
+    "answer": 1,
+    "explanation": "The AU, like the OAU before it, is headquartered in Addis Ababa, Ethiopia."
+   },
+   {
+    "n": 82,
+    "src": null,
+    "section": "Africa",
+    "q": "Nelson Mandela became South Africa's first democratically elected president in:",
+    "options": [
+     "1990",
+     "1992",
+     "1994",
+     "1996"
+    ],
+    "answer": 2,
+    "explanation": "The 1994 elections, the first held with universal franchise, ended apartheid rule."
+   },
+   {
+    "n": 83,
+    "src": 69,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "The European Union's common currency, the euro, was introduced for electronic transactions in:",
+    "options": [
+     "1993",
+     "1999",
+     "2004",
+     "2009"
+    ],
+    "answer": 1,
+    "explanation": "The euro was introduced as an accounting and electronic currency in 1999; notes and coins followed in 2002."
+   },
+   {
+    "n": 84,
+    "src": 70,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "NATO's Article 5 concerns:",
+    "options": [
+     "Collective defence",
+     "Nuclear test bans",
+     "Free trade",
+     "Refugee protection"
+    ],
+    "answer": 0,
+    "explanation": "Article 5 treats an armed attack against one or more allies as an attack against them all, subject to each ally's response."
+   },
+   {
+    "n": 85,
+    "src": 71,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "The Treaty on European Union, commonly known as the Maastricht Treaty, entered into force in:",
+    "options": [
+     "1986",
+     "1993",
+     "1999",
+     "2004"
+    ],
+    "answer": 1,
+    "explanation": "The Maastricht Treaty entered into force on 1 November 1993 and formally established the European Union."
+   },
+   {
+    "n": 86,
+    "src": 72,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "The Commonwealth of Independent States emerged following the dissolution of the:",
+    "options": [
+     "Soviet Union",
+     "Yugoslavia",
+     "Ottoman Empire",
+     "Austro-Hungarian Empire"
+    ],
+    "answer": 0,
+    "explanation": "The CIS was formed in 1991 by several former Soviet republics after the USSR's dissolution."
+   },
+   {
+    "n": 87,
+    "src": 73,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "Which agreement is associated with the reunification of Germany?",
+    "options": [
+     "Two Plus Four Treaty",
+     "Treaty of Tordesillas",
+     "Treaty of Utrecht",
+     "Locarno Treaties"
+    ],
+    "answer": 0,
+    "explanation": "The Two Plus Four Treaty of 1990 settled the external aspects of German reunification."
+   },
+   {
+    "n": 88,
+    "src": 54,
+    "section": "Europe, Russia & Former Soviet Region",
+    "q": "The Shanghai Cooperation Organisation was founded in 2001 by a group including China, Russia and:",
+    "options": [
+     "Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan",
+     "India, Pakistan, Nepal and Bhutan",
+     "Iran, Iraq, Syria and Lebanon",
+     "Japan, South Korea, Australia and New Zealand"
+    ],
+    "answer": 0,
+    "explanation": "The original SCO members were China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan."
+   },
+   {
+    "n": 89,
+    "src": 67,
+    "section": "Americas",
+    "q": "The Organisation of American States is headquartered in:",
+    "options": [
+     "Washington, D.C.",
+     "New York",
+     "Geneva",
+     "Brasília"
+    ],
+    "answer": 0,
+    "explanation": "The OAS headquarters is in Washington, D.C."
+   },
+   {
+    "n": 90,
+    "src": 68,
+    "section": "Americas",
+    "q": "The Monroe Doctrine (1823) warned European powers against:",
+    "options": [
+     "Further colonisation and intervention in the Americas",
+     "Trade with East Asia",
+     "The creation of the League of Nations",
+     "The expansion of the European Union"
+    ],
+    "answer": 0,
+    "explanation": "The doctrine opposed new European colonisation or intervention in the Western Hemisphere."
+   },
+   {
+    "n": 91,
+    "src": null,
+    "section": "Americas",
+    "q": "The North American Free Trade Agreement (NAFTA) was replaced in 2020 by the:",
+    "options": [
+     "USMCA",
+     "CAFTA",
+     "Mercosur",
+     "Pacific Alliance"
+    ],
+    "answer": 0,
+    "explanation": "The United States–Mexico–Canada Agreement entered into force on 1 July 2020."
+   },
+   {
+    "n": 92,
+    "src": null,
+    "section": "Americas",
+    "q": "Mercosur was established in 1991 by the:",
+    "options": [
+     "Treaty of Asunción",
+     "Treaty of Tlatelolco",
+     "Treaty of Montevideo",
+     "Treaty of Lima"
+    ],
+    "answer": 0,
+    "explanation": "The Treaty of Asunción created Mercosur among Argentina, Brazil, Paraguay and Uruguay."
+   },
+   {
+    "n": 93,
+    "src": 6,
+    "section": "Thinkers, Books & Authors",
+    "q": "Which scholar is most closely associated with the concept of 'hegemony' in critical theory and the question of how consent sustains power?",
+    "options": [
+     "Robert Cox",
+     "Kenneth Waltz",
+     "Hedley Bull",
+     "Morton Kaplan"
+    ],
+    "answer": 0,
+    "explanation": "Robert Cox uses a neo-Gramscian framework to examine how material capabilities, ideas and institutions sustain hegemonic orders."
+   },
+   {
+    "n": 94,
+    "src": 23,
+    "section": "Thinkers, Books & Authors",
+    "q": "Match the scholar with the work: (a) Kenneth Waltz (b) Hedley Bull (c) Robert Keohane (d) Samuel Huntington.",
+    "options": [
+     "a-Man, the State and War; b-The Anarchical Society; c-After Hegemony; d-The Clash of Civilizations",
+     "a-The Anarchical Society; b-After Hegemony; c-The Clash of Civilizations; d-Man, the State and War",
+     "a-After Hegemony; b-Man, the State and War; c-The Anarchical Society; d-The Clash of Civilizations",
+     "a-The Clash of Civilizations; b-The Anarchical Society; c-Man, the State and War; d-After Hegemony"
+    ],
+    "answer": 0,
+    "explanation": "Waltz wrote Man, the State and War; Bull The Anarchical Society; Keohane After Hegemony; Huntington The Clash of Civilizations."
+   },
+   {
+    "n": 95,
+    "src": 26,
+    "section": "Thinkers, Books & Authors",
+    "q": "Which author is associated with Orientalism?",
+    "options": [
+     "Edward Said",
+     "Frantz Fanon",
+     "Aimé Césaire",
+     "Albert Memmi"
+    ],
+    "answer": 0,
+    "explanation": "Edward Said's Orientalism (1978) examines how Western representations constructed the 'Orient'."
+   },
+   {
+    "n": 96,
+    "src": 28,
+    "section": "Thinkers, Books & Authors",
+    "q": "Which work is associated with Immanuel Wallerstein?",
+    "options": [
+     "The Modern World-System",
+     "The Great Transformation",
+     "The Open Society and Its Enemies",
+     "The End of History and the Last Man"
+    ],
+    "answer": 0,
+    "explanation": "Wallerstein's world-systems analysis is developed in The Modern World-System."
+   },
+   {
+    "n": 97,
+    "src": null,
+    "section": "Contemporary International Developments",
+    "q": "The African Union became a permanent member of the G20 at the summit held in 2023 in:",
+    "options": [
+     "Bali",
+     "New Delhi",
+     "Rio de Janeiro",
+     "Johannesburg"
+    ],
+    "answer": 1,
+    "explanation": "The AU was admitted as a permanent G20 member at the New Delhi summit in September 2023."
+   },
+   {
+    "n": 98,
+    "src": null,
+    "section": "Contemporary International Developments",
+    "q": "Which country became NATO's 32nd member in March 2024?",
+    "options": [
+     "Finland",
+     "Sweden",
+     "Ukraine",
+     "Austria"
+    ],
+    "answer": 1,
+    "explanation": "Sweden joined in March 2024, after Finland joined in April 2023."
+   },
+   {
+    "n": 99,
+    "src": null,
+    "section": "Contemporary International Developments",
+    "q": "Which of the following joined BRICS as a full member on 1 January 2024?",
+    "options": [
+     "Ethiopia",
+     "Argentina",
+     "Mexico",
+     "Nigeria"
+    ],
+    "answer": 0,
+    "explanation": "Egypt, Ethiopia, Iran and the UAE joined in January 2024; Argentina declined its invitation."
+   },
+   {
+    "n": 100,
+    "src": null,
+    "section": "Contemporary International Developments",
+    "q": "The India–Middle East–Europe Economic Corridor (IMEC) was announced in 2023 on the sidelines of the:",
+    "options": [
+     "G20 summit in New Delhi",
+     "BRICS summit in Johannesburg",
+     "SCO summit in Astana",
+     "UN General Assembly"
+    ],
+    "answer": 0,
+    "explanation": "IMEC was announced at the G20 New Delhi summit in September 2023 as a rail–shipping connectivity corridor."
+   }
+  ]
+ }
+}

@@ -3,7 +3,16 @@
 (function () {
   "use strict";
 
-  const PAPERS = window.PAPERS;
+  const TESTS = window.TESTS;               // newest first; each has papers {paper1, paper2}
+  let TEST = TESTS[0];
+  let PAPERS = TEST.papers;
+  function useTest(id) { TEST = TESTS.find(t => t.id === id) || TESTS.find(t => t.id === "day1") || TESTS[0]; PAPERS = TEST.papers; return TEST; }
+  function testName(t) { return `${t.label} · ${fmtDay(t.date)}`; }
+  function fmtDay(iso) { return new Date(iso + "T00:00:00").toLocaleDateString([], { weekday: "short", day: "numeric", month: "short" }); }
+  function relDay(iso) {
+    const d = Math.round((new Date(iso + "T00:00:00") - new Date(new Date().toDateString())) / 86400000);
+    return d === 0 ? "Today" : d === -1 ? "Yesterday" : d === 1 ? "Tomorrow" : "";
+  }
   const SESSION_KEY = "ugcnet.session.v3"; // v3: syllabus-blueprint paper (Dec 2026); older in-progress tests are discarded
   const HISTORY_KEY = "ugcnet.history.v1";
   const QUALIFY_PCT = 40; // NTA minimum aggregate for General/EWS (35% for reserved categories)
@@ -39,6 +48,7 @@
 
   const app = document.getElementById("app");
   let session = load(SESSION_KEY);
+  if (session) useTest(session.testId || "day1");
   let tickHandle = null;
   let lastTick = 0;
   let reviewFilter = { paper: "all", status: "all", section: "all" };
@@ -81,6 +91,22 @@
     });
     return shuffle(blocks, rand).flatMap(b => b.idx);
   }
+  function partsHTML(q) {
+    let h = "";
+    if (q.items) {
+      const plain = q.items.every(([k]) => k.length === 1);
+      h += `<div class="q-items ${plain ? "lettered" : "labelled"}">${q.items.map(([k, t]) =>
+        `<div class="q-item"><span class="q-key">${esc(k)}${plain ? "." : ":"}</span><span>${esc(t)}</span></div>`).join("")}</div>`;
+    }
+    if (q.lists) {
+      const L = q.lists, roman = ["I", "II", "III", "IV", "V"];
+      h += `<div class="tbl-wrap"><table class="tbl match-tbl"><thead><tr><th colspan="2">${esc(L.heads[0])}</th><th colspan="2">${esc(L.heads[1])}</th></tr></thead><tbody>
+        ${L.left.map((x, i) => `<tr><td class="mk">${String.fromCharCode(65 + i)}.</td><td>${esc(x)}</td><td class="mk">${roman[i]}.</td><td>${esc(L.right[i])}</td></tr>`).join("")}
+        </tbody></table></div>`;
+    }
+    if ((q.items || q.lists) && !/choose the correct answer/i.test(q.q)) h += `<div class="q-ask">Choose the correct answer from the options given below:</div>`;
+    return h;
+  }
   function passageHTML(P, q, compact) {
     const g = q.group && P.groups && P.groups[q.group];
     if (!g) return "";
@@ -100,7 +126,8 @@
   const LEVEL_COLOR = { strong: "var(--ok)", moderate: "#d98a00", weak: "var(--bad)" };
 
   // ---------- session lifecycle ----------
-  function newSession(name, mode) {
+  function newSession(name, mode, testId) {
+    useTest(testId);
     const order = mode === "full" ? ["paper1", "paper2"] : [mode];
     const rand = mulberry32((Date.now() ^ (Math.random() * 1e9)) >>> 0);
     const papers = {};
@@ -110,7 +137,7 @@
       const order = shuffleBlocks(PAPERS[id].questions, rand);
       papers[id] = { status: "pending", answers: {}, marked: {}, visited: {}, time: {}, cur: 0, perm, order };
     });
-    session = { name, mode, order, idx: 0, papers, createdAt: Date.now(), phase: "ready" };
+    session = { name, mode, testId: TEST.id, order, idx: 0, papers, createdAt: Date.now(), phase: "ready" };
     save();
   }
 
@@ -213,7 +240,7 @@
     const res = session.order.map(scorePaper);
     const marks = res.reduce((a, r) => a + r.marks, 0), max = res.reduce((a, r) => a + r.maxMarks, 0);
     h.push({
-      at: Date.now(), name: session.name, mode: session.mode, marks, max,
+      at: Date.now(), name: session.name, mode: session.mode, testId: TEST.id, marks, max,
       papers: res.map(r => ({ id: r.id, marks: r.marks, max: r.maxMarks })),
     });
     localStorage.setItem(HISTORY_KEY, JSON.stringify(h.slice(-30)));
@@ -237,14 +264,14 @@
   function renderHome() {
     const h = (load(HISTORY_KEY) || []).slice().reverse();
     const inProgress = session && session.phase !== "result" && session.phase !== "home";
-    const p1 = PAPERS.paper1, p2 = PAPERS.paper2;
+    const latest = TESTS[0];
     const best = h.length ? Math.max(...h.map(r => pct(r.marks, r.max))) : null;
     app.innerHTML = `
     ${navbar()}
     <header class="hero-band">
       <div class="hero-inner">
         <div class="hero-copy">
-          <span class="eyebrow"><span class="dot"></span>New paper: ${esc(PAPERS.paper1.mock || "Full-length mock")} · ${PAPERS.paper1.questions.length + PAPERS.paper2.questions.length} questions</span>
+          <span class="eyebrow"><span class="dot"></span>${relDay(latest.date) === "Today" ? "Today's paper" : "Latest paper"}: ${esc(testName(latest))} · ${esc(latest.level)}</span>
           <h1>Practise UGC-NET the way the <em>real exam</em> feels.</h1>
           <p class="lead">Paper I and Paper II (Code 90 — Political Science) on a real exam clock. The paper submits automatically when time runs out, and you get a section-by-section report on what to work on next.</p>
           <div class="hero-stats">
@@ -258,7 +285,7 @@
           ${inProgress ? `
             <div class="panel-ico warn">${ICON.clock}</div>
             <h3>Test in progress</h3>
-            <p class="muted">${esc(session.name)} · ${esc(curPaper().title)} · ${session.phase === "exam" ? "the timer is still running" : "not started yet"}</p>
+            <p class="muted">${esc(session.name)} · ${esc(testName(TEST))} · ${esc(curPaper().title)} · ${session.phase === "exam" ? "the timer is still running" : "not started yet"}</p>
             <button class="btn primary lg block" data-act="resume">Resume test</button>
             <button class="btn ghost block" data-act="abandon">Discard and start over</button>
           ` : `
@@ -266,11 +293,12 @@
             <p class="muted small">Enter your name. It appears on your result.</p>
             <label class="field" for="nm">Your name</label>
             <input id="nm" class="text" placeholder="e.g. Priya Sharma" maxlength="60" autocomplete="name" value="${esc((h[0] && h[0].name) || "")}" />
-            <button class="btn primary lg block" data-act="start" data-mode="full">${ICON.play} Start full test · 3 hrs</button>
+            <button class="btn primary lg block" data-act="start" data-mode="full" data-test="${latest.id}">${ICON.play} Start ${esc(latest.label)} full test · 3 hrs</button>
             <div class="split">
-              <button class="btn soft" data-act="start" data-mode="paper1">Paper I · 1 hr</button>
-              <button class="btn soft" data-act="start" data-mode="paper2">Paper II · 2 hrs</button>
+              <button class="btn soft" data-act="start" data-mode="paper1" data-test="${latest.id}">Paper I · 1 hr</button>
+              <button class="btn soft" data-act="start" data-mode="paper2" data-test="${latest.id}">Paper II · 2 hrs</button>
             </div>
+            <p class="small muted center" style="margin:10px 0 0">Earlier days are listed below.</p>
             ${best !== null ? `<p class="small muted center" style="margin:12px 0 0">Your best so far: <b>${best}%</b> across ${h.length} attempt${h.length > 1 ? "s" : ""}</p>` : ""}
           `}
         </div>
@@ -279,21 +307,31 @@
 
     <main class="wrap stack">
       <section>
-        <div class="sec-title"><h2>The two papers</h2><p class="muted">Taken one after the other, with a separate clock for each.</p></div>
-        <div class="grid2">
-          ${[p1, p2].map((p, k) => `
-          <article class="paper-card accent-${k + 1}">
-            <div class="pc-top">
-              <span class="pc-num">${k ? "II" : "I"}</span>
-              <div><div class="pc-label">${esc(p.title)}${p.mock ? ` · ${esc(p.mock)}` : ""}</div><h3>${esc(p.subtitle)}</h3></div>
+        <div class="sec-title"><h2>Daily test series</h2><p class="muted">A new full-length paper each day. Every day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
+        <div class="day-list">
+          ${TESTS.map(t => {
+            const rel = relDay(t.date), mine = h.filter(r => (r.testId || "day1") === t.id);
+            const top = mine.length ? Math.max(...mine.map(r => pct(r.marks, r.max))) : null;
+            return `
+          <article class="day-card ${rel === "Today" ? "is-today" : ""}">
+            <div class="day-head">
+              <div class="day-badge"><span>${esc(t.label.replace("Day ", "DAY"))}</span><b>${new Date(t.date + "T00:00:00").getDate()}</b><i>${new Date(t.date + "T00:00:00").toLocaleDateString([], { month: "short" })}</i></div>
+              <div class="day-meta">
+                <div class="day-tags">${rel ? `<span class="tag ${rel === "Today" ? "strong" : "moderate"}">${rel}</span>` : ""}<span class="tag level-${esc(t.level.toLowerCase())}">${esc(t.level)}</span>${top !== null ? `<span class="tag">Your best ${top}%</span>` : ""}</div>
+                <h3>${esc(t.label)} · ${esc(fmtDay(t.date))}</h3>
+                <p class="muted small">${esc(t.blurb)}</p>
+              </div>
             </div>
-            <div class="facts">
-              <div><b>${p.questions.length}</b><span>Questions</span></div>
-              <div><b>${p.questions.length * p.marksPerQ}</b><span>Marks</span></div>
-              <div><b>${p.minutes / 60} hr${p.minutes > 60 ? "s" : ""}</b><span>Time limit</span></div>
-            </div>
-            <div class="chips">${sectionsOf(p).map(s => `<span class="chip">${esc(s)} <b>${p.questions.filter(q => q.section === s).length}</b></span>`).join("")}</div>
-          </article>`).join("")}
+            <details class="day-areas"><summary>See the syllabus areas covered</summary>
+              ${["paper1", "paper2"].map(pid => { const p = t.papers[pid]; return `<div class="pc-label" style="margin-top:10px">${esc(p.title)} · ${p.questions.length} questions</div>
+              <div class="chips">${sectionsOf(p).map(sx => `<span class="chip">${esc(sx)} <b>${p.questions.filter(q => q.section === sx).length}</b></span>`).join("")}</div>`; }).join("")}
+            </details>
+            ${inProgress ? "" : `<div class="day-actions">
+              <button class="btn ${rel === "Today" ? "primary" : ""}" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full test · 3 hrs</button>
+              <button class="btn soft" data-act="start" data-mode="paper1" data-test="${t.id}">Paper I</button>
+              <button class="btn soft" data-act="start" data-mode="paper2" data-test="${t.id}">Paper II</button>
+            </div>`}
+          </article>`; }).join("")}
         </div>
       </section>
 
@@ -326,7 +364,7 @@
     ${footer()}`;
     bindCommon();
     const nm = document.getElementById("nm");
-    if (nm) nm.onkeydown = e => { if (e.key === "Enter") act("start", { dataset: { mode: "full" } }); };
+    if (nm) nm.onkeydown = e => { if (e.key === "Enter") act("start", { dataset: { mode: "full", test: TESTS[0].id } }); };
   }
 
   function navbar(right) {
@@ -349,15 +387,17 @@
   };
 
   function historyTable(h) {
-    return `<table class="tbl"><thead><tr><th>Date</th><th>Name</th><th>Test</th>
+    return `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Name</th><th>Day</th><th>Test</th>
       <th class="num">Paper I</th><th class="num">Paper II</th><th class="num">Total</th><th class="num">%</th></tr></thead><tbody>
       ${h.map(r => {
         const g = id => { const p = r.papers.find(x => x.id === id); return p ? `${p.marks}/${p.max}` : "—"; };
+        const t = TESTS.find(x => x.id === (r.testId || "day1"));
         return `<tr><td>${new Date(r.at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</td><td>${esc(r.name)}</td>
+          <td>${t ? esc(testName(t)) : "—"}</td>
           <td>${r.mode === "full" ? "Full test" : r.mode === "paper1" ? "Paper I" : "Paper II"}</td>
           <td class="num">${g("paper1")}</td><td class="num">${g("paper2")}</td><td class="num"><b>${r.marks}/${r.max}</b></td>
           <td class="num">${pct(r.marks, r.max)}%</td></tr>`;
-      }).join("")}</tbody></table>`;
+      }).join("")}</tbody></table></div>`;
   }
 
   function renderReady() {
@@ -376,7 +416,7 @@
         You answered ${prev.correct + prev.wrong} of ${prev.total} questions. Your full result will be shown after ${esc(P.title)}.
       </div>` : ""}
       <div class="card ready-card">
-        <span class="badge">${esc(P.title)}${P.mock ? ` · ${esc(P.mock)}` : ""}${session.order.length > 1 ? ` · part ${session.idx + 1} of ${session.order.length}` : ""}</span>
+        <span class="badge">${esc(testName(TEST))} · ${esc(P.title)}${session.order.length > 1 ? ` · part ${session.idx + 1} of ${session.order.length}` : ""}</span>
         <h2 style="margin-top:.6em">${esc(P.subtitle)}</h2>
         <div class="facts">
           <div><b>${P.questions.length}</b><span>Questions</span></div>
@@ -415,7 +455,7 @@
       <div class="topbar">
         <div class="tb-left">
           <span class="logo-mark sm">N</span>
-          <div><div class="title">${esc(P.title)} <span class="hide-sm">· ${esc(P.subtitle)}</span></div><div class="who">${esc(session.name)}</div></div>
+          <div><div class="title">${esc(P.title)} <span class="hide-sm">· ${esc(P.subtitle)}</span></div><div class="who">${esc(session.name)} · ${esc(testName(TEST))}</div></div>
         </div>
         <div class="tb-right">
           <button class="btn pal-toggle" data-act="toggle-pal" aria-label="Show question palette">${ICON.grid}<span>${counts.a + counts.am}/${P.questions.length}</span></button>
@@ -432,6 +472,7 @@
           </div>
           ${passageHTML(P, q)}
           <div class="qtext">${esc(q.q)}</div>
+          ${partsHTML(q)}
           <div role="radiogroup" aria-label="Options">
             ${perm.map((orig, i) => `
               <button class="opt ${st.answers[q.n] === orig ? "sel" : ""}" role="radio" aria-checked="${st.answers[q.n] === orig}" aria-label="Option ${LETTERS[i]}: ${esc(q.options[orig])}" data-act="pick" data-orig="${orig}">
@@ -533,7 +574,7 @@
         <div class="score-hero">
           <div class="ring" style="--p:${P};--ring:${pass ? "var(--ok)" : "var(--bad)"}"><div><div><b>${marks}</b><span>out of ${max}</span></div></div></div>
           <div>
-            <span class="badge">Result${PAPERS.paper1.mock ? ` · ${esc(PAPERS.paper1.mock)}` : ""} · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
+            <span class="badge">Result · ${esc(testName(TEST))} · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
             <h1 style="margin:.4em 0 .2em">${esc(session.name)}, you scored ${P}%</h1>
             <span class="verdict ${pass ? "pass" : "fail"}">${pass ? "Above" : "Below"} the ${QUALIFY_PCT}% qualifying mark</span>
             <p class="small muted" style="margin:.6em 0 0">UGC-NET minimum aggregate: ${QUALIFY_PCT}% for General/EWS, 35% for reserved categories. Final cut-offs for JRF and Assistant Professor are higher and vary each cycle.</p>
@@ -658,6 +699,7 @@
           <span><span class="st-pill ${i.status}">${i.status === "c" ? "✓ Correct +2" : i.status === "w" ? "✗ Wrong 0" : "– Not attempted 0"}</span> · ${fmtDur(i.t)}</span></div>
           ${passageHTML(i.paper.P, i.q, true)}
           <div class="rvq">${esc(i.q.q)}</div>
+          ${partsHTML(i.q)}
           ${perm.map((orig, k) => {
             const cls = orig === i.q.answer ? "correct" : orig === i.a ? "wrong" : "";
             const note = orig === i.q.answer ? (orig === i.a ? " — your answer" : " — correct answer") : orig === i.a ? " — your answer" : "";
@@ -701,7 +743,7 @@
       case "start": {
         const nm = document.getElementById("nm").value.trim();
         if (!nm) { document.getElementById("nm").focus(); return toast("Please enter your name first."); }
-        newSession(nm, el.dataset.mode); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
+        newSession(nm, el.dataset.mode, el.dataset.test || TESTS[0].id); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
       }
       case "resume": return render();
       case "abandon":
@@ -732,7 +774,7 @@
       case "print": return window.print();
       case "retake": {
         const { name, mode } = session;
-        newSession(name, mode); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
+        newSession(name, mode, TEST.id); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
       }
     }
   }
