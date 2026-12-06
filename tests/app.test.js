@@ -269,7 +269,7 @@ test("mixed answers: totals, per-section numbers, review filters and history all
   assert.equal(+kpi[2], exp.skipped);
   assert.equal(t.$(".ring b").textContent, String(exp.correct * 2));
   // section table rows
-  const rows = t.$$("table.tbl tbody tr").filter(r => r.cells.length === 8);
+  const rows = t.$$("table.tbl:not(.fmt-tbl) tbody tr").filter(r => r.cells.length === 8);
   assert.equal(rows.length, Object.keys(exp.sec).length);
   for (const r of rows) {
     const name = r.cells[0].textContent, s = exp.sec[name];
@@ -452,5 +452,135 @@ test("match-the-list and statement questions render their lists, and options shu
   const q = P.questions[order[spos]];
   t.pick(q.answer);
   assert.equal(t.state().papers.paper2.answers[q.n], q.answer);
+  t.stop();
+});
+
+
+test("downloadable report: full analysis, every mistake explained, practice plan, file download", () => {
+  const t = boot(); t.start("full", "Report Student");
+  // pattern: n%4==0 wrong, n%7==0 skipped, else right (by original question number)
+  const pick = q => (q.n % 7 === 0 ? null : q.n % 4 === 0 ? (q.answer + 1) % 4 : q.answer);
+  let exp = { c: 0, w: 0, s: 0 };
+  for (const id of ["paper1", "paper2"]) {
+    const P = t.w.PAPERS[id];
+    for (let i = 0; i < P.questions.length; i++) {
+      t.click(`[data-act=goto][data-i="${i}"]`);
+      const q = t.shown().q, c = pick(q);
+      exp[c === null ? "s" : c === q.answer ? "c" : "w"]++;
+      if (c !== null) t.pick(c);
+    }
+    t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+    if (id === "paper1") t.click("[data-act=begin]");
+  }
+  // on-screen question-type analysis exists
+  assert.ok([...t.$$(".card h2")].some(h => /Question-type analysis/.test(h.textContent)));
+  // capture the download
+  let blob = null, fname = null;
+  t.w.URL.createObjectURL = b => { blob = b; return "blob:x"; };
+  t.w.URL.revokeObjectURL = () => {};
+  t.w.HTMLAnchorElement.prototype.click = function () { fname = this.download; };
+  t.click("[data-act=report]");
+  assert.ok(blob, "a file was produced");
+  assert.match(fname, /^NETPrep-Report_Day-\d+_Report-Student_\d{4}-\d{2}-\d{2}\.html$/);
+  const readText = b => new Promise(res => { const r = new t.w.FileReader(); r.onload = () => res(r.result); r.readAsText(b); });
+  return readText(blob).then(html => {
+    const doc = new JSDOM(html).window.document;
+    const heads = [...doc.querySelectorAll("h2")].map(h => h.textContent);
+    for (const want of ["1. Score by paper", "2. Area-by-area analysis", "3. Question-type analysis", "4. Your practice plan", "5. Strengths", "6. Time & habits", "10. Progress"])
+      assert.ok(heads.some(h => h.startsWith(want)), "missing section " + want);
+    assert.ok(heads.some(h => h === `7. Every mistake explained (${exp.w})`));
+    assert.ok(heads.some(h => h === `8. Skipped questions (${exp.s})`));
+    assert.ok(heads.some(h => h === `9. Correct answers (${exp.c})`));
+    assert.equal(doc.querySelectorAll(".q.w").length, exp.w);
+    assert.equal(doc.querySelectorAll(".q.s").length, exp.s);
+    assert.equal(doc.querySelectorAll(".q.c").length, exp.c);
+    // every wrong card shows the struck-out pick, the correct option and an explanation
+    doc.querySelectorAll(".q.w").forEach(card => {
+      assert.ok(card.querySelector(".opts li.right") && card.querySelector(".opts li.wrongpick") && card.querySelector(".ex"));
+    });
+    // practice plan is ranked by marks lost and lists the questions to revisit
+    const plans = [...doc.querySelectorAll(".plan")];
+    assert.ok(plans.length > 0);
+    const lost = plans.map(p => +p.textContent.match(/(\d+) marks lost/)[1]);
+    assert.deepEqual(lost, lost.slice().sort((a, b) => b - a));
+    assert.match(plans[0].querySelector(".refs").textContent, /Revisit: P[12]-Q\d+/);
+    // passages and tables reproduced in the appendix
+    assert.ok(heads.some(h => /Appendix/.test(h)));
+    assert.ok(doc.querySelector("table td") && /Report Student/.test(doc.querySelector("h1").textContent));
+    t.stop();
+  });
+});
+
+
+test("past attempts are saved: reopen the result later and re-download its report from the home page", () => {
+  const t = boot(); t.start("paper1", "Recheck");
+  const P = t.w.PAPERS.paper1;
+  for (let i = 0; i < 10; i++) { t.click(`[data-act=goto][data-i="${i}"]`); t.pick(t.shown().q.answer); }
+  t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+  const first = t.$(".ring b").textContent;
+  assert.equal(first, "20");
+  // a second attempt, then go home
+  t.click("[data-act=retake]"); t.click("[data-act=begin]");
+  t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+  t.click("[data-act=home]");
+  const views = t.$$("[data-act=open-attempt]"), dls = t.$$("[data-act=dl-attempt]");
+  assert.equal(views.length, 2); assert.equal(dls.length, 2);
+  // reload the page (new session of the browser) and reopen the OLDER attempt (listed second)
+  const t2 = boot({ storage: t.dump() });
+  t2.w.localStorage.setItem("ugcnet.attempts.v1", t.w.localStorage.getItem("ugcnet.attempts.v1"));
+  const t3 = boot({ storage: { ...t.dump(), "ugcnet.attempts.v1": t.w.localStorage.getItem("ugcnet.attempts.v1") } });
+  t3.click(t3.$$("[data-act=open-attempt]")[1]);
+  assert.equal(t3.$(".ring b").textContent, "20", "older attempt's result is shown again");
+  assert.equal(t3.$$(".rv").length, 50, "full answer review is available");
+  // download its report from history
+  t3.click("[data-act=home]");
+  let fname = null, size = 0;
+  t3.w.URL.createObjectURL = b => { size = b.size; return "blob:x"; }; t3.w.URL.revokeObjectURL = () => {};
+  t3.w.HTMLAnchorElement.prototype.click = function () { fname = this.download; };
+  t3.click(t3.$$("[data-act=dl-attempt]")[1]);
+  assert.match(fname, /^NETPrep-Report_Day-\d+_Recheck_/); assert.ok(size > 20000);
+  t.stop(); t2.stop(); t3.stop();
+});
+
+
+test("tutor: only after submission; sends the attempt's mistakes; replies shown, saved with the attempt and in the report", async () => {
+  const t = boot();
+  assert.equal(t.$("#tutor"), null, "no tutor on the home page");
+  t.start("paper2", "Tutor User");
+  assert.equal(t.$("#tutor"), null, "no tutor during the exam");
+  const P = t.w.PAPERS.paper2;
+  for (let i = 0; i < 6; i++) { t.click(`[data-act=goto][data-i="${i}"]`); const q = t.shown().q; t.pick(i < 3 ? q.answer : (q.answer + 1) % 4); }
+  t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+  assert.ok(t.$("#tutor"), "tutor appears on the results page");
+  assert.ok(t.$$("[data-act=tutor-sugg]").length >= 3, "suggested questions shown");
+  let sent = null;
+  t.w.fetch = async (url, opts) => { sent = { url, body: JSON.parse(opts.body) }; return { ok: true, json: async () => ({ reply: "**Correct answer** is B.\n- reason one" }) }; };
+  t.$("#tutor-in").value = "Why is P2-Q4 wrong?";
+  t.$("#tutor-form").dispatchEvent(new t.w.Event("submit", { cancelable: true }));
+  await sleep(30);
+  assert.equal(sent.url, "https://ugc-net-one.vercel.app/api/tutor".includes(t.w.location.hostname) ? "/api/tutor" : sent.url);
+  const ctx = JSON.parse(sent.body.context);
+  assert.equal(ctx.submitted, true);
+  assert.equal(ctx.mistakesAndSkipped.filter(m => m.status === "wrong").length, 3);
+  assert.equal(ctx.mistakesAndSkipped.length, 100 - 3, "wrong + skipped are all included");
+  const m = ctx.mistakesAndSkipped.find(x => x.status === "wrong");
+  assert.ok(m.options.A && m.yourAnswer !== m.correctAnswer && m.explanation);
+  assert.equal(sent.body.messages.at(-1).content, "Why is P2-Q4 wrong?");
+  const msgs = t.$$(".tutor-log .msg");
+  assert.equal(msgs.at(-1).querySelector("b").textContent, "Correct answer");
+  // persisted with the saved attempt and included in the downloadable report
+  const saved = Object.values(JSON.parse(t.w.localStorage.getItem("ugcnet.attempts.v1")))[0];
+  assert.equal(saved.chat.length, 2);
+  let blob = null; t.w.URL.createObjectURL = b => { blob = b; return "blob:x"; }; t.w.URL.revokeObjectURL = () => {};
+  t.w.HTMLAnchorElement.prototype.click = function () {};
+  t.click("[data-act=report]");
+  const html = await new Promise(res => { const r = new t.w.FileReader(); r.onload = () => res(r.result); r.readAsText(blob); });
+  assert.match(html, /Tutor conversation/); assert.match(html, /Why is P2-Q4 wrong\?/);
+  // failure: message is rolled back and a toast is shown
+  t.w.fetch = async () => ({ ok: false, json: async () => ({ error: "busy" }) });
+  t.click("[data-act=tutor-sugg]");
+  await sleep(30);
+  assert.equal(JSON.parse(t.w.localStorage.getItem(KEY)).chat.length, 2, "failed question is not kept");
+  assert.match(t.$$(".toast").at(-1).textContent, /busy/);
   t.stop();
 });

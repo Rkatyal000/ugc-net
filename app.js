@@ -22,6 +22,8 @@
   }
   const SESSION_KEY = "ugcnet.session.v3"; // v3: syllabus-blueprint paper (Dec 2026); older in-progress tests are discarded
   const HISTORY_KEY = "ugcnet.history.v1";
+  const ATTEMPTS_KEY = "ugcnet.attempts.v1";   // full snapshots of submitted attempts, so old results/reports can be reopened
+  const MAX_SAVED_ATTEMPTS = 25;
   const QUALIFY_PCT = 40; // NTA minimum aggregate for General/EWS (35% for reserved categories)
   const LETTERS = ["A", "B", "C", "D"];
 
@@ -246,11 +248,33 @@
     const h = load(HISTORY_KEY) || [];
     const res = session.order.map(scorePaper);
     const marks = res.reduce((a, r) => a + r.marks, 0), max = res.reduce((a, r) => a + r.maxMarks, 0);
+    const aid = "a" + Date.now();
+    session.aid = aid;
     h.push({
-      at: Date.now(), name: session.name, mode: session.mode, testId: TEST.id, marks, max,
+      at: Date.now(), aid, name: session.name, mode: session.mode, testId: TEST.id, marks, max,
       papers: res.map(r => ({ id: r.id, marks: r.marks, max: r.maxMarks })),
     });
     localStorage.setItem(HISTORY_KEY, JSON.stringify(h.slice(-30)));
+    saveAttempt(aid, session);
+  }
+
+  function saveAttempt(aid, snap) {
+    const all = load(ATTEMPTS_KEY) || {};
+    all[aid] = JSON.parse(JSON.stringify({ ...snap, phase: "result" }));
+    const keys = Object.keys(all).sort();              // ids are time-ordered
+    while (keys.length > MAX_SAVED_ATTEMPTS) delete all[keys.shift()];
+    try { localStorage.setItem(ATTEMPTS_KEY, JSON.stringify(all)); }
+    catch (e) {                                          // storage full: keep the newest half
+      keys.slice(0, Math.floor(keys.length / 2)).forEach(k => delete all[k]);
+      try { localStorage.setItem(ATTEMPTS_KEY, JSON.stringify(all)); } catch (e2) {}
+    }
+  }
+  function getAttempt(aid) { const all = load(ATTEMPTS_KEY) || {}; return all[aid] || null; }
+  // run fn with a saved attempt temporarily loaded as the session (for downloading old reports)
+  function withAttempt(snap, fn) {
+    const keep = session, keepTest = TEST;
+    session = snap; useTest(snap.testId || "day1");
+    try { return fn(); } finally { session = keep; TEST = keepTest; PAPERS = TEST.papers; }
   }
 
   // ---------- rendering ----------
@@ -399,7 +423,7 @@
 
   function historyTable(h) {
     return `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Name</th><th>Day</th><th>Test</th>
-      <th class="num">Paper I</th><th class="num">Paper II</th><th class="num">Total</th><th class="num">%</th></tr></thead><tbody>
+      <th class="num">Paper I</th><th class="num">Paper II</th><th class="num">Total</th><th class="num">%</th><th class="no-print">Report</th></tr></thead><tbody>
       ${h.map(r => {
         const g = id => { const p = r.papers.find(x => x.id === id); return p ? `${p.marks}/${p.max}` : "—"; };
         const t = TESTS.find(x => x.id === (r.testId || "day1"));
@@ -407,7 +431,8 @@
           <td>${t ? esc(testName(t)) : "—"}</td>
           <td>${r.mode === "full" ? "Full test" : r.mode === "paper1" ? "Paper I" : "Paper II"}</td>
           <td class="num">${g("paper1")}</td><td class="num">${g("paper2")}</td><td class="num"><b>${r.marks}/${r.max}</b></td>
-          <td class="num">${pct(r.marks, r.max)}%</td></tr>`;
+          <td class="num">${pct(r.marks, r.max)}%</td>
+          <td class="no-print">${r.aid && getAttempt(r.aid) ? `<div class="hist-acts"><button class="btn soft sm" data-act="open-attempt" data-aid="${r.aid}">View</button><button class="btn sm" data-act="dl-attempt" data-aid="${r.aid}">⬇ Report</button></div>` : `<span class="muted small">—</span>`}</td></tr>`;
       }).join("")}</tbody></table></div>`;
   }
 
@@ -578,7 +603,7 @@
     const h = (load(HISTORY_KEY) || []).slice().reverse();
 
     app.innerHTML = `
-    ${navbar(`<div class="actions-row no-print"><button class="btn ghost" data-act="home">Home</button><button class="btn ghost hide-sm" data-act="print">Print / PDF</button>
+    ${navbar(`<div class="actions-row no-print"><button class="btn ghost" data-act="home">Home</button><button class="btn ghost hide-sm" data-act="report-pdf">Save as PDF</button><button class="btn soft" data-act="report">⬇ Report</button>
         <button class="btn primary" data-act="retake">New attempt</button></div>`)}
     <div class="wrap stack">
       <div class="card result-hero">
@@ -597,6 +622,12 @@
             </div>
           </div>
         </div>
+      </div>
+
+      <div class="card report-cta no-print">
+        <div><h3>Get your full detailed report</h3>
+        <p class="muted small" style="margin:0">Every mistake with the correct answer and explanation, area-by-area and question-type analysis, a ranked practice plan with the exact questions to revisit, and time analysis. The file opens on any phone or computer, even offline.</p></div>
+        <div class="actions-row"><button class="btn primary" data-act="report">⬇ Download full report</button><button class="btn" data-act="report-pdf">Save as PDF</button></div>
       </div>
 
       <div class="grid2">
@@ -631,6 +662,17 @@
             </tbody></table></div>`).join("")}
       </div>
 
+      <div class="card">
+        <h2>Question-type analysis</h2>
+        <p class="muted small">How you handle each NTA question format, weakest first.</p>
+        <div style="overflow-x:auto"><table class="tbl fmt-tbl">
+          <thead><tr><th>Format</th><th class="num">Qs</th><th class="num">Correct</th><th class="num">Wrong</th><th class="num">Skipped</th><th style="min-width:140px">Score</th><th class="num">Avg time/Q</th><th>Level</th></tr></thead>
+          <tbody>${formatStats(res).map(s => `<tr><td><b>${esc(s.name)}</b></td><td class="num">${s.total}</td><td class="num">${s.correct}</td><td class="num">${s.wrong}</td><td class="num">${s.skipped}</td>
+            <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="flex:1"><i style="width:${s.pct}%;background:${LEVEL_COLOR[level(s.pct)]}"></i></div><span class="small" style="width:44px;text-align:right">${s.pct}%</span></div></td>
+            <td class="num">${fmtDur(s.avgT)}</td><td><span class="tag ${level(s.pct)}">${LEVEL_LABEL[level(s.pct)]}</span></td></tr>`).join("")}</tbody></table></div>
+        ${formatStats(res).filter(s => s.pct < 75 && s.total >= 3).slice(0, 3).map(s => `<p class="small" style="margin:.6em 0 0"><b>${esc(s.name)}:</b> ${esc(FORMAT_TIPS[s.name])}</p>`).join("")}
+      </div>
+
       <div class="grid2">
         <div class="card">
           <h2>Where to work harder</h2>
@@ -650,6 +692,8 @@
         </div>
       </div>
 
+      ${tutorHTML()}
+
       <div class="card">
         <h2>Detailed answer review</h2>
         <div id="review"></div>
@@ -659,7 +703,280 @@
     </div>
     ${footer()}`;
     bindCommon();
+    bindTutor();
     renderReview(res);
+  }
+
+  // ---------- question formats & downloadable report ----------
+  const FORMAT_TIPS = {
+    "Match the list": "Work by elimination: lock the one pair you are surest of, strike out every code that contradicts it, then check a second pair. Most wrong codes differ from the right one by just two swapped pairs.",
+    "Multi-statement": "Judge each statement on its own as true or false before looking at the combinations. Hunt for the one detail that makes a statement false, such as a wrong year, country, author or HQ.",
+    "Chronology": "Anchor the earliest and latest events first, then place the middle ones. Keep a running timeline sheet of treaties, wars and summits with years.",
+    "Assertion–Reason": "First decide whether A and R are each true. Only if both are true, ask whether R actually explains why A is true. A true fact that is unrelated does not explain it.",
+    "Statement I / II": "Treat the two statements as separate true/false questions. Watch for words such as 'only', 'always', 'first' and exact dates.",
+    "Reading passage": "Answer only from the passage, not from what you already know. Find the central claim first, then the author's attitude, then the details.",
+    "Data interpretation": "Write totals first, simplify ratios early, and check whether the question asks for % change, share or absolute difference. Traps usually use the wrong base year.",
+    "Single answer": "Distractors come from the same family (sibling treaties, adjacent years, same school of thought). Revise with comparison tables rather than isolated facts.",
+  };
+  function qFormat(q) {
+    if (q.lists) return "Match the list";
+    if (q.items && /^Assertion/.test(q.items[0][0])) return "Assertion–Reason";
+    if (q.items && q.items[0][0] === "Statement I") return "Statement I / II";
+    if (q.items && /^Arrange/i.test(q.q)) return "Chronology";
+    if (q.items) return "Multi-statement";
+    if (q.group === "di") return "Data interpretation";
+    if (q.group) return "Reading passage";
+    return "Single answer";
+  }
+  function formatStats(res) {
+    const m = {};
+    res.forEach(r => r.items.forEach(i => {
+      const f = qFormat(i.q), s = (m[f] = m[f] || { name: f, total: 0, correct: 0, wrong: 0, skipped: 0, time: 0 });
+      s.total++; s.time += i.t;
+      s[i.status === "c" ? "correct" : i.status === "w" ? "wrong" : "skipped"]++;
+    }));
+    return Object.values(m).map(s => ({ ...s, pct: pct(s.correct, s.total), acc: pct(s.correct, s.correct + s.wrong), avgT: s.total ? s.time / s.total : 0 }))
+      .sort((a, b) => a.pct - b.pct);
+  }
+  function practicePlan(res) {
+    const secs = res.flatMap(r => r.sections.map(s => ({ ...s, paper: r.P.title, items: r.items.filter(i => i.q.section === s.name).map(i => ({ ...i, paper: r })) })));
+    return secs.map(s => ({ ...s, lost: (s.wrong + s.skipped) * 2 }))
+      .filter(s => s.lost > 0 && s.pct < 75)
+      .sort((a, b) => b.lost - a.lost || a.pct - b.pct);
+  }
+
+  function reportHTML() {
+    const res = session.order.map(scorePaper);
+    const marks = res.reduce((a, r) => a + r.marks, 0), max = res.reduce((a, r) => a + r.maxMarks, 0);
+    const P = pct(marks, max), pass = P >= QUALIFY_PCT;
+    const C = res.reduce((a, r) => a + r.correct, 0), W = res.reduce((a, r) => a + r.wrong, 0), S = res.reduce((a, r) => a + r.skipped, 0);
+    const when = new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "long", timeStyle: "short" });
+    const fmts = formatStats(res), plan = practicePlan(res);
+    const strong = res.flatMap(r => r.sections.map(s => ({ ...s, paper: r.P.title }))).filter(s => level(s.pct) === "strong").sort((a, b) => b.pct - a.pct);
+    const hist = (load(HISTORY_KEY) || []).slice(-10).reverse();
+    const lvl = p => `<span class="tag ${level(p)}">${LEVEL_LABEL[level(p)]}</span>`;
+    const bar = p => `<span class="bar"><i style="width:${p}%;background:${LEVEL_COLOR[level(p)].replace("var(--ok)", "#15803d").replace("var(--bad)", "#dc2626")}"></i></span>`;
+    const qref = i => `${i.paper.id === "paper1" ? "P1" : "P2"}-Q${i.pos}`;
+    const all = res.flatMap(r => r.items.map(i => ({ ...i, paper: r })));
+    const slow = res.flatMap(r => { const avg = r.used / r.total; return r.items.filter(i => i.t > Math.max(2 * avg, 90)).map(i => ({ ...i, paper: r })); })
+      .sort((a, b) => b.t - a.t).slice(0, 12);
+    const rushed = all.filter(i => i.status === "w" && i.t > 0 && i.t < 20);
+    const marked = all.filter(i => i.marked);
+
+    const partsHTMLr = q => {
+      let h = "";
+      if (q.items) h += `<div class="items">${q.items.map(([k, t]) => `<div><b>${esc(k)}${k.length === 1 ? "." : ":"}</b> ${esc(t)}</div>`).join("")}</div>`;
+      if (q.lists) {
+        const L = q.lists, ro = ["I", "II", "III", "IV", "V"];
+        h += `<table class="mt"><tr><th colspan="2">${esc(L.heads[0])}</th><th colspan="2">${esc(L.heads[1])}</th></tr>${L.left.map((x, k) =>
+          `<tr><td>${String.fromCharCode(65 + k)}.</td><td>${esc(x)}</td><td>${ro[k]}.</td><td>${esc(L.right[k])}</td></tr>`).join("")}</table>`;
+      }
+      return h;
+    };
+    const qCard = i => {
+      const perm = i.paper.st.perm[i.q.n], yourK = i.a === undefined ? -1 : perm.indexOf(i.a), rightK = perm.indexOf(i.q.answer);
+      return `<div class="q ${i.status}">
+        <div class="qh"><b>${esc(qref(i))}</b> · ${esc(i.q.section)} · ${esc(qFormat(i.q))}${i.marked ? " · marked for review" : ""}
+          <span class="st">${i.status === "c" ? "✓ Correct (+2)" : i.status === "w" ? "✗ Wrong (0)" : "– Not attempted (0)"} · ${fmtDur(i.t)}</span></div>
+        ${i.q.group ? `<div class="muted">Based on: ${i.q.group === "di" ? "the data table" : "the reading passage"} (see Appendix)</div>` : ""}
+        <div class="qt">${esc(i.q.q)}</div>${partsHTMLr(i.q)}
+        <ol class="opts">${perm.map((orig, k) => `<li class="${orig === i.q.answer ? "right" : orig === i.a ? "wrongpick" : ""}"><b>${LETTERS[k]}.</b> ${esc(i.q.options[orig])}${orig === i.q.answer ? " <em>← correct answer</em>" : ""}${orig === i.a && orig !== i.q.answer ? " <em>← your answer</em>" : ""}</li>`).join("")}</ol>
+        <div class="ans">Your answer: <b>${yourK < 0 ? "Not attempted" : LETTERS[yourK]}</b> · Correct answer: <b>${LETTERS[rightK]}</b></div>
+        <div class="ex"><b>Explanation:</b> ${esc(i.q.explanation)}</div>
+      </div>`;
+    };
+    const groups = res.flatMap(r => Object.entries(r.P.groups || {}).filter(([g]) => r.items.some(i => i.q.group === g)).map(([g, G]) => ({ g, G, paper: r.P.title })));
+    const css = `body{font:15px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#141a2e;margin:0;background:#f5f6fb}
+      .page{max-width:900px;margin:0 auto;padding:28px 22px 60px;background:#fff}
+      h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #eef0ff;color:#2e2a8f}h3{font-size:16px;margin:18px 0 6px}
+      .muted{color:#646d86;font-size:13px}.hero{display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,#1e1b4b,#4c1d95);color:#fff;border-radius:16px;padding:22px 24px}
+      .big{font-size:44px;font-weight:800;line-height:1}.hero .muted{color:#d6d3ff}.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:12px}
+      .pass{background:#dcfce7;color:#15803d}.fail{background:#fee2e2;color:#b91c1c}
+      .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.kpi{background:#f5f6fb;border-radius:10px;padding:10px 12px}.kpi b{display:block;font-size:22px}
+      table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0}th,td{padding:7px 8px;border-bottom:1px solid #eef0f6;text-align:left;vertical-align:top}th{background:#f7f8fd;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:#646d86}
+      td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.bar{display:inline-block;width:90px;height:8px;background:#ebedf5;border-radius:9px;overflow:hidden;vertical-align:middle;margin-right:6px}.bar i{display:block;height:100%}
+      .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}.tag.strong{background:#e6f6ec;color:#15803d}.tag.moderate{background:#fff4e0;color:#b45309}.tag.weak{background:#fdecec;color:#dc2626}
+      .plan{border-left:4px solid #dc2626;background:#fdf3f3;border-radius:10px;padding:12px 14px;margin:10px 0}.plan.moderate{border-color:#f59e0b;background:#fff8ea}
+      .plan .refs{font-size:12.5px;color:#5b2121;margin-top:6px}.box{background:#f7f8fd;border-radius:10px;padding:12px 14px;margin:8px 0}
+      .q{border:1px solid #e4e7f0;border-left:4px solid #94a3b8;border-radius:10px;padding:12px 14px;margin:10px 0;page-break-inside:avoid}.q.w{border-left-color:#dc2626}.q.c{border-left-color:#15803d}
+      .qh{font-size:12.5px;color:#646d86;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.st{font-weight:700}.q.w .st{color:#dc2626}.q.c .st{color:#15803d}
+      .qt{font-weight:600;margin:6px 0}.items div{background:#fafbfe;border:1px solid #eef0f6;border-radius:6px;padding:4px 8px;margin:3px 0;font-size:13.5px}
+      .mt td,.mt th{font-size:13px}.opts{list-style:none;padding:0;margin:8px 0}.opts li{padding:5px 9px;border-radius:6px;margin:2px 0;font-size:14px}
+      .opts li.right{background:#e6f6ec;color:#0f5a2b;font-weight:600}.opts li.wrongpick{background:#fdecec;color:#8f1d1d;text-decoration:line-through}
+      .opts em{font-style:normal;font-size:12px;text-decoration:none}.ans{font-size:13px}.ex{font-size:13.5px;background:#f5f6fb;border-radius:8px;padding:8px 10px;margin-top:6px}
+      .toc a{color:#4f46e5}.foot{margin-top:40px;font-size:12px;color:#646d86;text-align:center}
+      @media print{body{background:#fff}.page{padding:0}.noprint{display:none}h2{page-break-after:avoid}}
+      @media (max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column;align-items:flex-start}}`;
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NETPrep report · ${esc(session.name)} · ${esc(testName(TEST))}</title><style>${css}</style></head><body><div class="page">
+<p class="noprint muted" style="text-align:right">Tip: use your browser's Print → "Save as PDF" to keep a PDF copy.</p>
+<div class="hero"><div><div class="big">${marks}<span style="font-size:20px;opacity:.8"> / ${max}</span></div><div style="font-size:20px;font-weight:700">${P}%</div></div>
+<div><h1>${esc(session.name)} · Detailed performance report</h1>
+<div class="muted">UGC-NET practice · ${esc(testName(TEST))} (${esc(TEST.level)}) · ${res.map(r => esc(r.P.title)).join(" + ")} · submitted ${esc(when)}</div>
+<div style="margin-top:8px"><span class="pill ${pass ? "pass" : "fail"}">${pass ? "Above" : "Below"} the ${QUALIFY_PCT}% qualifying mark</span></div></div></div>
+
+<div class="kpis"><div class="kpi"><b style="color:#15803d">${C}</b>Correct</div><div class="kpi"><b style="color:#dc2626">${W}</b>Wrong</div>
+<div class="kpi"><b style="color:#64748b">${S}</b>Not attempted</div><div class="kpi"><b>${pct(C, C + W)}%</b>Accuracy on attempted</div></div>
+
+<div class="box toc"><b>Contents:</b> 1. Score by paper · 2. Area-by-area analysis · 3. Question-type analysis · 4. Your practice plan · 5. Strengths · 6. Time &amp; habits · 7. Every mistake explained · 8. Skipped questions · 9. Correct answers · 10. Progress · Appendix: passages and tables</div>
+
+<h2>1. Score by paper</h2>
+<table><tr><th>Paper</th><th class="n">Marks</th><th class="n">%</th><th class="n">Correct</th><th class="n">Wrong</th><th class="n">Skipped</th><th class="n">Accuracy</th><th class="n">Time used</th><th class="n">Avg / Q</th></tr>
+${res.map(r => `<tr><td><b>${esc(r.P.title)}</b>${r.st.auto ? " <span class='muted'>(auto-submitted)</span>" : ""}</td><td class="n">${r.marks}/${r.maxMarks}</td><td class="n">${pct(r.marks, r.maxMarks)}%</td><td class="n">${r.correct}</td><td class="n">${r.wrong}</td><td class="n">${r.skipped}</td><td class="n">${pct(r.correct, r.correct + r.wrong)}%</td><td class="n">${fmtDur(r.used)} of ${r.P.minutes}m</td><td class="n">${fmtDur(r.used / r.total)}</td></tr>`).join("")}</table>
+<p class="muted">UGC-NET minimum aggregate: ${QUALIFY_PCT}% (General/EWS), 35% (reserved categories). JRF and Assistant Professor cut-offs are higher and change every cycle.</p>
+
+<h2>2. Area-by-area analysis</h2>
+<p class="muted">Strong = 75% or more · Average = 50–74% · Needs work = below 50%. "Marks lost" counts wrong and skipped questions.</p>
+${res.map(r => `<h3>${esc(r.P.title)}</h3><table><tr><th>Area</th><th class="n">Qs</th><th class="n">✓</th><th class="n">✗</th><th class="n">–</th><th>Score</th><th class="n">Accuracy</th><th class="n">Marks lost</th><th class="n">Avg time</th><th>Level</th></tr>
+${r.sections.map(s => `<tr><td><b>${esc(s.name)}</b></td><td class="n">${s.total}</td><td class="n">${s.correct}</td><td class="n">${s.wrong}</td><td class="n">${s.skipped}</td><td>${bar(s.pct)}${s.pct}%</td><td class="n">${s.attempted ? s.acc + "%" : "—"}</td><td class="n">${(s.wrong + s.skipped) * 2}</td><td class="n">${fmtDur(s.avgT)}</td><td>${lvl(s.pct)}</td></tr>`).join("")}</table>`).join("")}
+
+<h2>3. Question-type analysis</h2>
+<p class="muted">How you handle each NTA question format, weakest first.</p>
+<table><tr><th>Format</th><th class="n">Qs</th><th class="n">✓</th><th class="n">✗</th><th class="n">–</th><th>Score</th><th class="n">Avg time</th><th>Level</th></tr>
+${fmts.map(s => `<tr><td><b>${esc(s.name)}</b></td><td class="n">${s.total}</td><td class="n">${s.correct}</td><td class="n">${s.wrong}</td><td class="n">${s.skipped}</td><td>${bar(s.pct)}${s.pct}%</td><td class="n">${fmtDur(s.avgT)}</td><td>${lvl(s.pct)}</td></tr>`).join("")}</table>
+${fmts.filter(s => s.pct < 75).map(s => `<div class="box"><b>${esc(s.name)} (${s.pct}%):</b> ${esc(FORMAT_TIPS[s.name] || "")}</div>`).join("")}
+
+<h2>4. Your practice plan</h2>
+${plan.length ? `<p>Ranked by marks lost, so working through it from the top gains you the most.</p>${plan.map((s, k) => `<div class="plan ${level(s.pct) === "moderate" ? "moderate" : ""}">
+  <b>${k + 1}. ${esc(s.name)}</b> <span class="muted">(${esc(s.paper)})</span> · ${s.correct}/${s.total} correct (${s.pct}%) · <b>${s.lost} marks lost</b> (${s.wrong} wrong, ${s.skipped} skipped)
+  <div style="margin-top:4px">${esc(TIPS[s.name] || "Revise this unit and re-attempt the questions you got wrong.")}</div>
+  <div class="refs">Revisit: ${s.items.filter(i => i.status !== "c").map(i => `${esc(qref(i))}${i.status === "s" ? " (skipped)" : ""}`).join(", ")}</div></div>`).join("")}` : `<p>Every area is at 75% or above. Keep taking full timed papers and revise your mistakes below.</p>`}
+
+<h2>5. Strengths</h2>
+${strong.length ? `<p>${strong.map(s => `<b>${esc(s.name)}</b> (${esc(s.paper)}, ${s.pct}%)`).join(" · ")}</p><p class="muted">Keep these fresh with a short weekly revision, and give most of your time to the practice plan above.</p>` : `<p class="muted">No area has reached 75% yet. Start at the top of the practice plan.</p>`}
+
+<h2>6. Time &amp; habits</h2>
+<ul>${insights(res).map(x => `<li>${x}</li>`).join("")}</ul>
+${slow.length ? `<h3>Questions that took the longest</h3><table><tr><th>Question</th><th>Area</th><th>Format</th><th class="n">Time</th><th>Result</th></tr>${slow.map(i => `<tr><td>${esc(qref(i))}</td><td>${esc(i.q.section)}</td><td>${esc(qFormat(i.q))}</td><td class="n">${fmtDur(i.t)}</td><td>${i.status === "c" ? "✓" : i.status === "w" ? "✗" : "–"}</td></tr>`).join("")}</table>` : ""}
+${rushed.length ? `<p><b>Rushed and wrong (under 20 seconds):</b> ${rushed.map(i => esc(qref(i))).join(", ")}. Slow down on these question types and read every option.</p>` : ""}
+${marked.length ? `<p><b>Marked for review:</b> ${marked.filter(i => i.status === "c").length} right, ${marked.filter(i => i.status === "w").length} wrong, ${marked.filter(i => i.status === "s").length} left blank.</p>` : ""}
+
+<h2>7. Every mistake explained (${W})</h2>
+${W ? all.filter(i => i.status === "w").map(qCard).join("") : "<p>No wrong answers.</p>"}
+
+<h2>8. Skipped questions (${S})</h2>
+${S ? all.filter(i => i.status === "s").map(qCard).join("") : "<p>You attempted every question.</p>"}
+
+<h2>9. Correct answers (${C})</h2>
+<p class="muted">Included so you can confirm the reasoning even where you were right.</p>
+${all.filter(i => i.status === "c").map(qCard).join("")}
+
+${(session.chat || []).length ? `<h2>Tutor conversation</h2>${session.chat.map(m => `<div class="box" style="${m.role === "user" ? "background:#eef0ff" : ""}"><b>${m.role === "user" ? "You" : "Tutor"}:</b> ${m.role === "user" ? esc(m.content) : mdLite(m.content)}</div>`).join("")}` : ""}
+
+<h2>10. Progress</h2>
+${hist.length ? `<table><tr><th>Date</th><th>Day</th><th>Test</th><th class="n">Score</th><th class="n">%</th></tr>${hist.map(x => { const t = TESTS.find(y => y.id === (x.testId || "day1")); return `<tr><td>${new Date(x.at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</td><td>${t ? esc(testName(t)) : "—"}</td><td>${x.mode === "full" ? "Full test" : x.mode === "paper1" ? "Paper I" : "Paper II"}</td><td class="n">${x.marks}/${x.max}</td><td class="n">${pct(x.marks, x.max)}%</td></tr>`; }).join("")}</table>` : "<p class='muted'>This is your first recorded attempt.</p>"}
+
+${groups.length ? `<h2>Appendix: passages and tables</h2>${groups.map(({ G, paper }) => `<h3>${esc(paper)} · ${esc(G.title)}</h3>${G.text ? `<p>${esc(G.text)}</p>` : ""}${G.table ? `<table><tr>${G.table.headers.map(x => `<th>${esc(x)}</th>`).join("")}</tr>${G.table.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>` : ""}`).join("")}` : ""}
+
+<div class="foot">Generated by NETPrep · practice material, not an official NTA paper · question numbers (P1-Q12, P2-Q45) follow the order in which you saw the questions</div>
+</div></body></html>`;
+  }
+  function reportFileName() {
+    const d = new Date(session.finishedAt || Date.now());
+    const clean = x => String(x).replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    return `NETPrep-Report_${clean(TEST.label)}_${clean(session.name) || "student"}_${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}.html`;
+  }
+  function downloadReport() {
+    const blob = new Blob([reportHTML()], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob), a = document.createElement("a");
+    a.href = url; a.download = reportFileName(); document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+    toast("Report downloaded. Open it any time, even offline.");
+  }
+  function pdfReport() {
+    const w = window.open("", "_blank");
+    if (!w) return toast("Please allow pop-ups to save the PDF, or use Download report.");
+    w.document.open(); w.document.write(reportHTML()); w.document.close();
+    w.document.title = reportFileName().replace(/\.html$/, "");
+    setTimeout(() => { try { w.focus(); w.print(); } catch (e) {} }, 400);
+  }
+
+  // ---------- NETPrep Tutor (available only after submission) ----------
+  const TUTOR_URL = (/github\.io$/.test(location.hostname) || location.protocol === "file:") ? "https://ugc-net-one.vercel.app/api/tutor" : "/api/tutor";
+  const TUTOR_MAX_QUESTIONS = 25;      // per attempt
+  let tutorBusy = false;
+  function tutorContext() {
+    const res = session.order.map(scorePaper);
+    const ref = (r, i) => `${r.id === "paper1" ? "P1" : "P2"}-Q${i.pos}`;
+    const qText = q => [q.q, ...(q.items || []).map(([k, t]) => `${k}${k.length === 1 ? "." : ":"} ${t}`),
+      ...(q.lists ? q.lists.left.map((x, k) => `${String.fromCharCode(65 + k)}. ${x}  |  ${["I", "II", "III", "IV", "V"][k]}. ${q.lists.right[k]}`) : [])].join("\n");
+    const opts = (r, i) => Object.fromEntries(r.st.perm[i.q.n].map((orig, k) => [LETTERS[k], i.q.options[orig]]));
+    const letter = (r, i, orig) => orig === undefined ? "not attempted" : LETTERS[r.st.perm[i.q.n].indexOf(orig)];
+    const passages = {};
+    res.forEach(r => r.items.forEach(i => { if (i.q.group && r.P.groups[i.q.group]) passages[`${r.id}:${i.q.group}`] = r.P.groups[i.q.group]; }));
+    return JSON.stringify({
+      submitted: true, student: session.name, test: testName(TEST), level: TEST.level,
+      scores: res.map(r => ({ paper: r.P.title, marks: `${r.marks}/${r.maxMarks}`, correct: r.correct, wrong: r.wrong, skipped: r.skipped, timeUsed: fmtDur(r.used) })),
+      areas: res.flatMap(r => r.sections.map(s => ({ paper: r.P.title, area: s.name, score: `${s.correct}/${s.total}`, pct: s.pct }))),
+      questionTypes: formatStats(res).map(s => ({ type: s.name, score: `${s.correct}/${s.total}`, pct: s.pct })),
+      mistakesAndSkipped: res.flatMap(r => r.items.filter(i => i.status !== "c").map(i => ({
+        ref: ref(r, i), status: i.status === "w" ? "wrong" : "skipped", area: i.q.section, type: qFormat(i.q), passage: i.q.group ? `${r.id}:${i.q.group}` : undefined,
+        question: qText(i.q), options: opts(r, i), yourAnswer: letter(r, i, i.a), correctAnswer: letter(r, i, i.q.answer), explanation: i.q.explanation }))),
+      answeredCorrectly: res.flatMap(r => r.items.filter(i => i.status === "c").map(i => ({ ref: ref(r, i), area: i.q.section, question: i.q.q.slice(0, 140), correctAnswer: i.q.options[i.q.answer].slice(0, 120) }))),
+      passages,
+    });
+  }
+  function mdLite(t) {
+    return esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/^#{1,4}\s*(.+)$/gm, "<b>$1</b>")
+      .replace(/^\s*[-*•]\s+/gm, "• ").replace(/\n/g, "<br>");
+  }
+  function tutorSuggestions() {
+    const res = session.order.map(scorePaper);
+    const weakest = res.flatMap(r => r.sections).sort((a, b) => a.pct - b.pct)[0];
+    const firstWrong = res.flatMap(r => r.items.filter(i => i.status === "w").map(i => `${r.id === "paper1" ? "P1" : "P2"}-Q${i.pos}`))[0];
+    const weakFmt = formatStats(res)[0];
+    return [
+      "Make me a 7-day study plan from my weak areas",
+      weakest ? `Explain my mistakes in ${weakest.name}` : null,
+      firstWrong ? `Why is my answer to ${firstWrong} wrong?` : null,
+      weakFmt ? `How do I get better at ${weakFmt.name.toLowerCase()} questions?` : null,
+    ].filter(Boolean);
+  }
+  function tutorHTML() {
+    const chat = session.chat || [], used = chat.filter(m => m.role === "user").length;
+    return `<div class="card tutor no-print" id="tutor">
+      <div class="tutor-head"><span class="tutor-ico">✦</span><div><h2 style="margin:0">Ask the NETPrep Tutor</h2>
+      <p class="muted small" style="margin:.2em 0 0">Your tutor has read this attempt: your scores, weak areas and every question you got wrong. Ask about any question (for example "P2-Q14"), a concept or a study plan.</p></div></div>
+      <div class="tutor-log" id="tutor-log">${chat.length ? chat.map(m => `<div class="msg ${m.role}">${m.role === "user" ? esc(m.content) : mdLite(m.content)}</div>`).join("")
+        : `<div class="msg assistant">Hi ${esc(session.name)}! I've gone through your ${esc(testName(TEST))} attempt. What would you like to work on first?</div>`}</div>
+      <div class="tutor-sugg">${used < TUTOR_MAX_QUESTIONS ? tutorSuggestions().map(s => `<button class="chip-btn" data-act="tutor-sugg" data-q="${esc(s)}">${esc(s)}</button>`).join("") : ""}</div>
+      ${used < TUTOR_MAX_QUESTIONS ? `<form class="tutor-form" id="tutor-form"><input id="tutor-in" class="text" maxlength="1500" placeholder="Ask about a question, a topic or your plan…" autocomplete="off" />
+        <button class="btn primary" type="submit">Ask</button></form>
+        <p class="muted small" style="margin:.5em 0 0">${TUTOR_MAX_QUESTIONS - used} questions left for this attempt. The tutor can make mistakes, so check important facts against your textbook.</p>`
+        : `<p class="muted small">You've used all ${TUTOR_MAX_QUESTIONS} tutor questions for this attempt. Take a new attempt to ask more.</p>`}
+    </div>`;
+  }
+  function bindTutor() {
+    const f = document.getElementById("tutor-form");
+    if (f) f.onsubmit = e => { e.preventDefault(); const v = document.getElementById("tutor-in").value.trim(); if (v) askTutor(v); };
+    document.querySelectorAll("[data-act=tutor-sugg]").forEach(b => b.onclick = () => askTutor(b.dataset.q));
+    const log = document.getElementById("tutor-log"); if (log) log.scrollTop = log.scrollHeight;
+  }
+  function refreshTutor() {
+    const box = document.getElementById("tutor"); if (!box) return;
+    box.outerHTML = tutorHTML(); bindTutor();
+  }
+  async function askTutor(text) {
+    if (tutorBusy || session.phase !== "result") return;
+    session.chat = session.chat || [];
+    if (session.chat.filter(m => m.role === "user").length >= TUTOR_MAX_QUESTIONS) return;
+    tutorBusy = true;
+    session.chat.push({ role: "user", content: text.slice(0, 1500) });
+    refreshTutor();
+    const log = document.getElementById("tutor-log");
+    if (log) { log.insertAdjacentHTML("beforeend", `<div class="msg assistant typing">Thinking…</div>`); log.scrollTop = log.scrollHeight; }
+    let reply;
+    try {
+      const r = await fetch(TUTOR_URL, { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: session.chat.slice(-14), context: tutorContext() }) });
+      const data = await r.json().catch(() => ({}));
+      reply = r.ok ? data.reply : null;
+      if (!reply) { session.chat.pop(); toast(data.error || "The tutor could not answer right now. Please try again."); }
+    } catch (e) { session.chat.pop(); toast("No connection to the tutor. Check your internet and try again."); }
+    if (reply) session.chat.push({ role: "assistant", content: reply });
+    tutorBusy = false;
+    save(); if (session.aid) saveAttempt(session.aid, session);
+    refreshTutor();
   }
 
   function insights(res) {
@@ -785,6 +1102,20 @@
       case "submit": return submitPaper(false);
       case "close-modal": return closeModal();
       case "print": return window.print();
+      case "report": return downloadReport();
+      case "open-attempt": {
+        const snap = getAttempt(el.dataset.aid);
+        if (!snap) return toast("That attempt is no longer saved on this device.");
+        if (session && (session.phase === "exam" || session.phase === "between")) return toast("Finish or submit the test in progress first.");
+        session = JSON.parse(JSON.stringify(snap)); useTest(session.testId || "day1"); save();
+        reviewFilter = { paper: "all", status: "all", section: "all" }; window.scrollTo(0, 0); return render();
+      }
+      case "dl-attempt": {
+        const snap = getAttempt(el.dataset.aid);
+        if (!snap) return toast("That attempt is no longer saved on this device.");
+        return withAttempt(snap, downloadReport);
+      }
+      case "report-pdf": return pdfReport();
       case "retake": {
         const { name, mode } = session;
         newSession(name, mode, TEST.id); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
