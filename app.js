@@ -183,6 +183,7 @@
       session.phase = "result";
       session.finishedAt = Date.now();
       recordHistory();
+      sendToTeacher();
     }
     save();
     closeModal();
@@ -332,6 +333,7 @@
               <button class="btn soft" data-act="start" data-mode="paper2" data-test="${latest.id}">Paper II · 2 hrs</button>
             </div>
             <p class="small muted center" style="margin:10px 0 0">Earlier days are listed below.</p>
+            <p class="share-note">ⓘ When you submit, your name, answers and full report are shared with your teacher.</p>
             ${best !== null ? `<p class="small muted center" style="margin:12px 0 0">Your best so far: <b>${best}%</b> across ${h.length} attempt${h.length > 1 ? "s" : ""}</p>` : ""}
           `}
         </div>
@@ -891,6 +893,41 @@ ${groups.length ? `<h2>Appendix: passages and tables</h2>${groups.map(({ G, pape
     setTimeout(() => { try { w.focus(); w.print(); } catch (e) {} }, 400);
   }
 
+  // ---------- send every submitted report to the teacher (private store + optional email) ----------
+  const SUBMIT_URL = (/github\.io$/.test(location.hostname) || location.protocol === "file:") ? "https://ugc-net-one.vercel.app/api/submit" : "/api/submit";
+  const OUTBOX_KEY = "ugcnet.outbox.v1";
+  function sendToTeacher() {
+    try {
+      const res = session.order.map(scorePaper);
+      const marks = res.reduce((a, r) => a + r.marks, 0), max = res.reduce((a, r) => a + r.maxMarks, 0);
+      const item = {
+        meta: { aid: session.aid, at: session.finishedAt || Date.now(), name: session.name, testId: TEST.id, testLabel: testName(TEST), mode: session.mode,
+                modeLabel: session.mode === "full" ? "Full test" : session.mode === "paper1" ? "Paper I" : "Paper II", marks, max, fileName: reportFileName() },
+        html: reportHTML(),
+      };
+      const box = load(OUTBOX_KEY) || [];
+      box.push(item);
+      try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(box.slice(-10))); } catch (e) {}
+    } catch (e) { /* never block the student's result screen */ }
+    flushOutbox();
+  }
+  let flushing = false;
+  async function flushOutbox() {
+    if (flushing || typeof fetch !== "function") return;
+    let box = load(OUTBOX_KEY) || [];
+    if (!box.length) return;
+    flushing = true;
+    for (const item of box.slice()) {
+      try {
+        const r = await fetch(SUBMIT_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(item) });
+        if (r.ok || r.status === 400) box = box.filter(x => x.meta.aid !== item.meta.aid);   // 400 = will never succeed; drop it
+        else break;
+      } catch (e) { break; }                                                                 // offline: try again next visit
+    }
+    try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(box)); } catch (e) {}
+    flushing = false;
+  }
+
   // ---------- NETPrep Tutor (available only after submission) ----------
   const TUTOR_URL = (/github\.io$/.test(location.hostname) || location.protocol === "file:") ? "https://ugc-net-one.vercel.app/api/tutor" : "/api/tutor";
   const TUTOR_MAX_QUESTIONS = 25;      // per attempt
@@ -1141,4 +1178,5 @@ ${groups.length ? `<h2>Appendix: passages and tables</h2>${groups.map(({ G, pape
   });
 
   render();
+  setTimeout(flushOutbox, 1500);
 })();

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>NETPrep · Teacher dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=16" />
+  <style>
+    .admin-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+    .stat b { display: block; font-family: var(--font-head); font-size: 1.6rem; }
+    .stat span { color: var(--muted); font-size: .8rem; }
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .filters .text { max-width: 260px; }
+    .login { max-width: 420px; margin: 60px auto; }
+    td .actions-row { flex-wrap: nowrap; gap: 6px; }
+    .pct-pill { font-weight: 700; }
+    .empty { text-align: center; padding: 40px 10px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <nav class="nav"><div class="nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">N</span><span>NET<b>Prep</b></span></a>
+    <div class="nav-right"><span class="small muted">Teacher dashboard</span> <button class="btn ghost" id="logout" style="display:none">Log out</button></div>
+  </div></nav>
+  <main class="wrap stack" id="root"></main>
+  <script src="admin.js?v=16"></script>
+</body>
+</html>

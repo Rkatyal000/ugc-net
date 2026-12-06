@@ -1,0 +1,8 @@
+{
+  "name": "netprep-ugc-net",
+  "private": true,
+  "description": "NETPrep static site + Vercel functions (api/). No build step; the site is served from the repo root.",
+  "dependencies": {
+    "@vercel/blob": "latest"
+  }
+}

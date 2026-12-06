@@ -3,7 +3,7 @@
   "private": true,
   "description": "NETPrep — static UGC-NET mock test. No build step; tests run the real app in jsdom.",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test app.test.js api.test.js"
   },
   "devDependencies": {
     "jsdom": "^24.1.0"

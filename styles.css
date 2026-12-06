@@ -264,6 +264,7 @@ details.passage[open] summary { margin-bottom: 8px; }
 .up-date { font-size: .82rem; color: var(--ink-2); }
 .up-lock { font-size: .72rem; color: var(--muted); }
 
+.share-note { margin: 12px 0 0; padding: 8px 10px; border-radius: 10px; background: #f6f7fb; color: var(--muted); font-size: .78rem; text-align: center; }
 .tutor { border-color: #d9d5fb; }
 .tutor-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 14px; }
 .tutor-ico { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: 1.2rem;

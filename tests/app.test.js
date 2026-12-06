@@ -584,3 +584,31 @@ test("tutor: only after submission; sends the attempt's mistakes; replies shown,
   assert.match(t.$$(".toast").at(-1).textContent, /busy/);
   t.stop();
 });
+
+test("teacher copy: every submission is queued with its full report, sent, and kept for retry if offline", async () => {
+  const t = boot();
+  let calls = [];
+  t.w.fetch = async (url, opts) => { calls.push({ url, body: JSON.parse(opts.body) }); return { ok: false, status: 503, json: async () => ({}) }; };
+  t.start("paper1", "Asha Rao");
+  for (let i = 0; i < 5; i++) { t.click(`[data-act=goto][data-i="${i}"]`); t.pick(t.shown().q.answer); }
+  t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+  await sleep(30);
+  assert.equal(calls.length, 1, "sent once on submit");
+  const it = calls[0].body;
+  assert.match(calls[0].url, /\/api\/submit$/);
+  assert.equal(it.meta.name, "Asha Rao"); assert.equal(it.meta.marks, 10); assert.equal(it.meta.max, 100); assert.equal(it.meta.mode, "paper1");
+  assert.match(it.meta.aid, /^a\d+$/); assert.match(it.html, /^<!doctype html>/i); assert.match(it.html, /Every mistake explained/);
+  // server unavailable → kept in the outbox
+  assert.equal(JSON.parse(t.w.localStorage.getItem("ugcnet.outbox.v1")).length, 1);
+  // next visit with the server back → delivered and removed
+  const t2 = boot({ storage: { ...t.dump(), "ugcnet.outbox.v1": t.w.localStorage.getItem("ugcnet.outbox.v1") } });
+  const got = [];
+  t2.w.fetch = async (url, opts) => { got.push(JSON.parse(opts.body)); return { ok: true, status: 200, json: async () => ({ ok: true }) }; };
+  await sleep(1700);
+  assert.equal(got.length, 1); assert.equal(got[0].meta.aid, it.meta.aid);
+  assert.equal(JSON.parse(t2.w.localStorage.getItem("ugcnet.outbox.v1")).length, 0);
+  // the notice is shown to students
+  const t3 = boot();
+  assert.match(t3.$(".share-note").textContent, /shared with your teacher/);
+  t.stop(); t2.stop(); t3.stop();
+});

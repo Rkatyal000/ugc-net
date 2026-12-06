@@ -27,6 +27,12 @@ It is a plain static site (HTML/CSS/JS) with no build step and no server.
 - **Past attempts:** every submitted attempt is saved on the device (last 25). On the home page, **View** reopens it and **⬇ Report** downloads its report again.
 - **NETPrep Tutor:** a chat on the results page, available only after submission. It knows that attempt and answers questions about it. It runs through the Vercel function `api/tutor.js`; the GLM key is stored only in the Vercel environment variable `ZAI_API_KEY` and is never in this repo. Optional variables: `ZAI_MODEL` (default `glm-4.7`) and `ZAI_BASE_URL`. The GitHub Pages copy uses the Vercel tutor endpoint.
 
+## Teacher copy of every report
+- On submission, the site sends the full report to `api/submit.js`. It is stored **privately** in the Vercel Blob store `netprep-submissions` (Mumbai region). If the student is offline, it is queued and re-sent on their next visit.
+- **Teacher dashboard:** `/admin.html` (not linked from the site). It is password-protected via the Vercel env `ADMIN_PASSWORD` and lists every attempt, with View, Download, Delete, search, day filter and CSV export.
+- **Email (optional):** set the Vercel env vars `RESEND_API_KEY` and `REPORT_EMAIL_TO` (and optionally `REPORT_EMAIL_FROM`) to also receive each report by email as an attachment.
+- Students see a notice on the start panel that their report is shared with their teacher.
+
 ## Run locally
 Double-click `index.html`.
 
@@ -55,6 +61,7 @@ Other options: drag the folder onto https://app.netlify.com/drop, or import the 
 | `tools/build_tests.py` | Builds `questions.js` from all days; enforces blueprint counts |
 | `tests/app.test.js` | End-to-end test suite |
 | `tools/blueprint.py` | Syllabus blueprint: areas, question counts, the comprehension passage, the DI table and supplementary questions |
+| `api/submit.js`, `api/admin.js`, `admin.html` | Teacher copy: store reports, the dashboard API and the dashboard page |
 | `api/tutor.js` | Tutor server function (Vercel); reads `ZAI_API_KEY` from the environment |
 | `tools/audit.py` | Question-bank audit (version comparison + integrity checks) |
 | `tools/parse_pdfs.py` | Regenerates `questions.js` from the practice-paper PDFs' text |
