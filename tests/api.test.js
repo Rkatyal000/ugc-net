@@ -72,3 +72,42 @@ test("admin requires the password and lists, opens and deletes reports", async (
   const d = await call(admin, { method: "POST", query: { action: "delete" }, body: { path: a.path }, headers: H });
   assert.equal(d.code, 200); assert.ok(!store.has(a.path));
 });
+
+test("dashboard page: login, list with stats, search/filter, view and wrong-password handling", async () => {
+  const { JSDOM } = require("jsdom");
+  const fs = require("fs");
+  const html = fs.readFileSync(path.join(ROOT, "admin.html"), "utf8").replace(/<script src="[^"]+"><\/script>/g, "");
+  const dom = new JSDOM(html, { runScripts: "outside-only", url: "https://ugc-net-one.vercel.app/admin.html", pretendToBeVisual: true });
+  const w = dom.window, d = w.document;
+  const rows = [
+    { path: "reports/a.html", at: "2026-12-06T10:00:00.000Z", testId: "day3", marks: 182, max: 300, mode: "full", name: "Priya Sharma", aid: "a1" },
+    { path: "reports/b.html", at: "2026-12-05T10:00:00.000Z", testId: "day2", marks: 30, max: 100, mode: "paper1", name: "Ravi Kumar", aid: "a2" },
+  ];
+  const seen = [];
+  w.fetch = async (url, opts) => {
+    seen.push({ url: String(url), key: opts.headers["x-admin-key"] });
+    if (opts.headers["x-admin-key"] !== "pw-ok") return { ok: false, status: 401, json: async () => ({ error: "Wrong password." }) };
+    if (String(url).includes("action=list")) return { ok: true, status: 200, json: async () => ({ attempts: rows }) };
+    return { ok: true, status: 200, text: async () => "<!doctype html><p>NETPrep report</p>" };
+  };
+  w.open = () => ({ location: null, close() {} });
+  w.URL.createObjectURL = () => "blob:x"; w.URL.revokeObjectURL = () => {};
+  w.eval(fs.readFileSync(path.join(ROOT, "admin.js"), "utf8"));
+  const login = pw => { d.getElementById("pw").value = pw; d.getElementById("lf").dispatchEvent(new w.Event("submit", { cancelable: true })); };
+  login("bad");
+  await new Promise(r => setTimeout(r, 20));
+  assert.match(d.body.textContent, /Wrong password/);
+  login("pw-ok");
+  await new Promise(r => setTimeout(r, 20));
+  assert.equal(d.querySelectorAll("tbody tr").length, 2);
+  const stats = [...d.querySelectorAll(".stat b")].map(b => b.textContent);
+  assert.deepEqual(stats, ["2", "2", "45.4%", "1"]);   // (60.7 + 30) / 2 = 45.35 → 45.4; one at or above 40%
+  d.getElementById("q").value = "ravi"; d.getElementById("q").dispatchEvent(new w.Event("input"));
+  assert.equal(d.querySelectorAll("tbody tr").length, 1);
+  assert.match(d.querySelector("tbody tr").textContent, /Ravi Kumar/);
+  d.querySelector("[data-view]").click();
+  await new Promise(r => setTimeout(r, 20));
+  assert.ok(seen.some(s => /action=report/.test(s.url) && /reports%2Fb\.html/.test(s.url) && s.key === "pw-ok"));
+  assert.equal(w.sessionStorage.getItem("netprep.admin"), "pw-ok", "password kept for this tab only");
+  w.close();
+});
