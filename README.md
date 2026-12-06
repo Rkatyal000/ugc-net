@@ -1,6 +1,6 @@
 # NETPrep — UGC-NET Daily Mock Tests
 
-A day-wise series of full-length, timed UGC-NET practice tests that runs entirely in the browser. A new paper opens each day (by the student's local date), and earlier days stay available.
+A day-wise series of full-length, timed UGC-NET practice tests that runs entirely in the browser. All days are open now; today's paper is featured first. (To unlock one day per date again, set `LOCK_BY_DATE = true` in `app.js`.)
 
 | Day | Date | Level |
 |---|---|---|

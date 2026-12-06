@@ -4,11 +4,13 @@
   "use strict";
 
   const TESTS = window.TESTS;               // newest first; each has papers {paper1, paper2}
-  // a day unlocks on its own date (local time); ?preview=all unlocks everything (for teachers / checking)
-  const PREVIEW = /[?&]preview=all\b/.test(location.search);
+  // all days are open now. Set LOCK_BY_DATE = true to unlock each day only on its own date again.
+  const LOCK_BY_DATE = false;
+  const PREVIEW = !LOCK_BY_DATE || /[?&]preview=all\b/.test(location.search);
   function todayISO() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
   function isOpen(t) { return PREVIEW || t.date <= todayISO(); }
-  function currentTest() { return TESTS.find(isOpen) || TESTS[TESTS.length - 1]; }
+  // the featured paper: today's day if there is one, else the latest day already reached, else the newest
+  function currentTest() { const t = todayISO(); return TESTS.find(x => x.date === t) || TESTS.find(x => x.date <= t) || TESTS[0]; }
   let TEST = currentTest();
   let PAPERS = TEST.papers;
   function useTest(id) { TEST = TESTS.find(t => t.id === id) || TESTS.find(t => t.id === "day1") || TESTS[0]; PAPERS = TEST.papers; return TEST; }
@@ -270,7 +272,8 @@
     const h = (load(HISTORY_KEY) || []).slice().reverse();
     const inProgress = session && session.phase !== "result" && session.phase !== "home";
     const latest = currentTest();
-    const open = TESTS.filter(isOpen), upcoming = TESTS.filter(t => !isOpen(t)).reverse();
+    const open = TESTS.filter(isOpen).sort((x, y) => (y === latest) - (x === latest) || x.day - y.day);
+    const upcoming = TESTS.filter(t => !isOpen(t)).reverse();
     const best = h.length ? Math.max(...h.map(r => pct(r.marks, r.max))) : null;
     app.innerHTML = `
     ${navbar()}
@@ -313,7 +316,7 @@
 
     <main class="wrap stack">
       <section>
-        <div class="sec-title"><h2>Daily test series</h2><p class="muted">A new full-length paper opens every day. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs). Earlier days stay available.</p></div>
+        <div class="sec-title"><h2>Daily test series</h2><p class="muted">${TESTS.length} full-length papers, all open now. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
         <div class="day-list">
           ${open.map(t => {
             const rel = relDay(t.date), mine = h.filter(r => (r.testId || "day1") === t.id);

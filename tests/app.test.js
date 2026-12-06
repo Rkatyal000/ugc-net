@@ -396,27 +396,22 @@ test("Day 1 is exactly the frozen paper; every day is a different paper; hard da
   stop();
 });
 
-test("future days are locked until their date; ?preview=all unlocks them", () => {
+test("all days are open now: every day can be started, today's paper is featured first", () => {
   const t = boot();
-  const open = t.w.TESTS.filter(x => x.date <= TODAY), locked = t.w.TESTS.filter(x => x.date > TODAY);
-  assert.equal(t.$$(".day-card").length, open.length);
-  assert.equal(t.$$(".up-item").length, locked.length);
-  for (const x of locked) assert.equal(t.$(`[data-act=start][data-test=${x.id}]`), null, `${x.id} must not be startable`);
+  assert.equal(t.$$(".day-card").length, t.w.TESTS.length);
+  assert.equal(t.$$(".up-item").length, 0);
+  const today = t.w.TESTS.find(x => x.date === TODAY);
+  if (today) assert.match(t.$(".day-card h3").textContent, new RegExp(today.label + " "));
+  const newest = t.w.TESTS[0];
+  t.$("#nm").value = "Any day";
+  t.click(`[data-act=start][data-mode=paper2][data-test=${newest.id}]`);
+  assert.equal(t.state().testId, newest.id);
   t.stop();
-  const p = boot({ url: "https://ugc-net.test/?preview=all" });
-  assert.equal(p.$$(".day-card").length, p.w.TESTS.length);
-  const newest = p.w.TESTS[0];
-  p.$("#nm").value = "Preview";
-  p.click(`[data-act=start][data-mode=paper2][data-test=${newest.id}]`);
-  assert.equal(p.state().testId, newest.id);
-  p.stop();
 });
 
 test("day picker: each day's buttons start that day's paper and history records the day", () => {
   const t = boot();
-  const open = t.w.TESTS.filter(x => x.date <= TODAY);
-  assert.equal(t.$$(".day-card").length, open.length);
-  assert.match(t.$(".day-card").textContent, new RegExp(open[0].label));
+  assert.equal(t.$$(".day-card").length, t.w.TESTS.length);
   t.$("#nm").value = "Day One";
   t.click("[data-act=start][data-mode=paper1][data-test=day1]");
   assert.equal(t.state().testId, "day1");
