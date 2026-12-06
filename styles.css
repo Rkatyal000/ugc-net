@@ -257,6 +257,13 @@ details.passage[open] summary { margin-bottom: 8px; }
 .day-areas summary { cursor: pointer; font-size: .85rem; font-weight: 600; color: var(--brand); }
 .day-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 
+.upcoming { margin-top: 18px; }
+.up-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.up-item { display: flex; flex-direction: column; gap: 2px; min-width: 120px; padding: 10px 14px; border-radius: 12px; border: 1px dashed #cdd3e4; background: #fafbfe; }
+.up-day { font-family: var(--font-head); font-weight: 700; }
+.up-date { font-size: .82rem; color: var(--ink-2); }
+.up-lock { font-size: .72rem; color: var(--muted); }
+
 /* ---------- NTA-style question parts ---------- */
 .q-items { margin: -8px 0 16px; display: grid; gap: 8px; }
 .q-item { display: flex; gap: 10px; align-items: baseline; font-size: 1rem; line-height: 1.55; color: var(--ink-2);

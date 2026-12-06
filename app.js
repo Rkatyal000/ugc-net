@@ -4,7 +4,12 @@
   "use strict";
 
   const TESTS = window.TESTS;               // newest first; each has papers {paper1, paper2}
-  let TEST = TESTS[0];
+  // a day unlocks on its own date (local time); ?preview=all unlocks everything (for teachers / checking)
+  const PREVIEW = /[?&]preview=all\b/.test(location.search);
+  function todayISO() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
+  function isOpen(t) { return PREVIEW || t.date <= todayISO(); }
+  function currentTest() { return TESTS.find(isOpen) || TESTS[TESTS.length - 1]; }
+  let TEST = currentTest();
   let PAPERS = TEST.papers;
   function useTest(id) { TEST = TESTS.find(t => t.id === id) || TESTS.find(t => t.id === "day1") || TESTS[0]; PAPERS = TEST.papers; return TEST; }
   function testName(t) { return `${t.label} · ${fmtDay(t.date)}`; }
@@ -264,7 +269,8 @@
   function renderHome() {
     const h = (load(HISTORY_KEY) || []).slice().reverse();
     const inProgress = session && session.phase !== "result" && session.phase !== "home";
-    const latest = TESTS[0];
+    const latest = currentTest();
+    const open = TESTS.filter(isOpen), upcoming = TESTS.filter(t => !isOpen(t)).reverse();
     const best = h.length ? Math.max(...h.map(r => pct(r.marks, r.max))) : null;
     app.innerHTML = `
     ${navbar()}
@@ -307,9 +313,9 @@
 
     <main class="wrap stack">
       <section>
-        <div class="sec-title"><h2>Daily test series</h2><p class="muted">A new full-length paper each day. Every day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
+        <div class="sec-title"><h2>Daily test series</h2><p class="muted">A new full-length paper opens every day. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs). Earlier days stay available.</p></div>
         <div class="day-list">
-          ${TESTS.map(t => {
+          ${open.map(t => {
             const rel = relDay(t.date), mine = h.filter(r => (r.testId || "day1") === t.id);
             const top = mine.length ? Math.max(...mine.map(r => pct(r.marks, r.max))) : null;
             return `
@@ -333,6 +339,8 @@
             </div>`}
           </article>`; }).join("")}
         </div>
+        ${upcoming.length ? `<div class="upcoming"><div class="pc-label">Coming up</div><div class="up-list">${upcoming.map(t => `
+          <div class="up-item"><span class="up-day">${esc(t.label)}</span><span class="up-date">${esc(fmtDay(t.date))}</span><span class="up-lock">Opens ${relDay(t.date) === "Tomorrow" ? "tomorrow" : "on " + esc(fmtDay(t.date))}</span></div>`).join("")}</div></div>` : ""}
       </section>
 
       <section>
@@ -364,7 +372,7 @@
     ${footer()}`;
     bindCommon();
     const nm = document.getElementById("nm");
-    if (nm) nm.onkeydown = e => { if (e.key === "Enter") act("start", { dataset: { mode: "full", test: TESTS[0].id } }); };
+    if (nm) nm.onkeydown = e => { if (e.key === "Enter") act("start", { dataset: { mode: "full", test: currentTest().id } }); };
   }
 
   function navbar(right) {
@@ -743,7 +751,9 @@
       case "start": {
         const nm = document.getElementById("nm").value.trim();
         if (!nm) { document.getElementById("nm").focus(); return toast("Please enter your name first."); }
-        newSession(nm, el.dataset.mode, el.dataset.test || TESTS[0].id); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
+        const pick = TESTS.find(t => t.id === el.dataset.test) || currentTest();
+        if (!isOpen(pick)) return toast(`${pick.label} opens on ${fmtDay(pick.date)}.`);
+        newSession(nm, el.dataset.mode, pick.id); reviewFilter = { paper: "all", status: "all", section: "all" }; return render();
       }
       case "resume": return render();
       case "abandon":

@@ -23,18 +23,26 @@ def check(ok, msg):
     print(("  PASS  " if ok else "  FAIL  ") + msg)
     if not ok: fails.append(msg)
 
-print("=" * 78 + "\n1. DAY 2 vs DAY 1 vs THE FIRST PAPER (24 Nov)\n" + "=" * 78)
-for pid in ("paper1", "paper2"):
-    d2 = cur["day2"][pid]["questions"]
-    for name, bank in (("Day 1 (4 Dec)", cur["day1"][pid]["questions"]), ("First paper (24 Nov)", old[pid]["questions"])):
-        ot = [norm(text(q)) for q in bank]
-        same = near = 0
-        for q in d2:
-            r = max(difflib.SequenceMatcher(None, o, norm(text(q))).ratio() for o in ot)
-            same += r == 1.0; near += 0.75 <= r < 1.0
-        print(f"  Day 2 {pid} vs {name:22s}: identical {same:3d} | very similar {near:3d} | different {len(d2) - same - near:3d}")
-
-for day in ("day1", "day2"):
+print("=" * 78 + "\n1. CROSS-DAY REPEATS (all days, all papers)\n" + "=" * 78)
+days = list(cur)
+pool = []
+for d in days:
+    for pid in ("paper1", "paper2"):
+        for q in cur[d][pid]["questions"]:
+            pool.append((d, pid, q["n"], norm(text(q)), q))
+exact, near = [], []
+for i in range(len(pool)):
+    for j in range(i + 1, len(pool)):
+        a_, b_ = pool[i], pool[j]
+        if a_[0] == b_[0] or a_[1] != b_[1]: continue
+        if a_[3] == b_[3] and a_[4]["options"] == b_[4]["options"]: exact.append((a_[:3], b_[:3])); continue
+        if abs(len(a_[3]) - len(b_[3])) > 60: continue
+        sm = difflib.SequenceMatcher(None, a_[3], b_[3])
+        if sm.quick_ratio() >= 0.9 and sm.ratio() >= 0.9: near.append((round(sm.ratio(), 2), a_[:3], b_[:3], a_[4]["q"][:70]))
+check(not exact, f"no question repeated verbatim across days ({len(exact)} found)")
+print(f"  INFO  {len(near)} near-identical stems across days (>=0.90 similarity)")
+for x in near[:40]: print("        ", x)
+for day in days:
     print("\n" + "=" * 78 + f"\n2. INTEGRITY CHECKS · {day.upper()}\n" + "=" * 78)
     for pid, bp in (("paper1", BP.PAPER1), ("paper2", BP.PAPER2)):
         P = cur[day][pid]; qs = P["questions"]
@@ -43,7 +51,7 @@ for day in ("day1", "day2"):
         check([q["n"] for q in qs] == list(range(1, len(qs) + 1)), "numbering 1..N")
         counts = [sum(q["section"] == a for q in qs) for a, _ in bp]
         check(counts == BP.EXPECTED[pid], f"blueprint area counts {counts}")
-        check(all(len(q["options"]) == 4 and len(set(map(norm, q["options"]))) == 4 for q in qs), "4 distinct options each")
+        check(all(len(q["options"]) == 4 and len({" ".join(o.lower().split()) for o in q["options"]}) == 4 for q in qs), "4 distinct options each")
         check(all(0 <= q["answer"] <= 3 for q in qs), "valid answer index")
         check(all(len(q["explanation"]) > 15 for q in qs), "every question explained")
         dup = [k for k, v in Counter(norm(text(q)) + "|" + "|".join(q["options"]) for q in qs).items() if v > 1]
