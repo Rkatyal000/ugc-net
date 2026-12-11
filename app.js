@@ -8,13 +8,15 @@
   const LOCK_BY_DATE = false;
   const PREVIEW = !LOCK_BY_DATE || /[?&]preview=all\b/.test(location.search);
   function todayISO() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
-  function isOpen(t) { return PREVIEW || t.date <= todayISO(); }
+  function isOpen(t) { return isPYQ(t) || PREVIEW || t.date <= todayISO(); }
   // the featured paper: today's day if there is one, else the latest day already reached, else the newest
-  function currentTest() { const t = todayISO(); return TESTS.find(x => x.date === t) || TESTS.find(x => x.date <= t) || TESTS[0]; }
+  const isPYQ = t => t && t.kind === "pyq";
+  const DAILY = TESTS.filter(t => !isPYQ(t)), PYQS = TESTS.filter(isPYQ);
+  function currentTest() { const t = todayISO(); return DAILY.find(x => x.date === t) || DAILY.find(x => x.date <= t) || DAILY[0] || TESTS[0]; }
   let TEST = currentTest();
   let PAPERS = TEST.papers;
   function useTest(id) { TEST = TESTS.find(t => t.id === id) || TESTS.find(t => t.id === "day1") || TESTS[0]; PAPERS = TEST.papers; return TEST; }
-  function testName(t) { return `${t.label} · ${fmtDay(t.date)}`; }
+  function testName(t) { return isPYQ(t) ? t.label : `${t.label} · ${fmtDay(t.date)}`; }
   function fmtDay(iso) { return new Date(iso + "T00:00:00").toLocaleDateString([], { weekday: "short", day: "numeric", month: "short" }); }
   function relDay(iso) {
     const d = Math.round((new Date(iso + "T00:00:00") - new Date(new Date().toDateString())) / 86400000);
@@ -50,6 +52,10 @@
     "Europe, Russia & Former Soviet Region": "Revise EU milestones (Maastricht, the euro), NATO Article 5, the CIS, the Two Plus Four Treaty and the SCO.",
     "Americas": "Revise the Monroe Doctrine, the OAS, NAFTA → USMCA (2020) and Mercosur (1991).",
     "Thinkers, Books & Authors": "Make flashcards of author → book → core idea (Waltz, Bull, Keohane, Huntington, Said, Wallerstein, Cox).",
+    "Political Theory & Thought": "Revise liberty, equality, justice (Rawls, Nozick, Sen), rights, democracy and power, plus the key Western (Plato to Rawls) and Indian (Kautilya to Ambedkar) thinkers with their main works.",
+    "Comparative Politics & Political Analysis": "Revise approaches (systems, structural-functional, political economy), party and electoral systems, political culture, development and democratisation, with the thinkers associated with each.",
+    "Indian Government & Politics": "Revise the Constitution's key articles and amendments, Parliament, the executive, the judiciary, federalism, the Election Commission, and the important court cases.",
+    "Public Administration & Governance": "Revise administrative theories (Weber, Taylor, Simon, New Public Management), Indian administration, local governance (73rd/74th Amendments), RTI and accountability.",
     "Contemporary International Developments": "Read a monthly current-affairs digest covering G20, BRICS and NATO membership changes and new connectivity corridors (e.g. IMEC).",
   };
 
@@ -125,6 +131,8 @@
       ? `<details class="passage"><summary>${g.table ? "Show the data table" : "Show the passage"}</summary><div class="passage-title">${esc(g.title)}</div>${body}</details>`
       : `<div class="passage"><div class="passage-title">${esc(g.title)}</div>${body}</div>`;
   }
+  function isRight(q, a) { return a !== undefined && (a === q.answer || (q.accept || []).includes(a) || !!q.dropped); }
+  function isKey(q, orig) { return orig === q.answer || (q.accept || []).includes(orig); }
   function sectionsOf(paper) {
     const seen = [];
     paper.questions.forEach(q => { if (!seen.includes(q.section)) seen.push(q.section); });
@@ -230,7 +238,7 @@
     orderOf(st, P).forEach((qi, p) => (pos[P.questions[qi].n] = p + 1));
     const items = P.questions.map(q => {
       const a = st.answers[q.n];
-      const status = a === undefined ? "s" : a === q.answer ? "c" : "w";
+      const status = a === undefined ? "s" : isRight(q, a) ? "c" : "w";
       const s = bySec[q.section];
       s.total++; s.time += st.time[q.n] || 0; time += st.time[q.n] || 0;
       if (status === "c") { correct++; s.correct++; } else if (status === "w") { wrong++; s.wrong++; } else { skipped++; s.skipped++; }
@@ -297,8 +305,8 @@
     const h = (load(HISTORY_KEY) || []).slice().reverse();
     const inProgress = session && session.phase !== "result" && session.phase !== "home";
     const latest = currentTest();
-    const open = TESTS.filter(isOpen).sort((x, y) => (y === latest) - (x === latest) || x.day - y.day);
-    const upcoming = TESTS.filter(t => !isOpen(t)).reverse();
+    const open = DAILY.filter(isOpen).sort((x, y) => (y === latest) - (x === latest) || x.day - y.day);
+    const upcoming = DAILY.filter(t => !isOpen(t)).reverse();
     const best = h.length ? Math.max(...h.map(r => pct(r.marks, r.max))) : null;
     app.innerHTML = `
     ${navbar()}
@@ -342,7 +350,7 @@
 
     <main class="wrap stack">
       <section>
-        <div class="sec-title"><h2>Daily test series</h2><p class="muted">${TESTS.length} full-length papers, all open now. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
+        <div class="sec-title"><h2>Daily test series</h2><p class="muted">${DAILY.length} full-length papers, all open now. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
         <div class="day-list">
           ${open.map(t => {
             const rel = relDay(t.date), mine = h.filter(r => (r.testId || "day1") === t.id);
@@ -371,6 +379,36 @@
         ${upcoming.length ? `<div class="upcoming"><div class="pc-label">Coming up</div><div class="up-list">${upcoming.map(t => `
           <div class="up-item"><span class="up-day">${esc(t.label)}</span><span class="up-date">${esc(fmtDay(t.date))}</span><span class="up-lock">Opens ${relDay(t.date) === "Tomorrow" ? "tomorrow" : "on " + esc(fmtDay(t.date))}</span></div>`).join("")}</div></div>` : ""}
       </section>
+
+      ${PYQS.length ? `<section>
+        <div class="sec-title"><h2>Previous-year papers <span class="badge" style="vertical-align:middle">Real exams</span></h2>
+        <p class="muted">The actual UGC-NET Politics incl. IR (090) papers exactly as set by NTA: same questions, same order, same topic mix. Answers are from NTA's official final answer key.</p></div>
+        <div class="day-list">
+          ${PYQS.map(t => {
+            const mine = h.filter(r => r.testId === t.id), top = mine.length ? Math.max(...mine.map(r => pct(r.marks, r.max))) : null;
+            const d = new Date(t.date + "T00:00:00");
+            return `
+          <article class="day-card pyq-card">
+            <div class="day-head">
+              <div class="day-badge pyq"><span>PYQ</span><b>${d.getDate()}</b><i>${d.toLocaleDateString([], { month: "short", year: "2-digit" })}</i></div>
+              <div class="day-meta">
+                <div class="day-tags"><span class="tag level-real">Real paper</span><span class="tag">${esc(t.exam.shift)}</span>${top !== null ? `<span class="tag">Your best ${top}%</span>` : ""}</div>
+                <h3>${esc(t.exam.exam)} · ${esc(d.toLocaleDateString([], { day: "numeric", month: "long", year: "numeric" }))}</h3>
+                <p class="muted small">${esc(t.blurb)}</p>
+              </div>
+            </div>
+            <details class="day-areas"><summary>See the topic mix of this paper</summary>
+              ${["paper1", "paper2"].map(pid => { const p = t.papers[pid]; return `<div class="pc-label" style="margin-top:10px">${esc(p.title)} · ${p.questions.length} questions</div>
+              <div class="chips">${sectionsOf(p).map(sx => `<span class="chip">${esc(sx)} <b>${p.questions.filter(q => q.section === sx).length}</b></span>`).join("")}</div>`; }).join("")}
+            </details>
+            ${inProgress ? "" : `<div class="day-actions">
+              <button class="btn" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full paper · 3 hrs</button>
+              <button class="btn soft" data-act="start" data-mode="paper1" data-test="${t.id}">Paper I</button>
+              <button class="btn soft" data-act="start" data-mode="paper2" data-test="${t.id}">Paper II</button>
+            </div>`}
+          </article>`; }).join("")}
+        </div>
+      </section>` : ""}
 
       <section>
         <div class="sec-title"><h2>How it works</h2></div>
@@ -456,6 +494,7 @@
       <div class="card ready-card">
         <span class="badge">${esc(testName(TEST))} · ${esc(P.title)}${session.order.length > 1 ? ` · part ${session.idx + 1} of ${session.order.length}` : ""}</span>
         <h2 style="margin-top:.6em">${esc(P.subtitle)}</h2>
+        ${isPYQ(TEST) ? `<p class="pyq-source">📄 Real UGC-NET paper: <b>${esc(TEST.exam.exam)}</b>, held on ${esc(TEST.exam.dateText)} (${esc(TEST.exam.shift)}). The questions and option order are exactly as set by NTA; answers are from NTA's official final answer key.</p>` : ""}
         <div class="facts">
           <div><b>${P.questions.length}</b><span>Questions</span></div>
           <div><b>${P.questions.length * P.marksPerQ}</b><span>Marks</span></div>
@@ -612,7 +651,7 @@
         <div class="score-hero">
           <div class="ring" style="--p:${P};--ring:${pass ? "var(--ok)" : "var(--bad)"}"><div><div><b>${marks}</b><span>out of ${max}</span></div></div></div>
           <div>
-            <span class="badge">Result · ${esc(testName(TEST))} · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
+            <span class="badge">Result · ${esc(isPYQ(TEST) ? `${TEST.exam.exam} · ${TEST.exam.dateText}` : testName(TEST))} · ${new Date(session.finishedAt || Date.now()).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</span>
             <h1 style="margin:.4em 0 .2em">${esc(session.name)}, you scored ${P}%</h1>
             <span class="verdict ${pass ? "pass" : "fail"}">${pass ? "Above" : "Below"} the ${QUALIFY_PCT}% qualifying mark</span>
             <p class="small muted" style="margin:.6em 0 0">UGC-NET minimum aggregate: ${QUALIFY_PCT}% for General/EWS, 35% for reserved categories. Final cut-offs for JRF and Assistant Professor are higher and vary each cycle.</p>
@@ -776,14 +815,17 @@
       return h;
     };
     const qCard = i => {
-      const perm = i.paper.st.perm[i.q.n], yourK = i.a === undefined ? -1 : perm.indexOf(i.a), rightK = perm.indexOf(i.q.answer);
+      const perm = i.paper.st.perm[i.q.n], yourK = i.a === undefined ? -1 : perm.indexOf(i.a);
+      const rightLetters = perm.map((orig, k) => isKey(i.q, orig) ? LETTERS[k] : null).filter(Boolean).join(" or ");
+      const G = i.q.group && (i.paper.P.groups || {})[i.q.group];
       return `<div class="q ${i.status}">
         <div class="qh"><b>${esc(qref(i))}</b> · ${esc(i.q.section)} · ${esc(qFormat(i.q))}${i.marked ? " · marked for review" : ""}
           <span class="st">${i.status === "c" ? "✓ Correct (+2)" : i.status === "w" ? "✗ Wrong (0)" : "– Not attempted (0)"} · ${fmtDur(i.t)}</span></div>
-        ${i.q.group ? `<div class="muted">Based on: ${i.q.group === "di" ? "the data table" : "the reading passage"} (see Appendix)</div>` : ""}
+        ${G ? `<div class="muted">Based on: ${G.table ? "the data table" : "the passage"} (see Appendix)</div>` : ""}
+        ${i.q.dropped ? `<div class="muted"><b>NTA dropped this question</b> in the final key: any attempted answer gets the marks.</div>` : ""}
         <div class="qt">${esc(i.q.q)}</div>${partsHTMLr(i.q)}
-        <ol class="opts">${perm.map((orig, k) => `<li class="${orig === i.q.answer ? "right" : orig === i.a ? "wrongpick" : ""}"><b>${LETTERS[k]}.</b> ${esc(i.q.options[orig])}${orig === i.q.answer ? " <em>← correct answer</em>" : ""}${orig === i.a && orig !== i.q.answer ? " <em>← your answer</em>" : ""}</li>`).join("")}</ol>
-        <div class="ans">Your answer: <b>${yourK < 0 ? "Not attempted" : LETTERS[yourK]}</b> · Correct answer: <b>${LETTERS[rightK]}</b></div>
+        <ol class="opts">${perm.map((orig, k) => `<li class="${isKey(i.q, orig) ? "right" : orig === i.a ? "wrongpick" : ""}"><b>${LETTERS[k]}.</b> ${esc(i.q.options[orig])}${isKey(i.q, orig) ? " <em>← correct answer</em>" : ""}${orig === i.a && !isKey(i.q, orig) ? " <em>← your answer</em>" : ""}</li>`).join("")}</ol>
+        <div class="ans">Your answer: <b>${yourK < 0 ? "Not attempted" : LETTERS[yourK]}</b> · Correct answer: <b>${rightLetters}</b>${i.q.accept && i.q.accept.length ? " (NTA accepted both)" : ""}${i.q.qid ? ` · <span class="muted">NTA Question ID ${esc(i.q.qid)}</span>` : ""}</div>
         <div class="ex"><b>Explanation:</b> ${esc(i.q.explanation)}</div>
       </div>`;
     };
@@ -814,7 +856,7 @@
 <p class="noprint muted" style="text-align:right">Tip: use your browser's Print → "Save as PDF" to keep a PDF copy.</p>
 <div class="hero"><div><div class="big">${marks}<span style="font-size:20px;opacity:.8"> / ${max}</span></div><div style="font-size:20px;font-weight:700">${P}%</div></div>
 <div><h1>${esc(session.name)} · Detailed performance report</h1>
-<div class="muted">UGC-NET practice · ${esc(testName(TEST))} (${esc(TEST.level)}) · ${res.map(r => esc(r.P.title)).join(" + ")} · submitted ${esc(when)}</div>
+<div class="muted">${isPYQ(TEST) ? `Real previous-year paper · ${esc(TEST.exam.exam)} · exam held ${esc(TEST.exam.dateText)} (${esc(TEST.exam.shift)}) · answers per NTA's official final answer key` : `UGC-NET practice · ${esc(testName(TEST))} (${esc(TEST.level)})`} · ${res.map(r => esc(r.P.title)).join(" + ")} · submitted ${esc(when)}</div>
 <div style="margin-top:8px"><span class="pill ${pass ? "pass" : "fail"}">${pass ? "Above" : "Below"} the ${QUALIFY_PCT}% qualifying mark</span></div></div></div>
 
 <div class="kpis"><div class="kpi"><b style="color:#15803d">${C}</b>Correct</div><div class="kpi"><b style="color:#dc2626">${W}</b>Wrong</div>
@@ -948,7 +990,7 @@ ${groups.length ? `<h2>Appendix: passages and tables</h2>${groups.map(({ G, pape
       questionTypes: formatStats(res).map(s => ({ type: s.name, score: `${s.correct}/${s.total}`, pct: s.pct })),
       mistakesAndSkipped: res.flatMap(r => r.items.filter(i => i.status !== "c").map(i => ({
         ref: ref(r, i), status: i.status === "w" ? "wrong" : "skipped", area: i.q.section, type: qFormat(i.q), passage: i.q.group ? `${r.id}:${i.q.group}` : undefined,
-        question: qText(i.q), options: opts(r, i), yourAnswer: letter(r, i, i.a), correctAnswer: letter(r, i, i.q.answer), explanation: i.q.explanation }))),
+        question: qText(i.q), options: opts(r, i), yourAnswer: letter(r, i, i.a), correctAnswer: r.st.perm[i.q.n].map((orig, k) => isKey(i.q, orig) ? LETTERS[k] : null).filter(Boolean).join(" or ") + (i.q.dropped ? " (NTA dropped this question)" : ""), explanation: i.q.explanation }))),
       answeredCorrectly: res.flatMap(r => r.items.filter(i => i.status === "c").map(i => ({ ref: ref(r, i), area: i.q.section, question: i.q.q.slice(0, 140), correctAnswer: i.q.options[i.q.answer].slice(0, 120) }))),
       passages,
     });
@@ -1066,8 +1108,8 @@ ${groups.length ? `<h2>Appendix: passages and tables</h2>${groups.map(({ G, pape
           <div class="rvq">${esc(i.q.q)}</div>
           ${partsHTML(i.q)}
           ${perm.map((orig, k) => {
-            const cls = orig === i.q.answer ? "correct" : orig === i.a ? "wrong" : "";
-            const note = orig === i.q.answer ? (orig === i.a ? " — your answer" : " — correct answer") : orig === i.a ? " — your answer" : "";
+            const cls = isKey(i.q, orig) ? "correct" : orig === i.a ? "wrong" : "";
+            const note = isKey(i.q, orig) ? (orig === i.a ? " — your answer" : " — correct answer") : orig === i.a ? " — your answer" : "";
             return `<div class="ro ${cls}"><b>${LETTERS[k]}.</b><span>${esc(i.q.options[orig])}${note}</span></div>`;
           }).join("")}
           <div class="expl"><b>Explanation:</b> ${esc(i.q.explanation)}</div>

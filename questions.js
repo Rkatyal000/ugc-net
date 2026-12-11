@@ -27646,5 +27646,18611 @@ window.TESTS = [
     ]
    }
   }
+ },
+ {
+  "id": "pyq-2026-01-03",
+  "kind": "pyq",
+  "date": "2026-01-03",
+  "label": "PYQ · 3 Jan 2026 (Shift 1)",
+  "level": "Real paper",
+  "blurb": "The exact NTA paper held on 3 January 2026, Shift 1. Answers from NTA's official final answer key.",
+  "exam": {
+   "exam": "UGC-NET December 2025 cycle",
+   "date": "2026-01-03",
+   "dateText": "3 January 2026",
+   "shift": "Shift 1",
+   "sourcePdf": "UGC NET Politics Including International Relation 2025.pdf",
+   "keyUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/20260204406398176.pdf",
+   "keyHeader": "Exam Date : 03.01.2026 | Exam Shift : First"
+  },
+  "papers": {
+   "paper1": {
+    "id": "paper1",
+    "title": "Paper I",
+    "subtitle": "General Paper on Teaching & Research Aptitude",
+    "minutes": 60,
+    "marksPerQ": 2,
+    "groups": {
+     "g1": {
+      "title": "Study carefully the table given below and answer the question asked here under.",
+      "text": "A college has four programs B.A., B.Sc., B.Com. and B.B.A. The results of the mid-semester and end-semester tests are shown in the table given below.",
+      "table": {
+       "headers": [
+        "Results",
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "B.B.A."
+       ],
+       "rows": [
+        [
+         "Failed in both tests",
+         "28",
+         "23",
+         "17",
+         "27"
+        ],
+        [
+         "Failed in mid-semester test but passed in end-semester test",
+         "14",
+         "12",
+         "8",
+         "13"
+        ],
+        [
+         "passed in mid-semester test but failed in end-semester test",
+         "6",
+         "17",
+         "9",
+         "15"
+        ],
+        [
+         "Passed in both tests",
+         "64",
+         "55",
+         "46",
+         "76"
+        ]
+       ]
+      }
+     },
+     "g2": {
+      "title": "Read the following passage and answer the questions :",
+      "text": "Organized endeavors directed by people responsible for planning, organizing, leading and controlling activities have existed for thousands of years. The Egyptian pyramids and the Great Wall of China, for instance, are tangible evidence that projects of tremendous scope, employing tens of thousands of people, were undertaken well before modern times. The pyramids are a particularly interesting example. The construction of a single pyramid occupied more than 100,000 workers for 20 years. Who told each worker what to do ? Who ensured that there would be enough stones at the site to keep workers busy ? The answer to such questions is managers. Regardless of what managers were called at the time, someone had to plan what was to be done, organize people and materials to do it, lead and direct the workers, and impose some controls to ensure that everything was done as planned.\nAnother example of early management can be seen during the 1400s in the city of Venice, Italy, a major economic and trade center. The Venetians developed an early form of business enterprise and engaged in many activities common to today's organizations. For instance, at the arsenal of Venice, warships were floated along the canals, and at each stop materials and riggings were added to the ship. Doesn't that sound a lot like a car \"floating\" along an automobile assembly line while components are added to it ? In addition to this assembly line, the Venetians also used warehouse and inventory systems to keep track of materials, human resource management systems to manage the labor force, and an accounting system to keep track of revenues and costs."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 1,
+      "qid": "4324494006",
+      "section": "Data Interpretation",
+      "q": "How many students are there in the four programs ?",
+      "options": [
+       "420",
+       "430",
+       "320",
+       "330"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Totals: B.A. 28+14+6+64 = 112, B.Sc. 23+12+17+55 = 107, B.Com. 17+8+9+46 = 80, B.B.A. 27+13+15+76 = 131; 112+107+80+131 = 430."
+     },
+     {
+      "n": 2,
+      "nta_n": 2,
+      "qid": "4324494007",
+      "section": "Data Interpretation",
+      "q": "Which program has the highest failure rate in the mid-semester test ?",
+      "options": [
+       "B.A.",
+       "B.Sc.",
+       "B.Com.",
+       "B.B.A."
+      ],
+      "group": "g1",
+      "answer": 0,
+      "explanation": "Failed mid-semester = failed both + failed mid only: B.A. 42/112 = 37.5%, B.Sc. 35/107 = 32.7%, B.Com. 25/80 = 31.25%, B.B.A. 40/131 = 30.5%. B.A. is highest."
+     },
+     {
+      "n": 3,
+      "nta_n": 3,
+      "qid": "4324494008",
+      "section": "Data Interpretation",
+      "q": "Which program has the lowest passing percentage in end-semester test ?",
+      "options": [
+       "B.A.",
+       "B.Sc.",
+       "B.Com.",
+       "B.B.A."
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Passed end-semester = failed mid but passed end + passed both: B.A. 78/112 = 69.6%, B.Sc. 67/107 = 62.6%, B.Com. 54/80 = 67.5%, B.B.A. 89/131 = 67.9%. B.Sc. is lowest."
+     },
+     {
+      "n": 4,
+      "nta_n": 4,
+      "qid": "4324494009",
+      "section": "Data Interpretation",
+      "q": "What is the ratio of number of students in B.Sc. program to the number of students in B.Com. program ?",
+      "options": [
+       "80:107",
+       "107:131",
+       "107:80",
+       "80:131"
+      ],
+      "group": "g1",
+      "answer": 2,
+      "explanation": "B.Sc. has 23+12+17+55 = 107 students and B.Com. has 17+8+9+46 = 80, so the ratio is 107:80."
+     },
+     {
+      "n": 5,
+      "nta_n": 5,
+      "qid": "4324494010",
+      "section": "Data Interpretation",
+      "q": "If the number of students passing a test be considered a criterion for comparison of difficulty level of two tests, then mid-semester test of which of the following programs was the least difficult ?",
+      "options": [
+       "B.A.",
+       "B.Sc.",
+       "B.Com.",
+       "B.B.A."
+      ],
+      "group": "g1",
+      "answer": 3,
+      "explanation": "Passed mid-semester = passed mid but failed end + passed both: B.A. 70, B.Sc. 72, B.Com. 55, B.B.A. 91. B.B.A. has the most passes (also the highest pass rate, 69.5%), so its test was least difficult."
+     },
+     {
+      "n": 6,
+      "nta_n": 6,
+      "qid": "4324494011",
+      "section": "Teaching Aptitude",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "The projective techniques offer an approach to the measurement of the personality, which is different from the self-descriptive inventories."
+       ],
+       [
+        "Reason (R)",
+        "Self-descriptive inventories require the subject to describe himself/herself while assessing personality."
+       ]
+      ],
+      "answer": 0,
+      "accept": [
+       1
+      ],
+      "explanation": "Both statements are correct: projective techniques assess personality indirectly, unlike self-descriptive inventories in which subjects describe themselves. NTA accepted both option 1 and option 2, since the contrast with self-report can be read either as explaining the difference or as merely a parallel true statement."
+     },
+     {
+      "n": 7,
+      "nta_n": 7,
+      "qid": "4324494012",
+      "section": "Teaching Aptitude",
+      "q": "Arrange the steps of creative thinking process in correct sequence :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D, E",
+       "E, D, C, B, A",
+       "D, C, B, E, A",
+       "A, E, C, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Preparation"
+       ],
+       [
+        "B",
+        "Evaluation"
+       ],
+       [
+        "C",
+        "Illumination"
+       ],
+       [
+        "D",
+        "Revision"
+       ],
+       [
+        "E",
+        "Incubation"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Wallas-type model: Preparation, Incubation, Illumination, then Evaluation (verification) and finally Revision, i.e. A, E, C, B, D."
+     },
+     {
+      "n": 8,
+      "nta_n": 8,
+      "qid": "4324494013",
+      "section": "Teaching Aptitude",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-I, C-IV, D-II",
+       "A-I, B-IV, C-II, D-III",
+       "A-II, B-I, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Type of Development)",
+        "List - II (Related with)"
+       ],
+       "left": [
+        "Psycho-sexual Development",
+        "Psycho-social Development",
+        "Cognitive Development",
+        "Moral Development"
+       ],
+       "right": [
+        "Identity vs. Role Confusion",
+        "Anal Stage",
+        "Hypothetical-deductive reasoning",
+        "Resolving ethical dilemma"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Freud's psycho-sexual stages include the anal stage; Erikson's psycho-social stages include identity vs. role confusion; Piaget's formal operations bring hypothetical-deductive reasoning; Kohlberg's moral development concerns resolving ethical dilemmas."
+     },
+     {
+      "n": 9,
+      "nta_n": 9,
+      "qid": "4324494014",
+      "section": "Teaching Aptitude",
+      "q": "Which among the following is the most liberal Open Education Resource license ?",
+      "options": [
+       "CC-BY",
+       "CC-BY-SA",
+       "CC-BY-ND",
+       "CC-BY-NC"
+      ],
+      "answer": 0,
+      "explanation": "CC-BY only requires attribution; the SA, ND and NC variants add share-alike, no-derivatives or non-commercial restrictions."
+     },
+     {
+      "n": 10,
+      "nta_n": 10,
+      "qid": "4324494015",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following is an example of biological motive ?",
+      "options": [
+       "Achievement",
+       "Hunger",
+       "Power",
+       "Affiliation"
+      ],
+      "answer": 1,
+      "explanation": "Hunger is a physiological (biological) drive; achievement, power and affiliation are learned social motives."
+     },
+     {
+      "n": 11,
+      "nta_n": 11,
+      "qid": "4324494016",
+      "section": "Research Aptitude",
+      "q": "Arrange the following pairs of standard deviation (σ) and total number of samples (n) pertaining to different sampling distributions in the decreasing order of their standard error.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D",
+       "A, B, D, C",
+       "D, C, B, A",
+       "C, B, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "σ=1.6, n=16"
+       ],
+       [
+        "B",
+        "σ=1.5, n=25"
+       ],
+       [
+        "C",
+        "σ=0.6, n=36"
+       ],
+       [
+        "D",
+        "σ=1.4, n=49"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "SE = σ/√n: A = 1.6/4 = 0.4, B = 1.5/5 = 0.3, C = 0.6/6 = 0.1, D = 1.4/7 = 0.2. Decreasing: A, B, D, C."
+     },
+     {
+      "n": 12,
+      "nta_n": 12,
+      "qid": "4324494017",
+      "section": "Research Aptitude",
+      "q": "Identify the advantages of closed ended questions in survey research :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and B only",
+       "A and C only",
+       "A, B and C only",
+       "B, C and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "It is easy to process answers."
+       ],
+       [
+        "B",
+        "Respondents can answer in their own terms."
+       ],
+       [
+        "C",
+        "They are easy for the respondents to complete."
+       ],
+       [
+        "D",
+        "They allow unusual responses to be derived."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Closed questions are easy to process and easy for respondents to complete; answering in one's own terms and eliciting unusual responses are advantages of open questions."
+     },
+     {
+      "n": 13,
+      "nta_n": 13,
+      "qid": "4324494018",
+      "section": "Research Aptitude",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-II, D-I",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-III, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Independent variable in true experimental design",
+        "Dependent variable",
+        "Intervening variable",
+        "Confounding variable"
+       ],
+       "right": [
+        "Outcome variable",
+        "Control variable",
+        "Spurious variable",
+        "Stands between independent variable and dependent variable"
+       ]
+      },
+      "answer": 1,
+      "explanation": "In a true experiment the independent variable is the one the researcher manipulates and controls; the dependent variable is the outcome; an intervening variable stands between the two; a confounding variable produces a spurious relationship."
+     },
+     {
+      "n": 14,
+      "nta_n": 14,
+      "qid": "4324494019",
+      "section": "Research Aptitude",
+      "q": "Measurement validity primarily relates to :",
+      "options": [
+       "Qualitative research",
+       "Quantitative research",
+       "Interpretivism",
+       "Constructionism"
+      ],
+      "answer": 1,
+      "explanation": "Measurement validity (whether a measure really measures the concept) is a criterion of quantitative research (Bryman)."
+     },
+     {
+      "n": 15,
+      "nta_n": 15,
+      "qid": "4324494020",
+      "section": "Research Aptitude",
+      "q": "Which of the following represents the ontological orientation of qualitative research strategies ?",
+      "options": [
+       "Deductive",
+       "Positivism",
+       "Objectivism",
+       "Constructionism"
+      ],
+      "answer": 3,
+      "explanation": "Qualitative research is typically inductive, interpretivist and constructionist in ontology; objectivism is the quantitative ontology."
+     },
+     {
+      "n": 16,
+      "nta_n": 16,
+      "qid": "4324494021",
+      "section": "Communication",
+      "q": "The theory that argues that media can have a strong influence in deciding the small number of public problems or issues that people will think about at any given point in time, is :",
+      "options": [
+       "Agenda-Setting Theory",
+       "Knowledge-Gap Theory",
+       "Limited Effects Theory",
+       "Personal Influence Theory"
+      ],
+      "answer": 0,
+      "explanation": "Agenda-setting (McCombs and Shaw): the media tell people not what to think but what to think about."
+     },
+     {
+      "n": 17,
+      "nta_n": 17,
+      "qid": "4324494022",
+      "section": "Communication",
+      "q": "Active Audience Theories focus on assessing what",
+      "options": [
+       "people do with media",
+       "media does with people",
+       "administration does with media",
+       "regulations impact media"
+      ],
+      "answer": 0,
+      "explanation": "Active audience approaches such as uses and gratifications ask what people do with media rather than what media do to people."
+     },
+     {
+      "n": 18,
+      "nta_n": 18,
+      "qid": "4324494023",
+      "section": "Communication",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-II, D-I",
+       "A-II, B-IV, C-III, D-I",
+       "A-I, B-IV, C-II, D-III",
+       "A-III, B-II, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Rhetorical",
+        "Semiotic",
+        "Phenomenological",
+        "Critical"
+       ],
+       "right": [
+        "Considering communication to be discursive reflection on hegemonic ideological forces",
+        "Considering communication to be the capacity of experiencing otherness through authentic dialogue",
+        "Considering communication to be Practical Art",
+        "Considering communication to be Intersubjective Mediation via Signs"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Craig's traditions: rhetorical = communication as practical art; semiotic = intersubjective mediation by signs; phenomenological = experience of otherness through dialogue; critical = discursive reflection on hegemonic ideology."
+     },
+     {
+      "n": 19,
+      "nta_n": 19,
+      "qid": "4324494024",
+      "section": "Communication",
+      "q": "Arrange the following in the ascending order of adoption in terms of Diffusion of Innovation among the masses :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, D, C, B, E",
+       "D, C, B, A, E",
+       "C, D, B, A, E",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Opinion Followers"
+       ],
+       [
+        "B",
+        "Opinion Leaders"
+       ],
+       [
+        "C",
+        "Early Adopters"
+       ],
+       [
+        "D",
+        "Change Agents"
+       ],
+       [
+        "E",
+        "Laggards"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key follows the flow of an innovation: change agents introduce it, early adopters take it up, opinion leaders spread it, opinion followers adopt it next and laggards adopt last (D, C, B, A, E)."
+     },
+     {
+      "n": 20,
+      "nta_n": 20,
+      "qid": "4324494025",
+      "section": "Communication",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "People, who hold views contrary to those dominant in the media, keep those views to themselves."
+       ],
+       [
+        "Reason (R)",
+        "Such people fear isolation or separation from those around them."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "This is Noelle-Neumann's spiral of silence: people holding minority views stay silent because they fear social isolation, so (R) explains (A)."
+     },
+     {
+      "n": 21,
+      "nta_n": 21,
+      "qid": "4324494026",
+      "section": "Mathematical Reasoning",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-IV, D-III",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-I, C-II, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Successive discounts)",
+        "List - II (Equivalent discount)"
+       ],
+       "left": [
+        "10% and 15%",
+        "20% and 30%",
+        "10% and 20%",
+        "10% and 25%"
+       ],
+       "right": [
+        "28%",
+        "32.5%",
+        "23.5%",
+        "44%"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Equivalent discount = 1 - (1-a)(1-b): 10%,15% gives 1-0.9x0.85 = 23.5%; 20%,30% gives 1-0.8x0.7 = 44%; 10%,20% gives 28%; 10%,25% gives 1-0.9x0.75 = 32.5%."
+     },
+     {
+      "n": 22,
+      "nta_n": 22,
+      "qid": "4324494027",
+      "section": "Mathematical Reasoning",
+      "q": "Identify the correct mathematical statements :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and B only",
+       "A, C and D only",
+       "C and D only",
+       "C, E and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "The value of 1/4 + 1/(4×5) + 1/(4×5×6) is equal to 37/120."
+       ],
+       [
+        "B",
+        "1+2÷{1+2÷(1+1/3)} is equal to 4/5."
+       ],
+       [
+        "C",
+        "If the average of 6 numbers is 7, the average of 3 numbers of them is 5, then the average of remaining numbers is 9."
+       ],
+       [
+        "D",
+        "If 75% of a number is added to 75, then the result is number itself. Then the number is 300"
+       ],
+       [
+        "E",
+        "Largest fraction from 9/31, 6/23, 3/17, 4/11 is 9/31."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "A: 30/120 + 6/120 + 1/120 = 37/120, true. B: 1+1/3 = 4/3, 2÷4/3 = 3/2, 1+3/2 = 5/2, 2÷5/2 = 4/5, 1+4/5 = 9/5, so false. C: (42-15)/3 = 9, true. D: 0.75x+75 = x gives x = 300, true. E: 4/11 is the largest, false."
+     },
+     {
+      "n": 23,
+      "nta_n": 23,
+      "qid": "4324494028",
+      "section": "Mathematical Reasoning",
+      "q": "Arrange the following fractions in ascending order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, A, E, C, D",
+       "B, E, A, D, C",
+       "A, B, C, D, E",
+       "B, C, A, E, D"
+      ],
+      "items": [
+       [
+        "A",
+        "2/3"
+       ],
+       [
+        "B",
+        "7/19"
+       ],
+       [
+        "C",
+        "9/11"
+       ],
+       [
+        "D",
+        "8/9"
+       ],
+       [
+        "E",
+        "7/9"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "7/19 = 0.37 < 2/3 = 0.67 < 7/9 = 0.78 < 9/11 = 0.82 < 8/9 = 0.89, i.e. B, A, E, C, D."
+     },
+     {
+      "n": 24,
+      "nta_n": 24,
+      "qid": "4324494029",
+      "section": "Mathematical Reasoning",
+      "q": "Complete the following series :\nN7V, K9T, H12R, ?, B21N",
+      "options": [
+       "E14R",
+       "E13Q",
+       "E16P",
+       "F16R"
+      ],
+      "answer": 2,
+      "explanation": "First letters N, K, H, E, B fall by 3; numbers 7, 9, 12, 16, 21 rise by 2, 3, 4, 5; last letters V, T, R, P, N fall by 2. So E16P."
+     },
+     {
+      "n": 25,
+      "nta_n": 25,
+      "qid": "4324494030",
+      "section": "Mathematical Reasoning",
+      "q": "Two cyclists cover the same distance at 15 km/hr and 16 km/hr, respectively. If one cyclist takes 16 minutes longer than the other, then the distance travelled by each cyclist is :",
+      "options": [
+       "64 km",
+       "16 km",
+       "68 km",
+       "12 km"
+      ],
+      "answer": 0,
+      "explanation": "d/15 - d/16 = 16/60 hr, so d/240 = 4/15 and d = 64 km."
+     },
+     {
+      "n": 26,
+      "nta_n": 26,
+      "qid": "4324494031",
+      "section": "Logical Reasoning",
+      "q": "Which of the following explains the fallacy (hetvābhāsa) of satpratipakṣa correctly ?",
+      "options": [
+       "A fallacy where an inference is contradicted by perception or some other non-inferential pramāṇa.",
+       "A fallacy where one inference is contradicted by another inference.",
+       "A fallacy that disproves the very proposition which it is meant to prove.",
+       "A fallacy of the irregular middle"
+      ],
+      "answer": 1,
+      "explanation": "Satpratipakṣa (counterbalanced reason) occurs when the inference is opposed by another equally strong inference proving the contrary; contradiction by perception is bādhita, self-defeating is viruddha, irregular middle is savyabhicāra."
+     },
+     {
+      "n": 27,
+      "nta_n": 27,
+      "qid": "4324494032",
+      "section": "Logical Reasoning",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-I, C-IV, D-II",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Types Categorical propositions)",
+        "List - II (Explanation)"
+       ],
+       "left": [
+        "A proposition",
+        "E proposition",
+        "I proposition",
+        "O proposition"
+       ],
+       "right": [
+        "Distributes both subject and predicate terms",
+        "Distributes only predicate term",
+        "Distributes only subject term",
+        "Distributes neither subject nor predicate term"
+       ]
+      },
+      "answer": 1,
+      "explanation": "A distributes only its subject, E distributes both terms, I distributes neither, O distributes only its predicate."
+     },
+     {
+      "n": 28,
+      "nta_n": 28,
+      "qid": "4324494033",
+      "section": "Logical Reasoning",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "The terms validity and invalidity do not apply to inductive arguments."
+       ],
+       [
+        "Reason (R)",
+        "In an inductive argument, the conclusion does not have sufficient ground in the premises."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The key holds both correct with (R) explaining (A): because an inductive conclusion is never conclusively grounded in its premises, inductive arguments are judged stronger or weaker rather than valid or invalid."
+     },
+     {
+      "n": 29,
+      "nta_n": 29,
+      "qid": "4324494034",
+      "section": "Logical Reasoning",
+      "q": "Which of the following is/are true :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and D only",
+       "A and B only",
+       "C only",
+       "D only"
+      ],
+      "items": [
+       [
+        "A",
+        "The conversion of an O proposition is valid"
+       ],
+       [
+        "B",
+        "The conversion of an A proposition is an A proposition."
+       ],
+       [
+        "C",
+        "The conversion of an E proposition is conversion by limitation."
+       ],
+       [
+        "D",
+        "The conversion of an I proposition is valid."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Conversion of O is invalid; A converts only by limitation into an I; E converts simply into an E; conversion of I is valid. Only D is true."
+     },
+     {
+      "n": 30,
+      "nta_n": 30,
+      "qid": "4324494035",
+      "section": "Logical Reasoning",
+      "q": "Which of the following are not true?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B and C only",
+       "A, B and D only",
+       "B and C only",
+       "A and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "In the argument from ignorance fallacy, something is accepted as true because it is not proven false."
+       ],
+       [
+        "B",
+        "In Hasty generalisation fallacy, a general truth is applied to a particular case ignoring its uniqueness."
+       ],
+       [
+        "C",
+        "In Begging the question fallacy, an event is wrongly accepted as the cause of some other event."
+       ],
+       [
+        "D",
+        "The fallacy of Amphiboly occurs in arguing from premises whose formulations are ambiguous because of their grammatical construction."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "B describes the fallacy of accident (hasty generalisation goes from a few cases to a general rule), and C describes false cause, not begging the question; A and D are correct."
+     },
+     {
+      "n": 31,
+      "nta_n": 31,
+      "qid": "4324494036",
+      "section": "ICT",
+      "q": "The smallest unit of information, a computer can understand and process is known as :",
+      "options": [
+       "Digit",
+       "Byte",
+       "Nibble",
+       "Bit"
+      ],
+      "answer": 3,
+      "explanation": "A bit (binary digit, 0 or 1) is the smallest unit of data; a nibble is 4 bits and a byte 8 bits."
+     },
+     {
+      "n": 32,
+      "nta_n": 32,
+      "qid": "4324494037",
+      "section": "ICT",
+      "q": "Which term is NOT related to computer hardware ?",
+      "options": [
+       "Bus",
+       "Switch",
+       "Windows",
+       "Mouse"
+      ],
+      "answer": 2,
+      "explanation": "Windows is an operating system (software); bus, switch and mouse are hardware."
+     },
+     {
+      "n": 33,
+      "nta_n": 33,
+      "qid": "4324494038",
+      "section": "ICT",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-IV, B-I, C-III, D-II",
+       "A-IV, B-I, C-II, D-III",
+       "A-I, B-IV, C-II, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Phishing",
+        "Hacking",
+        "Spam",
+        "Cookies"
+       ],
+       "right": [
+        "Act of gaining unauthorized access",
+        "Unsolicited email sent over the internet to a recipient on a mailing list",
+        "Small file or code stored on user's computer",
+        "The creator sends out legitimate-looking emails to target users"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Phishing uses legitimate-looking emails; hacking is gaining unauthorized access; spam is unsolicited bulk email; cookies are small files stored on the user's computer."
+     },
+     {
+      "n": 34,
+      "nta_n": 34,
+      "qid": "4324494039",
+      "section": "ICT",
+      "q": "Which of the following are application software ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C and D only",
+       "B, C and E only",
+       "A, D and E only",
+       "A, B and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Spreadsheet"
+       ],
+       [
+        "B",
+        "Word Processor"
+       ],
+       [
+        "C",
+        "Operating system"
+       ],
+       [
+        "D",
+        "Database"
+       ],
+       [
+        "E",
+        "Compiler"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Spreadsheets, word processors and databases are application software; operating systems and compilers are system software."
+     },
+     {
+      "n": 35,
+      "nta_n": 35,
+      "qid": "4324494040",
+      "section": "ICT",
+      "q": "Arrange the following in increasing order in terms of their coverage :\nChoose the correct answer from the options given below :",
+      "options": [
+       "D, B, A, C",
+       "A, B, D, C",
+       "A, D, C, B",
+       "B, A, D, C"
+      ],
+      "items": [
+       [
+        "A",
+        "PAN"
+       ],
+       [
+        "B",
+        "MAN"
+       ],
+       [
+        "C",
+        "WAN"
+       ],
+       [
+        "D",
+        "LAN"
+       ]
+      ],
+      "answer": 0,
+      "dropped": true,
+      "explanation": "NTA dropped this question; the correct order PAN < LAN < MAN < WAN (A, D, B, C) is not among the options."
+     },
+     {
+      "n": 36,
+      "nta_n": 36,
+      "qid": "4324494041",
+      "section": "People, Development & Environment",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "A wind mill will be more effective if it is placed at a higher elevation above the ground than a lower one."
+       ],
+       [
+        "Reason (R)",
+        "Generally, the wind speed increases with altitude above the earth's surface."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Wind speed generally increases with height because surface friction falls, and that is why a windmill placed higher is more effective."
+     },
+     {
+      "n": 37,
+      "nta_n": 37,
+      "qid": "4324494042",
+      "section": "People, Development & Environment",
+      "q": "Arrange the following greenhouse gases in the increasing order of their life time in the earth's atmosphere :\nChoose the correct answer from the options given below :",
+      "options": [
+       "C, D, B, A",
+       "C, D, A, B",
+       "A, B, C, D",
+       "B, A, D, C"
+      ],
+      "items": [
+       [
+        "A",
+        "SF6"
+       ],
+       [
+        "B",
+        "N2O"
+       ],
+       [
+        "C",
+        "H2O vapor"
+       ],
+       [
+        "D",
+        "CH4"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Water vapour lasts days, methane about 12 years, nitrous oxide about 110-120 years and SF6 about 3,200 years."
+     },
+     {
+      "n": 38,
+      "nta_n": 38,
+      "qid": "4324494043",
+      "section": "People, Development & Environment",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-IV, D-III",
+       "A-II, B-I, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Primary Air pollutant",
+        "Secondary Air pollutant",
+        "Ozone depleting substance",
+        "Cloud Condensation Nuclei"
+       ],
+       "right": [
+        "Peroxyacyl nitrate",
+        "Carbon monoxide",
+        "Aerosols",
+        "Chlorofluorocarbons"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Carbon monoxide is emitted directly (primary); peroxyacyl nitrate forms photochemically (secondary); CFCs deplete ozone; aerosols act as cloud condensation nuclei."
+     },
+     {
+      "n": 39,
+      "nta_n": 39,
+      "qid": "4324494044",
+      "section": "People, Development & Environment",
+      "q": "The oxygen consumed in the oxidation of an organic compound by microorganisms in the aquatic ecosystem is called",
+      "options": [
+       "Dissolved oxygen",
+       "Chemical oxygen demand",
+       "Theoretical oxygen demand",
+       "Biochemical oxygen demand"
+      ],
+      "answer": 3,
+      "explanation": "BOD is the oxygen used by microorganisms to decompose organic matter; COD uses a chemical oxidant."
+     },
+     {
+      "n": 40,
+      "nta_n": 40,
+      "qid": "4324494045",
+      "section": "People, Development & Environment",
+      "q": "The issue related to 'traditional knowledge societies and their livelihood' is addressed in the National Mission for",
+      "options": [
+       "Enhanced Energy Efficiency",
+       "Sustaining the Himalayan Eco-system",
+       "Sustainable Habitat",
+       "A Green India"
+      ],
+      "answer": 1,
+      "explanation": "Under the NAPCC, the National Mission for Sustaining the Himalayan Ecosystem covers traditional knowledge societies and their livelihood."
+     },
+     {
+      "n": 41,
+      "nta_n": 41,
+      "qid": "4324494046",
+      "section": "Higher Education System",
+      "q": "As per the recommendations of National Education Policy, 2020, all stand alone teacher education institutions will be required to convert into multidisciplinary institutions by :",
+      "options": [
+       "2025",
+       "2030",
+       "2035",
+       "2040"
+      ],
+      "answer": 1,
+      "explanation": "NEP 2020 requires all stand-alone teacher education institutions to become multidisciplinary institutions by 2030."
+     },
+     {
+      "n": 42,
+      "nta_n": 42,
+      "qid": "4324494047",
+      "section": "Research Aptitude",
+      "q": "Journals that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial/publication practices, lack of transparency and and/or use of aggressive and indiscriminate solicitation practices, are known as :",
+      "options": [
+       "Open access journals",
+       "Proprietary journals",
+       "Professional journals",
+       "Predatory journals"
+      ],
+      "answer": 3,
+      "explanation": "This is the consensus (Grudniewicz et al., 2019) definition of predatory journals."
+     },
+     {
+      "n": 43,
+      "nta_n": 43,
+      "qid": "4324494048",
+      "section": "Higher Education System",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "National Education Policy, 2020 (NEP-2020) visualized 'Research-Intensive Universities'."
+       ],
+       [
+        "Reason (R)",
+        "NEP-2020 envisioned university as a place which lays equal emphasis on teaching and research."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "NEP 2020 envisages Research-Intensive Universities that place equal emphasis on teaching and research, so (R) explains (A)."
+     },
+     {
+      "n": 44,
+      "nta_n": 44,
+      "qid": "4324494049",
+      "section": "Higher Education System",
+      "q": "Arrange the following senior functionaries of a central university in the correct hierarchal order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C, E, D, B",
+       "C, A, E, D, B",
+       "A, C, E, B, D",
+       "B, D, E, C, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Visitor"
+       ],
+       [
+        "B",
+        "Dean of the faculty"
+       ],
+       [
+        "C",
+        "Chancellor"
+       ],
+       [
+        "D",
+        "Head of Department"
+       ],
+       [
+        "E",
+        "Vice-Chancellor"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "In a central university the President is Visitor, followed by the Chancellor, the Vice-Chancellor, the Dean of a faculty and the Head of Department."
+     },
+     {
+      "n": 45,
+      "nta_n": 45,
+      "qid": "4324494050",
+      "section": "Higher Education System",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-IV, C-III, D-I",
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-II, C-IV, D-I",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Department of Ashram)",
+        "List - II (Subject)"
+       ],
+       "left": [
+        "Vishnu Sthana",
+        "Vivasta Sthana",
+        "Garun Sthana",
+        "Mahendra Sthana"
+       ],
+       "right": [
+        "Military Education",
+        "Jyotish",
+        "Politics",
+        "Travel and Transport"
+       ]
+      },
+      "answer": 2,
+      "explanation": "In the ancient ashram scheme the key follows: Vishnu Sthana taught politics, Vivasta (sun) Sthana taught Jyotish, Garun Sthana taught travel and transport, and Mahendra (Indra) Sthana taught military education."
+     },
+     {
+      "n": 46,
+      "nta_n": 46,
+      "qid": "4324494052",
+      "section": "Comprehension",
+      "q": "According to the passage, the ancient equivalent of the assembly line was used in :",
+      "options": [
+       "Egypt",
+       "China",
+       "Venice",
+       "Giza"
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage compares warships floated along Venice's canals, with materials added at each stop, to an assembly line."
+     },
+     {
+      "n": 47,
+      "nta_n": 47,
+      "qid": "4324494053",
+      "section": "Comprehension",
+      "q": "The passage documents that Egyptions involved in the construction of pyramids had :",
+      "options": [
+       "An inventary system to keep record of the stones.",
+       "A plan for what was to be done.",
+       "An accounting system to keep the record of money.",
+       "A warehouse system to manage materials."
+      ],
+      "group": "g2",
+      "answer": 1,
+      "explanation": "For the pyramids the passage says someone had to plan what was to be done; inventory, warehouse and accounting systems are attributed to the Venetians."
+     },
+     {
+      "n": 48,
+      "nta_n": 48,
+      "qid": "4324494054",
+      "section": "Comprehension",
+      "q": "According to the passage, persons responsible for the control, organisation and planning have been directing organised endeavors :",
+      "options": [
+       "Since 1400's",
+       "For 100,000 years",
+       "For Twenty years",
+       "For Thousands of years"
+      ],
+      "group": "g2",
+      "answer": 3,
+      "explanation": "The opening sentence says such organized endeavors have existed for thousands of years."
+     },
+     {
+      "n": 49,
+      "nta_n": 49,
+      "qid": "4324494055",
+      "section": "Comprehension",
+      "q": "According to the passage, the role of a manager includes all of the following, except :",
+      "options": [
+       "Stacking stones for the pyramids",
+       "Planning what is to be done",
+       "Organising people for the pyramids site",
+       "Directing the pyramid work force"
+      ],
+      "group": "g2",
+      "answer": 0,
+      "explanation": "Managers planned, organized, led and controlled; stacking stones was the workers' job."
+     },
+     {
+      "n": 50,
+      "nta_n": 50,
+      "qid": "4324494056",
+      "section": "Comprehension",
+      "q": "The reader learns from the given passage that :",
+      "options": [
+       "Management is a recent creation.",
+       "The title of manager is an ancient one.",
+       "People directing organised endeavors can be seen down the ages.",
+       "The assembly line system was prevalent in China, Egypt and Italy."
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage shows managers at work from the pyramids to 15th-century Venice, while noting that the title itself may not have existed."
+     }
+    ]
+   },
+   "paper2": {
+    "id": "paper2",
+    "title": "Paper II",
+    "subtitle": "Code 90 — Politics including International Relations",
+    "minutes": 120,
+    "marksPerQ": 2,
+    "groups": {
+     "g3": {
+      "title": "Read the following passage and answer the questions :",
+      "text": "While ascendance of India is positively perceived by several countries, it is true that a few major and medium powers view this development with a degree of unease. Some of the South Asian neighbours apparently are concerned about the unwelcome consequences of the \"big brother\" becoming bigger for the already complicated geopolitical realities. Many of them are already looking for ways to balance India's rise by establishing close military and economic ties with powers outside the region. Pakistan, Bangladesh, Nepal and even Maldives are said to be exploring such policy options. India's northern neighbour China, perceives India's move an attempt to counter latter's pre-eminence in the region by entering into strategic relationship with the United States, Vietnam, Japan, Australia, etc. with a sense of unease. Conversely India too perceives the Chinese initiatives in the region as inauspicious to its interests. There is also emerging China-Russia partnership aimed at countering the hegemonic role of the United States. At the same time, India's desire to secure enhanced presence in key economic and security decision making bodies of the world is stuck because of objections from one quarter or the other.\nIndia's ascendance is equally, if not more, pronounced in the domain of its soft power. On the diplomatic front, the soft power is showcased by the numerous visits of foreign dignitaries to the country, its entry into global regulatory mechanisms like G-20, BRICS, Missile Technology Control Regime, and the increasingly assertive role in the World Trade Organization either individually or as part of the group of emerging economies. Further, India has always stood out for rule-based world order and is acknowledged as a law-abiding country."
+     },
+     "g4": {
+      "title": "Read the following passage and answer the questions :",
+      "text": "The geopolitics of energy supply route dominates the energy security complex across regions. Most of the oil and LNG projects are dependent on the maritime route, which causes new geopolitical issues directly linked with energy transport, logistics, and storage and chokepoints for energy transits routes.\nThe Strait of Hormuz is highly linked with India's energy supply. This Strait is a 21-mile wide passage, connecting the Persian Gulf, the Gulf of Oman, and the Arabian Sea, and predominantly used for oil and LNG exports from Iraq, Kuwait, Qatar, UAE and Saudi Arabia. The Strait of Malacca is considered as the second most crucial oil trading chokepoint. This Strait is of China's vital interest since 90 per cent of crude oil volumes flowing through the South China Sea is transited through the Strait of Malacca. The Suez Canal, combined with the SUMED pipeline, is a strategic trade route that connects the Mediterranean to the Red Sea for petroleum products shipments to Europe and North America. The Strait of Bab el-Mandeb is increasingly becoming a geostrategic chokepoint for the U.S. and China. China's first overseas military base is a significant power projection capability in the Horn of Africa and the Indian Ocean."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 51,
+      "qid": "4324494057",
+      "section": "South Asia",
+      "q": "What is the name of the military operation conducted by India in Maldives?",
+      "options": [
+       "Madad",
+       "Malay",
+       "Cactus",
+       "Vijay"
+      ],
+      "answer": 2,
+      "explanation": "Operation Cactus (November 1988) was India's military intervention that foiled the coup attempt against President Gayoom in Maldives."
+     },
+     {
+      "n": 2,
+      "nta_n": 52,
+      "qid": "4324494058",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Which country can you associate with the term 'AUTARKY' ?",
+      "options": [
+       "Japan",
+       "Vietnam",
+       "Hong Kong",
+       "North Korea"
+      ],
+      "answer": 3,
+      "explanation": "North Korea's Juche ideology of self-reliance makes it the classic example of an autarkic (economically self-sufficient, closed) state."
+     },
+     {
+      "n": 3,
+      "nta_n": 53,
+      "qid": "4324494059",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following think tanks of India hosts the India-Africa Strategic Dialogue (IASD) to serve as a premier platform for scholars, policy makers, and experts to discuss issues of mutual importance for India and African nations ?",
+      "options": [
+       "Centre for Policy Research (CPR)",
+       "India Council of World Affairs (ICWA)",
+       "Manohar Parrikar Institute for Defense Studies and Analyses (MP-IDSA)",
+       "Observer Research Foundation (ORF)"
+      ],
+      "answer": 2,
+      "explanation": "The India-Africa Strategic Dialogue is an annual conference organised by MP-IDSA, New Delhi."
+     },
+     {
+      "n": 4,
+      "nta_n": 54,
+      "qid": "4324494060",
+      "section": "Contemporary International Developments",
+      "q": "Which of the following major aerospace firm has recently agreed to partner with India to jointly design and manufacture Fifth-Generation fighter jet engines for the indigenous AMCA programme ?",
+      "options": [
+       "Airbus",
+       "Dassault Aviation",
+       "Thales",
+       "Safran"
+      ],
+      "answer": 3,
+      "explanation": "France's Safran is to co-develop the 120 kN engine for the AMCA with DRDO's GTRE."
+     },
+     {
+      "n": 5,
+      "nta_n": 55,
+      "qid": "4324494061",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "In terms of scope, how does Area Studies enhance the study of International Relations regarding conflict resolution ?",
+      "options": [
+       "By providing universal model applicable to all regions",
+       "By prioritizing quantitative economic model over qualitative insights",
+       "As a means to justify imperial intervention",
+       "Through localised understanding of cultural, historical and social factors influencing global conflicts"
+      ],
+      "answer": 3,
+      "explanation": "Area studies adds context-specific knowledge of a region's culture, history and society, which universal models miss."
+     },
+     {
+      "n": 6,
+      "nta_n": 56,
+      "qid": "4324494062",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The core concept of 'Democratic Peace Theory' is :",
+      "options": [
+       "Democracies rarely fight with each other",
+       "Democracies always prefer to fight with each other",
+       "Democracies fight against military regimes",
+       "Democracies promote capitalism only for the economic development"
+      ],
+      "answer": 0,
+      "explanation": "Democratic peace theory (Doyle, Russett) holds that liberal democracies rarely, if ever, go to war with one another."
+     },
+     {
+      "n": 7,
+      "nta_n": 57,
+      "qid": "4324494063",
+      "section": "West Asia",
+      "q": "The 'Arab Spring' that began in Tunisia in 2010 was triggered by :",
+      "options": [
+       "Military coup",
+       "Assassination of a political leader",
+       "Self immolation of Mohamad Bouazizi",
+       "Direct foreign influence"
+      ],
+      "answer": 2,
+      "explanation": "The self-immolation of street vendor Mohamed Bouazizi in Sidi Bouzid (December 2010) sparked the Tunisian uprising."
+     },
+     {
+      "n": 8,
+      "nta_n": 58,
+      "qid": "4324494064",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who among the following is known for his/her contribution in the field of the ethics of war?",
+      "options": [
+       "Graham Allison",
+       "Michael Walzer",
+       "Anthony Giddens",
+       "David Held"
+      ],
+      "answer": 1,
+      "explanation": "Michael Walzer's Just and Unjust Wars (1977) is the leading modern work on the ethics of war."
+     },
+     {
+      "n": 9,
+      "nta_n": 59,
+      "qid": "4324494065",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Who described the Indian Ocean as \"the Key to the Seven Seas in the 21st Century\" ?",
+      "options": [
+       "A.P.J. Abdul Kalam",
+       "Alfred Thayer Mahan",
+       "Jawaharlal Nehru",
+       "Narendra Modi"
+      ],
+      "answer": 0,
+      "explanation": "The key credits A.P.J. Abdul Kalam, who used this line about the Indian Ocean. The quotation is often attributed to Mahan, but it is apocryphal and not found in his writings."
+     },
+     {
+      "n": 10,
+      "nta_n": 60,
+      "qid": "4324494066",
+      "section": "International History & Chronology",
+      "q": "The term \"Fifth Column\" was coined by which one of the following persons during the Spanish Civil War (1936-39) ?",
+      "options": [
+       "Adolf Hitler",
+       "Emilio Mola",
+       "Franscisco Franco",
+       "Englebert Dolfuss"
+      ],
+      "answer": 1,
+      "explanation": "Nationalist General Emilio Mola said four columns were marching on Madrid and a 'fifth column' of sympathisers was inside the city."
+     },
+     {
+      "n": 11,
+      "nta_n": 61,
+      "qid": "4324494067",
+      "section": "Political Theory & Thought",
+      "q": "Kautilya's emphasis on the Mandala Theory relates to :",
+      "options": [
+       "Diplomatic economic ties and importance of trade",
+       "Religious tolerance as a tool of foreign policy",
+       "Diplomatic alliance based on concentric circle of power",
+       "Maritime Supremacy"
+      ],
+      "answer": 2,
+      "explanation": "Kautilya's Rajamandala arranges states in concentric circles of enemies and allies around the vijigishu (would-be conqueror)."
+     },
+     {
+      "n": 12,
+      "nta_n": 62,
+      "qid": "4324494068",
+      "section": "Americas",
+      "q": "Which of the following wars is regarded as USA's longest war in the post-WW-II phase ?",
+      "options": [
+       "The Vietnam War",
+       "The Gulf War",
+       "The Afghanistan War",
+       "The Cuban Crisis"
+      ],
+      "answer": 2,
+      "explanation": "The US war in Afghanistan lasted from October 2001 to August 2021, about twenty years."
+     },
+     {
+      "n": 13,
+      "nta_n": 63,
+      "qid": "4324494069",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "'The Colour Revolutions' are mostly associated with promoting democracy in :",
+      "options": [
+       "East Asia",
+       "Middle East",
+       "Post-Soviet Space",
+       "Africa"
+      ],
+      "answer": 2,
+      "explanation": "The Rose (Georgia 2003), Orange (Ukraine 2004) and Tulip (Kyrgyzstan 2005) revolutions took place in the post-Soviet space."
+     },
+     {
+      "n": 14,
+      "nta_n": 64,
+      "qid": "4324494070",
+      "section": "Americas",
+      "q": "The 'Dirty War' (1976-1983), involving disappearances and state terrerism took place in which of the following country ?",
+      "options": [
+       "Chile",
+       "Mexico",
+       "Argentina",
+       "Colombia"
+      ],
+      "answer": 2,
+      "explanation": "Argentina's military junta waged the 'Dirty War' from 1976 to 1983, during which thousands of people 'disappeared'."
+     },
+     {
+      "n": 15,
+      "nta_n": 65,
+      "qid": "4324494071",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "What does 'Near Abroad' refers to in the context of Russian Foreign Policy ?",
+      "options": [
+       "Indo - Russian ties",
+       "Former Soviet Republics and neighboring countries with historical ties",
+       "All countries of European Union",
+       "Countries dependent on Russia economically"
+      ],
+      "answer": 1,
+      "explanation": "'Near abroad' (blizhneye zarubezhye) means the former Soviet republics that Russia treats as its sphere of special interest."
+     },
+     {
+      "n": 16,
+      "nta_n": 66,
+      "qid": "4324494072",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Which among the following became the first new Sovereign State of the 21st century?",
+      "options": [
+       "Tuvalu",
+       "East Timor",
+       "Benin",
+       "Guam"
+      ],
+      "answer": 1,
+      "explanation": "Timor-Leste (East Timor) became independent on 20 May 2002, the first new sovereign state of the 21st century."
+     },
+     {
+      "n": 17,
+      "nta_n": 67,
+      "qid": "4324494073",
+      "section": "Contemporary International Developments",
+      "q": "As per the Statistical Review of World Energy Report 2025, what is India's rank in global biofuel consumption as of 2024 ?",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": 3,
+      "explanation": "The key gives Fourth: India's biofuel use has risen fast with ethanol blending, but it ranks behind the US, Brazil and Indonesia."
+     },
+     {
+      "n": 18,
+      "nta_n": 68,
+      "qid": "4324494074",
+      "section": "Americas",
+      "q": "Who was the US President during 'Iran Hostage Crisis' ?",
+      "options": [
+       "Lyndon B. Johnson",
+       "Jimmy Carter",
+       "Ronald Reagan",
+       "Gerald Ford"
+      ],
+      "answer": 1,
+      "explanation": "The 444-day hostage crisis (Nov 1979 - Jan 1981) occurred under Jimmy Carter; the hostages were freed minutes after Reagan's inauguration."
+     },
+     {
+      "n": 19,
+      "nta_n": 69,
+      "qid": "4324494075",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Raymond Aron is widely regarded as the exponent of which of the following theories?",
+      "options": [
+       "Post - structuralist theory",
+       "Classical realist theory",
+       "Neo-classical realist theory",
+       "Critical theory"
+      ],
+      "answer": 1,
+      "explanation": "Raymond Aron (Peace and War, 1962) is a leading figure of classical realism."
+     },
+     {
+      "n": 20,
+      "nta_n": 70,
+      "qid": "4324494076",
+      "section": "Americas",
+      "q": "In which year the US replaced NAFTA with United States - Maxico - Canada Agreement (USMCA) ?",
+      "options": [
+       "2018",
+       "2019",
+       "2020",
+       "2021"
+      ],
+      "answer": 2,
+      "explanation": "The USMCA was signed in 2018 but replaced NAFTA when it entered into force on 1 July 2020."
+     },
+     {
+      "n": 21,
+      "nta_n": 71,
+      "qid": "4324494077",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "The term 'Third Wave of Democratization' was coined by :",
+      "options": [
+       "Samuel Huntington",
+       "Robert Keohane",
+       "Joseph Nye",
+       "John Mearsheimer"
+      ],
+      "answer": 0,
+      "explanation": "Samuel Huntington, The Third Wave: Democratization in the Late Twentieth Century (1991)."
+     },
+     {
+      "n": 22,
+      "nta_n": 72,
+      "qid": "4324494078",
+      "section": "Contemporary International Developments",
+      "q": "Which one of the following countries co-chaired with France the third Global AI Summit held in February 2025 ?",
+      "options": [
+       "Germany",
+       "Japan",
+       "China",
+       "India"
+      ],
+      "answer": 3,
+      "explanation": "The AI Action Summit in Paris (February 2025) was co-chaired by France and India."
+     },
+     {
+      "n": 23,
+      "nta_n": 73,
+      "qid": "4324494079",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "The word 'Stolen Generations' in the context of indigenous politics is used for which countries' indigenous people ?",
+      "options": [
+       "Myanmar",
+       "Australia",
+       "Nigeria",
+       "Canada"
+      ],
+      "answer": 1,
+      "explanation": "'Stolen Generations' refers to Aboriginal and Torres Strait Islander children forcibly removed from their families in Australia."
+     },
+     {
+      "n": 24,
+      "nta_n": 74,
+      "qid": "4324494080",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "India's Multi-Model Transit Project (Kaladan) is associated to which one of the following countries?",
+      "options": [
+       "Bangladesh",
+       "Myanmar",
+       "China",
+       "Bhutan"
+      ],
+      "answer": 1,
+      "explanation": "The Kaladan Multi-Modal Transit Transport Project links Kolkata to Sittwe port and Mizoram via Myanmar."
+     },
+     {
+      "n": 25,
+      "nta_n": 75,
+      "qid": "4324494081",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "In which of the following countries India engaged itself with the construction of parliament building?",
+      "options": [
+       "Sri Lanka",
+       "South Sudan",
+       "Iraq",
+       "Afghanistan"
+      ],
+      "answer": 3,
+      "explanation": "India built Afghanistan's new Parliament building in Kabul, inaugurated in December 2015."
+     },
+     {
+      "n": 26,
+      "nta_n": 76,
+      "qid": "4324494082",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which one of the operations launched by India in June 2025 evacuated over 4,400 Indian nationals from Iran and Israel due to the conflict in the West Asia ?",
+      "options": [
+       "Operation Ganga",
+       "Operation Sindhu",
+       "Operation Ajay",
+       "Operation Brahma"
+      ],
+      "answer": 1,
+      "explanation": "Operation Sindhu (June 2025) evacuated Indians from Iran and Israel; Ganga was Ukraine (2022) and Ajay was Israel (2023)."
+     },
+     {
+      "n": 27,
+      "nta_n": 77,
+      "qid": "4324494083",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Carl Von Clausewitz developed two trinities to describe the nature of war. A primary one includes passion, chance and reason while the secondary includes :",
+      "options": [
+       "Political leadership, armed forces and people",
+       "Civil Society, NGOs and MNCs",
+       "Anger, rivalry and power",
+       "Ethnic conflict, terrorism and violence"
+      ],
+      "answer": 0,
+      "explanation": "Clausewitz's secondary trinity maps the primary one onto the people (passion), the army and commander (chance) and the government (reason)."
+     },
+     {
+      "n": 28,
+      "nta_n": 78,
+      "qid": "4324494084",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Robert Cox's paradigm of production in critical theory examines :",
+      "options": [
+       "Rationality in human communication",
+       "Economic patterns and social-political relationships",
+       "Gender and racial recognition struggles",
+       "Military deterrence strategy"
+      ],
+      "answer": 1,
+      "explanation": "Cox (Production, Power and World Order) studies how social relations of production shape state forms and world order."
+     },
+     {
+      "n": 29,
+      "nta_n": 79,
+      "qid": "4324494085",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "What is the primary objective of India's Connect Central Asia policy launched in 2012 ?",
+      "options": [
+       "Energy security and regional connectivity",
+       "Establishing free trade agreements only",
+       "Military alliance",
+       "Space co-operation only"
+      ],
+      "answer": 0,
+      "explanation": "The Connect Central Asia policy (Bishkek, 2012) aimed at closer political, economic, energy and connectivity ties with Central Asia."
+     },
+     {
+      "n": 30,
+      "nta_n": 80,
+      "qid": "4324494086",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "The idea 'securitize the environment' is associated with which of the following set of scholars ?",
+      "options": [
+       "C.J. Aurther and Andrew Gamble",
+       "Gayatri Spivak and Geeta Chawdhry",
+       "Anthony Giddens and Robert Cox",
+       "Barry Burzan, Ole Weaver and Jap de Wilde"
+      ],
+      "answer": 3,
+      "explanation": "Securitization theory, including the environmental sector, comes from the Copenhagen School: Buzan, Waever and de Wilde (1998)."
+     },
+     {
+      "n": 31,
+      "nta_n": 81,
+      "qid": "4324494087",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "'Golden Dome' is a proposed missile defence programme of which country ?",
+      "options": [
+       "Japan",
+       "United States of America",
+       "India",
+       "Iran"
+      ],
+      "answer": 1,
+      "explanation": "Golden Dome is the US missile defence shield announced by President Trump in 2025."
+     },
+     {
+      "n": 32,
+      "nta_n": 82,
+      "qid": "4324494088",
+      "section": "International History & Chronology",
+      "q": "The idea of 'limited sovereignty' was associated with which of the following doctrines of the Cold War?",
+      "options": [
+       "Molotov Doctrine",
+       "Truman Doctrine",
+       "Brezhnev Doctrine",
+       "Gorbachev Doctrine"
+      ],
+      "answer": 2,
+      "explanation": "The Brezhnev Doctrine (1968, after Czechoslovakia) asserted the limited sovereignty of socialist states."
+     },
+     {
+      "n": 33,
+      "nta_n": 83,
+      "qid": "4324494089",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "'Jus ad bellum' and 'Jus in bello' refer to :",
+      "options": [
+       "The social construction of the reality",
+       "Theory of economic aid",
+       "The laws of war",
+       "Theory of social Justice"
+      ],
+      "answer": 2,
+      "explanation": "Jus ad bellum covers the right to go to war and jus in bello the conduct of war; both are part of just war theory and the law of war."
+     },
+     {
+      "n": 34,
+      "nta_n": 84,
+      "qid": "4324494090",
+      "section": "Americas",
+      "q": "China's Belt and Road Initiative (BRI) was joined by which South American country in May 2025?",
+      "options": [
+       "Colombia",
+       "Chile",
+       "Brazil",
+       "Argentina"
+      ],
+      "answer": 0,
+      "explanation": "Colombia signed up to the BRI during President Petro's visit to Beijing in May 2025."
+     },
+     {
+      "n": 35,
+      "nta_n": 85,
+      "qid": "4324494091",
+      "section": "Africa",
+      "q": "Arab Maghreb Union (UMA) is a regional organization of :",
+      "options": [
+       "Asia",
+       "Africa",
+       "Asia-Pacific",
+       "Latin America"
+      ],
+      "answer": 1,
+      "explanation": "The Arab Maghreb Union (1989) groups Algeria, Libya, Mauritania, Morocco and Tunisia in North Africa."
+     },
+     {
+      "n": 36,
+      "nta_n": 86,
+      "qid": "4324494092",
+      "section": "Thinkers, Books & Authors",
+      "q": "The psychological consequences of racism on the colonized were deeply studied by whom ?",
+      "options": [
+       "Frantz Fanon",
+       "Kwame Nkruma",
+       "Howard Handelman",
+       "Joseph Conrad"
+      ],
+      "answer": 0,
+      "explanation": "Frantz Fanon, a psychiatrist, analysed the psychology of colonial racism in Black Skin, White Masks and The Wretched of the Earth."
+     },
+     {
+      "n": 37,
+      "nta_n": 87,
+      "qid": "4324494093",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "'Thucydides Trap' refers to a heightened sense of conflict between which of the two countries named below?",
+      "options": [
+       "Vietnam and China",
+       "Philippines and China",
+       "Greece and Italy",
+       "The USA and China"
+      ],
+      "answer": 3,
+      "explanation": "Graham Allison used the 'Thucydides Trap' for the danger of war between a rising China and the established USA."
+     },
+     {
+      "n": 38,
+      "nta_n": 88,
+      "qid": "4324494094",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which of the following pipelines connects Russia to the Western Europe ?",
+      "options": [
+       "Blue Stream",
+       "Druzba",
+       "White Stream",
+       "Nord Stream"
+      ],
+      "answer": 3,
+      "explanation": "Nord Stream runs under the Baltic Sea from Russia to Germany; Blue Stream goes to Turkey and Druzba is an oil pipeline to Central Europe."
+     },
+     {
+      "n": 39,
+      "nta_n": 89,
+      "qid": "4324494095",
+      "section": "South Asia",
+      "q": "Who among the following made to present original Lahore Resolution 1940 (later known as Pakistan Resolution) ?",
+      "options": [
+       "Muhammad Ali Jinnah",
+       "Liaquat Ali",
+       "A. K. Fazlul Haque",
+       "Mohammad Iqbal"
+      ],
+      "answer": 2,
+      "explanation": "A.K. Fazlul Haq, Premier of Bengal, moved the Lahore Resolution at the Muslim League session on 23 March 1940."
+     },
+     {
+      "n": 40,
+      "nta_n": 90,
+      "qid": "4324494096",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "What is the official status of Indian Government on Indus Water Treaty after the Pahalgam Attack as on November 2025 ?",
+      "options": [
+       "The treaty is suspended",
+       "The treaty is terminated",
+       "The treaty is held in abeyance",
+       "The treaty is functional"
+      ],
+      "answer": 2,
+      "explanation": "After the April 2025 Pahalgam attack India officially placed the Indus Waters Treaty 'in abeyance'."
+     },
+     {
+      "n": 41,
+      "nta_n": 91,
+      "qid": "4324494097",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Non-Western approaches seek to integrate local histories and philosophies into International Relations theory to challenge Western parochialism."
+       ],
+       [
+        "Reason (R)",
+        "Constructivism provides a bridge for Non-Western perspectives by emphasizing culture and identity, though it remains largely West centric."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Both are correct. But the Assertion concerns non-Western IR's own aim of drawing on local histories, which the Reason, about constructivism acting as a bridge, does not explain."
+     },
+     {
+      "n": 42,
+      "nta_n": 92,
+      "qid": "4324494098",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "India - Russia bilateral naval exercise INDRA was held in two phases-Harbour phase at Mumbai and Sea Phase in the Bay of Bengal."
+       ],
+       [
+        "Reason (R)",
+        "Exercise INDRA was done to enhance inter-operability towards countering common maritime threats."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The key holds (A) false and (R) true. INDRA aims to improve interoperability against common maritime threats, but the phases described are wrong: recent INDRA Navy editions held the harbour phase at Chennai or Visakhapatnam, not Mumbai."
+     },
+     {
+      "n": 43,
+      "nta_n": 93,
+      "qid": "4324494099",
+      "section": "International History & Chronology",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "The Inter War Period (1919-1939) is often called the failure of idealism."
+       ],
+       [
+        "Reason (R)",
+        "The League of Nations could not prevent aggression by 'Axis Powers'."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The League's failure to stop Axis aggression (Manchuria, Abyssinia, Rhineland) discredited interwar idealism, so (R) explains (A)."
+     },
+     {
+      "n": 44,
+      "nta_n": 94,
+      "qid": "4324494100",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Liberal theory foregrounds the role of domestic actors and institutions in shaping state preference."
+       ],
+       [
+        "Reason (R)",
+        "Liberals argue that the structure of international system is irrelevant for understanding state behaviour."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Liberal theory (e.g. Moravcsik) does centre domestic actors and preferences, but liberals do not hold that the international structure is irrelevant; neoliberal institutionalists in particular stress it."
+     },
+     {
+      "n": 45,
+      "nta_n": 95,
+      "qid": "4324494101",
+      "section": "South Asia",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Md. Nasheed, the former President of Maldives, was dismissed from his position in 2012."
+       ],
+       [
+        "Reason (R)",
+        "Md. Nasheed was associated with religious extremist groups in Maldives."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Nasheed was ousted from the presidency in February 2012. He led the secular, pro-democracy MDP and was not linked to religious extremists; Islamist groups opposed him."
+     },
+     {
+      "n": 46,
+      "nta_n": 96,
+      "qid": "4324494102",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Economic globalization led to the rise of populism in parts of Europe."
+       ],
+       [
+        "Reason (R)",
+        "Economic globalization has narrowed inequalities in the developing world and busted the frictious relations between social classes."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Economic globalization is widely linked to the populist backlash in Europe. But the Reason is false: globalization is associated with widening inequality and sharper class tensions, which fuel populism."
+     },
+     {
+      "n": 47,
+      "nta_n": 97,
+      "qid": "4324494103",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "India has adopted an independent and multi-aligned foreign policy, while maintaining its strategic autonomy."
+       ],
+       [
+        "Reason (R)",
+        "This is a departure from India's Non-Alignment Policy."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "India does follow multi-alignment while keeping strategic autonomy. But this continues the core aim of non-alignment (autonomy of decision) rather than departing from it, so (R) is not correct."
+     },
+     {
+      "n": 48,
+      "nta_n": 98,
+      "qid": "4324494104",
+      "section": "Political Theory & Thought",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Thomas Hobbes argued that in the state of nature, human beings seek out pleasure and human nature is seeks 'power after power'."
+       ],
+       [
+        "Reason (R)",
+        "Hobbes introduced the concept of private property in the state of nature and asserts that the state is created to safeguard the private property of individuals."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Hobbes describes humans driven by appetites and a 'perpetual and restless desire of power after power'. But private property does not exist in his state of nature (there is 'no mine and thine'), and protecting property is Locke's argument."
+     },
+     {
+      "n": 49,
+      "nta_n": 99,
+      "qid": "4324494105",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "India's nuclear doctrine is based on \"No First Use\" policy."
+       ],
+       [
+        "Reason (R)",
+        "India aims to deter adversaries by threatening Credible Minimum Retaliation."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The key accepts both and treats (R) as the explanation: India's 2003 doctrine pairs No First Use with deterrence through assured, credible retaliation, so NFU rests on the threat of retaliation."
+     },
+     {
+      "n": 50,
+      "nta_n": 100,
+      "qid": "4324494106",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "The governance frameworks for global commons are complex and fractured, posing challenges to the environmental sustainability."
+       ],
+       [
+        "Reason (R)",
+        "Conventions like UNCLOS do not fully incorporate modern conservation principles such as the ecosystem approach and marine protected areas."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key treats both as correct but (R) as not the explanation: UNCLOS's gaps on ecosystem-based conservation are one example, not the reason why global-commons governance as a whole is fragmented."
+     },
+     {
+      "n": 51,
+      "nta_n": 101,
+      "qid": "4324494107",
+      "section": "International History & Chronology",
+      "q": "Arrange the following nuclear tests chronologically in an ascending order (from oldest to latest).\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, E, D, C",
+       "D, C, A, B, E",
+       "D, A, E, B, C",
+       "D, C, B, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "France conducted its first atomic test"
+       ],
+       [
+        "B",
+        "UK conducted its first thermonuclear test"
+       ],
+       [
+        "C",
+        "The Soviet Union conducted it first thermonuclear test"
+       ],
+       [
+        "D",
+        "The US conducted it first atomic test"
+       ],
+       [
+        "E",
+        "China conducted its first atomic test"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "US atomic test 1945, Soviet thermonuclear 1953/55, UK thermonuclear 1957, French atomic 1960, Chinese atomic 1964."
+     },
+     {
+      "n": 52,
+      "nta_n": 102,
+      "qid": "4324494108",
+      "section": "Thinkers, Books & Authors",
+      "q": "Arrange the following books written by Hans J. Morgenthau in the ascending chronology (from oldest to latest) of their publication.\nChoose the correct answer from the options given below :",
+      "options": [
+       "C, B, A, D",
+       "B, C, D, A",
+       "A, B, C, D",
+       "D, C, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "The Decline of Democratic Politics"
+       ],
+       [
+        "B",
+        "Scientific Man Versus Power Politics"
+       ],
+       [
+        "C",
+        "Politics among Nations : The Struggle for Power and Peace"
+       ],
+       [
+        "D",
+        "In Defense of the National Interest"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Scientific Man Versus Power Politics (1946), Politics among Nations (1948), In Defense of the National Interest (1951), The Decline of Democratic Politics (1962)."
+     },
+     {
+      "n": 53,
+      "nta_n": 103,
+      "qid": "4324494109",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Starting from lower to higher, arrange the following countries in terms of their annual military expenditure.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D, E",
+       "E, D, C, B, A",
+       "B, A, D, C, E",
+       "C, B, D, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Brazil"
+       ],
+       [
+        "B",
+        "Australia"
+       ],
+       [
+        "C",
+        "Japan"
+       ],
+       [
+        "D",
+        "Saudi Arabia"
+       ],
+       [
+        "E",
+        "India"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "SIPRI 2024 estimates: Brazil about $21 bn, Australia about $34 bn, Japan about $55 bn, Saudi Arabia about $80 bn, India about $86 bn."
+     },
+     {
+      "n": 54,
+      "nta_n": 104,
+      "qid": "4324494110",
+      "section": "International History & Chronology",
+      "q": "Arrange the following major events in the correct ascending sequences :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, D, C, E",
+       "B, C, D, A, E",
+       "B, C, D, E, A",
+       "C, D, E, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "The US second invasion of Iraq"
+       ],
+       [
+        "B",
+        "End of the Cold War"
+       ],
+       [
+        "C",
+        "Maastricht Treaty"
+       ],
+       [
+        "D",
+        "China's admission to WTO"
+       ],
+       [
+        "E",
+        "Arab Spring"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "End of the Cold War (1989-91), Maastricht Treaty (1992), China joins WTO (2001), US invasion of Iraq (2003), Arab Spring (2010-11)."
+     },
+     {
+      "n": 55,
+      "nta_n": 105,
+      "qid": "4324494111",
+      "section": "South Asia",
+      "q": "Arrange the following languages in ascending order of their speakers in Pakistan :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C, D, E, B",
+       "D, C, E, A, B",
+       "C, D, A, B, E",
+       "D, C, A, E, B"
+      ],
+      "items": [
+       [
+        "A",
+        "Balochi"
+       ],
+       [
+        "B",
+        "Hindko"
+       ],
+       [
+        "C",
+        "Sindhi"
+       ],
+       [
+        "D",
+        "Pashto"
+       ],
+       [
+        "E",
+        "Siraiki"
+       ]
+      ],
+      "answer": 1,
+      "dropped": true,
+      "explanation": "NTA dropped this question. The ascending order (Hindko, Balochi, Saraiki, Sindhi, Pashto = B, A, E, C, D) is not among the options; option 2 gives the descending order."
+     },
+     {
+      "n": 56,
+      "nta_n": 106,
+      "qid": "4324494112",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Arrange the following disarmament treaties/conventions in ascending order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "D, A, C, E, B",
+       "C, D, B, E, A",
+       "A, C, E, D, B",
+       "E, C, B, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Arms Trade Treaty"
+       ],
+       [
+        "B",
+        "Chemical Weapon Conventions"
+       ],
+       [
+        "C",
+        "Certain Conventional Weapon"
+       ],
+       [
+        "D",
+        "Anti - Personal Landmine Convention"
+       ],
+       [
+        "E",
+        "Biological Weapon Convention"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "BWC (1972), CCW (1980), CWC (1993), Ottawa Mine Ban Convention (1997), Arms Trade Treaty (2013)."
+     },
+     {
+      "n": 57,
+      "nta_n": 107,
+      "qid": "4324494113",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Arrange the following US pacts/deals with India in a descending order of their comencement :\nChoose the correct answer from the options given below :",
+      "options": [
+       "E, C, D, B, A",
+       "B, D, C, E, A",
+       "B, C, D, A, E",
+       "D, B, C, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Logistics Exchange Memorandum of Agreement (LEMOA)"
+       ],
+       [
+        "B",
+        "US-India Catalyzing-opportunities for Military Partnership, Accelerated Commerce and Technology (COMPACT)"
+       ],
+       [
+        "C",
+        "Industrial Security Agreement (ISA)"
+       ],
+       [
+        "D",
+        "Basic Exchange and Cooperation Agreement (BECA)"
+       ],
+       [
+        "E",
+        "Communications Compatibility and Security Agreement (COMCASA)"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Latest first: COMPACT (2025), BECA (2020), ISA (2019), COMCASA (2018), LEMOA (2016)."
+     },
+     {
+      "n": 58,
+      "nta_n": 108,
+      "qid": "4324494114",
+      "section": "Thinkers, Books & Authors",
+      "q": "Arrange the following books in an ascending order of their years of publication.\nChoose the correct answer from the options given below :",
+      "options": [
+       "E, A, C, D, B",
+       "A, E, B, D, C",
+       "B, C, D, E, A",
+       "E, A, B, D, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Leviathan"
+       ],
+       [
+        "B",
+        "Two Treatise on Government"
+       ],
+       [
+        "C",
+        "On Liberty"
+       ],
+       [
+        "D",
+        "Discourse on the Origin of Inequality of Mankind"
+       ],
+       [
+        "E",
+        "The Prince"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The Prince (1513/1532), Leviathan (1651), Two Treatises (1689), Discourse on Inequality (1755), On Liberty (1859)."
+     },
+     {
+      "n": 59,
+      "nta_n": 109,
+      "qid": "4324494115",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following developments related to the UN in ascending order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "E, C, A, B, D",
+       "E, C, B, D, A",
+       "C, E, D, B, A",
+       "C, E, B, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "General Assembly adopts the Sustainable Development Goals (SDG)"
+       ],
+       [
+        "B",
+        "UN Peacekeeping Commission is established"
+       ],
+       [
+        "C",
+        "First UN Conference on Women in Mexico City"
+       ],
+       [
+        "D",
+        "Establishment of International Criminal Court (ICC)"
+       ],
+       [
+        "E",
+        "UNICEF convenes the World Summit for Children"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Mexico City women's conference (1975), World Summit for Children (1990), ICC established (2002), Peacebuilding Commission (2005), SDGs (2015)."
+     },
+     {
+      "n": 60,
+      "nta_n": 110,
+      "qid": "4324494116",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Arrange the following concepts in an ascending order as they attained prominance in International Relations :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, E, D",
+       "A, C, B, D, E",
+       "E, A, D, B, C",
+       "D, E, A, B, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Power Politics"
+       ],
+       [
+        "B",
+        "Soft Power"
+       ],
+       [
+        "C",
+        "Hard Power"
+       ],
+       [
+        "D",
+        "Smart Power"
+       ],
+       [
+        "E",
+        "Fast Power"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Power politics (classical realism), then hard power, soft power (Nye, 1990), smart power (2000s) and fast power (Modi, 2014)."
+     },
+     {
+      "n": 61,
+      "nta_n": 111,
+      "qid": "4324494117",
+      "section": "International History & Chronology",
+      "q": "Arrange in an ascending order the following key events related to the emergence of modern state system:\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, E, D, C",
+       "B, A, D, C, E",
+       "D, C, A, B, E",
+       "A, D, B, E, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Treaty of Westphalia"
+       ],
+       [
+        "B",
+        "Thirty Years War"
+       ],
+       [
+        "C",
+        "Congress of Vienna"
+       ],
+       [
+        "D",
+        "Napoleonic War"
+       ],
+       [
+        "E",
+        "Great Depression"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Thirty Years War (1618-48), Peace of Westphalia (1648), Napoleonic Wars (1803-15), Congress of Vienna (1814-15), Great Depression (1929)."
+     },
+     {
+      "n": 62,
+      "nta_n": 112,
+      "qid": "4324494118",
+      "section": "Africa",
+      "q": "Arrange the following economic grouping in an ascending order of their formation.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D, E",
+       "B, A, D, E, C",
+       "E, B, A, D, C",
+       "D, C, B, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "OAU formation"
+       ],
+       [
+        "B",
+        "ECOWAS"
+       ],
+       [
+        "C",
+        "The Sirte Declaration"
+       ],
+       [
+        "D",
+        "NEPAD Initiative"
+       ],
+       [
+        "E",
+        "Continental Free Trade Area (CFTA)"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "OAU (1963), ECOWAS (1975), Sirte Declaration (1999), NEPAD (2001), AfCFTA agreement (2018)."
+     },
+     {
+      "n": 63,
+      "nta_n": 113,
+      "qid": "4324494119",
+      "section": "West Asia",
+      "q": "Arrange the West Asian events chronologically in ascending order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, E, D, C",
+       "C, D, A, B, E",
+       "E, B, A, D, C",
+       "D, C, B, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "OSLO Accord"
+       ],
+       [
+        "B",
+        "Camp David Accord"
+       ],
+       [
+        "C",
+        "Establishment of the State of Israel"
+       ],
+       [
+        "D",
+        "Balfour Declaration"
+       ],
+       [
+        "E",
+        "Abraham Accord"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Balfour Declaration (1917), State of Israel (1948), Camp David Accords (1978), Oslo Accord (1993), Abraham Accords (2020)."
+     },
+     {
+      "n": 64,
+      "nta_n": 114,
+      "qid": "4324494120",
+      "section": "Americas",
+      "q": "Arrange the following US trade partners in a descending order of their total trade in goods in US billion Dollar in the Year 2024.\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, A, C, D, E",
+       "A, B, C, D, E",
+       "A, C, D, E, B",
+       "E, D, C, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "EU"
+       ],
+       [
+        "B",
+        "China"
+       ],
+       [
+        "C",
+        "ASEAN"
+       ],
+       [
+        "D",
+        "Mexico"
+       ],
+       [
+        "E",
+        "Canada"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The key ranks the EU first and China last (A, C, D, E, B): in 2024 the EU was the largest goods partner, while China fell behind Mexico and Canada as US-China trade declined."
+     },
+     {
+      "n": 65,
+      "nta_n": 115,
+      "qid": "4324494121",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Arrange the following Eurasian organizations from year of establishment in an ascending order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D, E",
+       "C, B, D, E, A",
+       "C, A, E, B, D",
+       "E, D, C, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Eurasian Economic Community"
+       ],
+       [
+        "B",
+        "Eurasian Custom Union"
+       ],
+       [
+        "C",
+        "Commonwealth of Independent States"
+       ],
+       [
+        "D",
+        "Eurasian Economic Union"
+       ],
+       [
+        "E",
+        "Shanghai Cooperation Organization"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "CIS (1991), Eurasian Economic Community (2000), SCO (2001), Eurasian Customs Union (2010), Eurasian Economic Union (2015)."
+     },
+     {
+      "n": 66,
+      "nta_n": 116,
+      "qid": "4324494122",
+      "section": "Thinkers, Books & Authors",
+      "q": "Which of the following combinations are correct?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, C, D Only",
+       "B, D, E Only",
+       "A, C, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Karl Marx argued that history evolved through class struggle."
+       ],
+       [
+        "B",
+        "Behavioural Revolution was pioneered by Colin Powell."
+       ],
+       [
+        "C",
+        "E.H. Carr emphasized on power politics."
+       ],
+       [
+        "D",
+        "Woodrow Wilson was the author of the 'Fourteen Points'."
+       ],
+       [
+        "E",
+        "Immanuel Kant is associated with Neo-liberalism."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Marx (class struggle), Carr (power politics) and Wilson (Fourteen Points) are correct. The behavioural revolution was not led by Colin Powell, and Kant is linked to liberal and democratic peace ideas, not neo-liberalism."
+     },
+     {
+      "n": 67,
+      "nta_n": 117,
+      "qid": "4324494123",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following are the elements of global governance ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, C, D Only",
+       "B, C, D, E Only",
+       "A, B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "International Organization and Law"
+       ],
+       [
+        "B",
+        "Transnational Organization and Framework"
+       ],
+       [
+        "C",
+        "Global Civil Society"
+       ],
+       [
+        "D",
+        "Shared Normative Principles"
+       ],
+       [
+        "E",
+        "US Programms for democracy and humanitarian interventions"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Global governance combines international organizations and law, transnational frameworks, global civil society and shared norms; unilateral US programmes are not an element."
+     },
+     {
+      "n": 68,
+      "nta_n": 118,
+      "qid": "4324494124",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Shinzo Abe, the former Japanese Prime Minister launched the Policy of 'Free and Open Indo-Pacific (FOIP)' for :\nChoose the correct answer from the options given below :",
+      "options": [
+       "C, D Only",
+       "A, B Only",
+       "B, C Only",
+       "D, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Keeping commitment to peace and stability."
+       ],
+       [
+        "B",
+        "Promotion and establishment of the rule of law, freedom of navigation and free trade."
+       ],
+       [
+        "C",
+        "Enhancing its economic supremacy in the Indo-Pacific Region."
+       ],
+       [
+        "D",
+        "Countering the USA."
+       ],
+       [
+        "E",
+        "Strengthening its defense cooperation with the Indo-Pacific nations."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Abe's FOIP (2016) stresses peace and stability, the rule of law, freedom of navigation and free trade; it was not framed as countering the USA."
+     },
+     {
+      "n": 69,
+      "nta_n": 119,
+      "qid": "4324494125",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following statements are correct about the New International Economic Order (NIEO) ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, C, D, E Only",
+       "B, C, D, E Only",
+       "B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "It was a twenty five points menifesto presented to a special session of the UN General Assembly in 1974"
+       ],
+       [
+        "B",
+        "It was presented by NAM (Non-Aligned Movement) and G-77"
+       ],
+       [
+        "C",
+        "It aimed to restructure the global economy in favour of the Third World countries"
+       ],
+       [
+        "D",
+        "It was not adopted by the UN General Assembly"
+       ],
+       [
+        "E",
+        "It was backed by the major economic powers"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The NIEO Declaration came at the UNGA Sixth Special Session (1974), pushed by NAM and the G-77, to restructure the economy for the Third World. It was adopted by the General Assembly but was opposed by the major economic powers."
+     },
+     {
+      "n": 70,
+      "nta_n": 120,
+      "qid": "4324494126",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Alexander Wendt's constructivist conception of social structure is :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, C, D Only",
+       "B, C, D Only",
+       "A, B, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Social structures have three elements : shared knowledge, material resources and practices."
+       ],
+       [
+        "B",
+        "Social structures are defined, in part, by shared understanding, expectations, or knowledge."
+       ],
+       [
+        "C",
+        "Shared knowledge, expectations and practices constitute the nature of states' relationship, whether cooperative or conflictuals."
+       ],
+       [
+        "D",
+        "A 'security dilemma' is a social structure not composed of shared knowledge in which states trust one another."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Wendt: social structures have three elements (shared knowledge, material resources, practices) and are partly defined by shared understandings that make relations cooperative or conflictual. A security dilemma is a structure of shared knowledge in which states DISTRUST each other, so D is wrong."
+     },
+     {
+      "n": 71,
+      "nta_n": 121,
+      "qid": "4324494127",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Consider the following statements about non-traditional security threats :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and C Only",
+       "A and E Only",
+       "B and D Only",
+       "A and B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Food and health security is a part of non-traditional security concern."
+       ],
+       [
+        "B",
+        "Nuclear doctrine is about a non-traditional security concern."
+       ],
+       [
+        "C",
+        "Cyber security is characterized as a non-traditional security threats."
+       ],
+       [
+        "D",
+        "Gender security does not fall under non-traditional security threats."
+       ],
+       [
+        "E",
+        "Territorial security is a non traditional security threats."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Food, health and cyber security are non-traditional concerns. Nuclear doctrine and territorial security are traditional, and gender security does fall under non-traditional security."
+     },
+     {
+      "n": 72,
+      "nta_n": 122,
+      "qid": "4324494128",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which among the following are methods of conflict resolution ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, E Only",
+       "B, C, D Only",
+       "A, B, D Only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Negotiation"
+       ],
+       [
+        "B",
+        "Mediation"
+       ],
+       [
+        "C",
+        "Escalation"
+       ],
+       [
+        "D",
+        "Arbitration"
+       ],
+       [
+        "E",
+        "Isolation"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Negotiation, mediation and arbitration resolve conflicts; escalation and isolation do not."
+     },
+     {
+      "n": 73,
+      "nta_n": 123,
+      "qid": "4324494129",
+      "section": "South Asia",
+      "q": "Which of the following statements are correct :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C, D Only",
+       "C, D, E Only",
+       "A, B, E Only",
+       "A, B, C, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "First Constitution of Pakistan declared the State to be an Islamic republic where no law repugnant to Quran and Sunnah would not be enacted."
+       ],
+       [
+        "B",
+        "According to this Constitution, Head of the State has to be a Muslim but the Speaker of the Assembly need not be a Muslim."
+       ],
+       [
+        "C",
+        "Under Ayub Khan, the words \"in accordance with the Holy Quran and Sunnah were substituted with in accordance with the fundamental principles and basic concepts of Islam."
+       ],
+       [
+        "D",
+        "In the First Amendment of the Constitution under Ayub Khan, Islam was declared the official religion of the State."
+       ],
+       [
+        "E",
+        "Z.A. Bhutto declared the Ahmedi Sect of Islam Non - Muslim."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The 1956 Constitution created an Islamic Republic with a repugnancy clause and a Muslim head of state. The 1962 Ayub text changed the Quran-and-Sunnah wording, and Bhutto's 1974 amendment declared Ahmadis non-Muslim. Islam became the state religion only in 1973, not by Ayub's First Amendment."
+     },
+     {
+      "n": 74,
+      "nta_n": 124,
+      "qid": "4324494130",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The Neo-Marxist view of globalization is :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, E Only",
+       "A, B, C, E Only",
+       "A, C, D, E Only",
+       "A, B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Economic globalization is both 'intensified interdependence' and the creation of a global economy."
+       ],
+       [
+        "B",
+        "Nation states remain important regulators of globalization."
+       ],
+       [
+        "C",
+        "Economic globalization is an uneven, hierarchical process ."
+       ],
+       [
+        "D",
+        "Economic power is increasingly concentrated in leading industrialised countries."
+       ],
+       [
+        "E",
+        "Nation states are not loosing power over the economy."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Neo-Marxists see globalization as intensified interdependence that builds a global economy unevenly and hierarchically, with power concentrated in the leading industrial states, which remain important regulators."
+     },
+     {
+      "n": 75,
+      "nta_n": 125,
+      "qid": "4324494131",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Consider the following correct statement regarding Political Parties of Europe :\nChoose the correct answer from the options given below :",
+      "options": [
+       "C and D Only",
+       "A and B Only",
+       "B and D Only",
+       "A and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Keir Starmer, the British PM, is associated with the Conservative Party."
+       ],
+       [
+        "B",
+        "Sinn Fein is a political party of Spain."
+       ],
+       [
+        "C",
+        "Scottish National Party is active in the U.K."
+       ],
+       [
+        "D",
+        "The Labour Party Government in Britain granted independence to India."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The SNP is active in the UK, and Attlee's Labour government granted Indian independence in 1947. Starmer leads Labour, and Sinn Féin is Irish."
+     },
+     {
+      "n": 76,
+      "nta_n": 126,
+      "qid": "4324494132",
+      "section": "West Asia",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-IV, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Origin / Country)",
+        "List - II (Radical Group)"
+       ],
+       "left": [
+        "Iraq",
+        "Lebanon",
+        "Bangladesh",
+        "Myanmar"
+       ],
+       "right": [
+        "Mahdi Army",
+        "Hezbollah",
+        "JMB",
+        "Arakan Army"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Mahdi Army (Muqtada al-Sadr) in Iraq; Hezbollah in Lebanon; Jamaat-ul-Mujahideen Bangladesh (JMB); Arakan Army in Myanmar."
+     },
+     {
+      "n": 77,
+      "nta_n": 127,
+      "qid": "4324494133",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-I, C-II, D-IV",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-I, D-II",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Doctrine)",
+        "List - II (Feature)"
+       ],
+       "left": [
+        "Flexible Response",
+        "Massive Retaliation",
+        "Strategic Defense Initiative (SDI)",
+        "Deterrance"
+       ],
+       "right": [
+        "Threat of overwhelming counter strike",
+        "Space - based missile defense plan",
+        "Proportional and varried response",
+        "Prevention of war by fear of retaliation"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Flexible response means a proportional, varied response; massive retaliation threatens an overwhelming counter-strike; SDI was a space-based missile defence plan; deterrence prevents war through fear of retaliation."
+     },
+     {
+      "n": 78,
+      "nta_n": 128,
+      "qid": "4324494134",
+      "section": "International History & Chronology",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-I, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-II, B-IV, C-I, D-III",
+       "A-II, B-IV, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Economic Crisis)",
+        "List - II (Year of Beginning)"
+       ],
+       "left": [
+        "Great Depression",
+        "The Asian Financial Crisis",
+        "The Dot-Com Crisis",
+        "The US Sub-prime Crisis"
+       ],
+       "right": [
+        "2000",
+        "1929",
+        "2007",
+        "1997"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Great Depression 1929, Asian Financial Crisis 1997, dot-com crash 2000, US sub-prime crisis 2007."
+     },
+     {
+      "n": 79,
+      "nta_n": 129,
+      "qid": "4324494135",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-I, C-III, D-IV",
+       "A-I, B-IV, C-II, D-III",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Organization)",
+        "List - II (Year of Establishment)"
+       ],
+       "left": [
+        "ASEAN",
+        "SAARC",
+        "BIMSTEC",
+        "Mekong - Ganga Cooperation"
+       ],
+       "right": [
+        "1997",
+        "1985",
+        "1967",
+        "2000"
+       ]
+      },
+      "answer": 0,
+      "explanation": "ASEAN 1967, SAARC 1985, BIMSTEC 1997, Mekong-Ganga Cooperation 2000."
+     },
+     {
+      "n": 80,
+      "nta_n": 130,
+      "qid": "4324494136",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-II, C-IV, D-I",
+       "A-I, B-IV, C-II, D-III",
+       "A-IV, B-I, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Theory of IR)",
+        "List - II (Thinkers)"
+       ],
+       "left": [
+        "Realism",
+        "Liberalism",
+        "Marxist Theory of IR",
+        "Critical Theory"
+       ],
+       "right": [
+        "Immanuel Wallerstein",
+        "Hans. J. Morgenthau",
+        "Robert Keohane",
+        "Jurgen Habermas"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Realism - Morgenthau; liberalism - Keohane; Marxist world-systems theory - Wallerstein; critical theory - Habermas (Frankfurt School)."
+     },
+     {
+      "n": 81,
+      "nta_n": 131,
+      "qid": "4324494137",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-III, C-II, D-I",
+       "A-III, B-I, C-II, D-IV",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Model/Concept)",
+        "List - II (Ideas)"
+       ],
+       "left": [
+        "Sociological Liberalism",
+        "Interdependence Liberalism",
+        "Institutional Liberalism",
+        "Republican Liberalism"
+       ],
+       "right": [
+        "Liberal democracies living in peace with each other",
+        "International institutions, regimes",
+        "Transactions stimulate co-operation",
+        "Cross-border flows, common values"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Jackson and Sørensen's four strands: sociological (cross-border flows, common values), interdependence (transactions stimulate co-operation), institutional (institutions and regimes), republican (liberal democracies at peace with each other)."
+     },
+     {
+      "n": 82,
+      "nta_n": 132,
+      "qid": "4324494138",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-I, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Events)",
+        "List - II (Year)"
+       ],
+       "left": [
+        "Death of Josip Broz Tito",
+        "Milosevic ends Kosovo's antonomy",
+        "Kosovo declares independence",
+        "Tito breaks with the Soviet Union"
+       ],
+       "right": [
+        "1989",
+        "1980",
+        "2008",
+        "1948"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Tito died in 1980; Milosevic revoked Kosovo's autonomy in 1989; Kosovo declared independence in 2008; Tito broke with Stalin in 1948."
+     },
+     {
+      "n": 83,
+      "nta_n": 133,
+      "qid": "4324494139",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-I, C-IV, D-II",
+       "A-III, B-II, C-IV, D-I",
+       "A-I, B-III, C-II, D-IV",
+       "A-IV, B-I, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Terms)",
+        "List - II (Coined by)"
+       ],
+       "left": [
+        "Time/Space Compression",
+        "Deterritorialization",
+        "Mc Donaldization",
+        "Mc World"
+       ],
+       "right": [
+        "J. A. Scholte",
+        "Benjamin Barber",
+        "David Harvey",
+        "George Ritzer"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Time-space compression - David Harvey; deterritorialization - J.A. Scholte; McDonaldization - George Ritzer; McWorld - Benjamin Barber."
+     },
+     {
+      "n": 84,
+      "nta_n": 134,
+      "qid": "4324494140",
+      "section": "South Asia",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-I, B-II, C-IV, D-III",
+       "A-IV, B-I, C-III, D-II",
+       "A-I, B-IV, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Port)",
+        "List - II (Sea)"
+       ],
+       "left": [
+        "Hambantota",
+        "Gwadar",
+        "Sittwe",
+        "Odesa"
+       ],
+       "right": [
+        "Arabian Sea",
+        "Black Sea",
+        "Bay of Bengal",
+        "Indian Ocean"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Hambantota (Sri Lanka) is on the Indian Ocean, Gwadar on the Arabian Sea, Sittwe on the Bay of Bengal and Odesa on the Black Sea."
+     },
+     {
+      "n": 85,
+      "nta_n": 135,
+      "qid": "4324494141",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-I, B-IV, C-II, D-III",
+       "A-IV, B-I, C-III, D-II",
+       "A-I, B-II, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Major Debates)",
+        "List - II (IR Theory)"
+       ],
+       "left": [
+        "The First debate of IR",
+        "The Second debate of IR",
+        "The Third debate of IR",
+        "The Fourth debate of IR"
+       ],
+       "right": [
+        "Traditional approaches and Behaviouralism",
+        "Neo-realism/Neo - liberalism/Neo-Marxism",
+        "Established tradition and post positivist alternatives",
+        "Utopian liberalism and realism"
+       ]
+      },
+      "answer": 0,
+      "explanation": "First debate: utopian liberalism vs realism; second: traditionalism vs behaviouralism; third: neo-realism, neo-liberalism and neo-Marxism (inter-paradigm); fourth: established traditions vs post-positivist alternatives."
+     },
+     {
+      "n": 86,
+      "nta_n": 136,
+      "qid": "4324494142",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-II, D-I",
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-I, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (World Order Model/Theory)",
+        "List - II (Propounder)"
+       ],
+       "left": [
+        "Billiard Ball Model",
+        "3D Chess Board",
+        "Cobweb Model",
+        "Hegemonic Stability Theory"
+       ],
+       "right": [
+        "Joseph Nye",
+        "Charles Kindleberger",
+        "Arnold Wolfer",
+        "John Burton"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Billiard-ball model - Arnold Wolfers; three-dimensional chess board - Joseph Nye; cobweb model - John Burton; hegemonic stability theory - Charles Kindleberger."
+     },
+     {
+      "n": 87,
+      "nta_n": 137,
+      "qid": "4324494143",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-III, C-I, D-IV",
+       "A-IV, B-I, C-II, D-III",
+       "A-III, B-I, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Author)",
+        "List - II (Book)"
+       ],
+       "left": [
+        "Robert O Keohane",
+        "Thomas Friedman",
+        "Alex J. Bellamy",
+        "John Mearsheimer"
+       ],
+       "right": [
+        "The World is Flat",
+        "Kosovo and International Society",
+        "After Hegomony : Cooperation and Discord in the World Political Economy",
+        "The Great Delusion"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Keohane - After Hegemony (1984); Friedman - The World is Flat (2005); Bellamy - Kosovo and International Society (2002); Mearsheimer - The Great Delusion (2018)."
+     },
+     {
+      "n": 88,
+      "nta_n": 138,
+      "qid": "4324494144",
+      "section": "South Asia",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-I, C-II, D-III",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (SAARC Centres)",
+        "List - II (Host Country)"
+       ],
+       "left": [
+        "SAARC Agriculture Centre",
+        "SAARC Energy Centre",
+        "SAARC Disaster Management Centre",
+        "SAARC Tuberculosis and HIV/AIDS Centre"
+       ],
+       "right": [
+        "Bangladesh",
+        "Pakistan",
+        "India",
+        "Nepal"
+       ]
+      },
+      "answer": 0,
+      "explanation": "SAARC Agriculture Centre - Dhaka; Energy Centre - Islamabad; Disaster Management Centre - India; TB and HIV/AIDS Centre - Kathmandu."
+     },
+     {
+      "n": 89,
+      "nta_n": 139,
+      "qid": "4324494145",
+      "section": "International History & Chronology",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-IV, D-I",
+       "A-II, B-III, C-IV, D-I",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Period)",
+        "List - II (Feature)"
+       ],
+       "left": [
+        "Inter War Period",
+        "Cold War Period",
+        "Post-Cold War Period",
+        "Decolonization Phase"
+       ],
+       "right": [
+        "Rise of Third World/Global South",
+        "Bipolar World Order",
+        "Idealism and failure of collective security",
+        "Unipolarity and globalization"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Inter-war - idealism and the failure of collective security; Cold War - bipolarity; post-Cold War - unipolarity and globalization; decolonization - rise of the Third World / Global South."
+     },
+     {
+      "n": 90,
+      "nta_n": 140,
+      "qid": "4324494146",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-II, C-I, D-III",
+       "A-III, B-I, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Events)",
+        "List - II (Year)"
+       ],
+       "left": [
+        "Basel Convention on the Transboundary Movement of Hazardous Wastes",
+        "International Convention for the Prevention of Pollution of the Sea by Oil",
+        "International Convention for the Regulation of Whaling",
+        "Vienna Convention for the Protection of the Ozone Layer"
+       ],
+       "right": [
+        "1958",
+        "1946",
+        "1989",
+        "1985"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Basel Convention 1989; OILPOL (1954) entered into force in 1958; Whaling Convention 1946; Vienna Ozone Convention 1985."
+     },
+     {
+      "n": 91,
+      "nta_n": 141,
+      "qid": "4324494148",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "In order to balance growing NATO and the USA's pressure over Ukraine War, Russia has developed a 'No Limit Partnership' with :",
+      "options": [
+       "India",
+       "China",
+       "Iran",
+       "North Korea"
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "Russia and China declared a 'no limits' partnership in February 2022, which the passage describes as aimed at countering US hegemony."
+     },
+     {
+      "n": 92,
+      "nta_n": 142,
+      "qid": "4324494149",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "India's Soft power emanates out of its :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D Only",
+       "A, B, C Only",
+       "A, D, E Only",
+       "B, D, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Quest for a rule based world order"
+       ],
+       [
+        "B",
+        "Law abiding dispositions"
+       ],
+       [
+        "C",
+        "Bollywood art and music"
+       ],
+       [
+        "D",
+        "Emerging economy and leveraging technologies"
+       ],
+       [
+        "E",
+        "Developing strategic partnership"
+       ]
+      ],
+      "group": "g3",
+      "answer": 0,
+      "explanation": "The key counts A, B, C and D: the passage cites the rule-based order and law-abiding conduct, Bollywood is a classic soft-power asset, and the emerging economy and technology add to India's attraction. Strategic partnership is a hard-power or diplomatic tool."
+     },
+     {
+      "n": 93,
+      "nta_n": 143,
+      "qid": "4324494150",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Recent years India has been successful in :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, E Only",
+       "A, B Only",
+       "A, B, C, D Only",
+       "A, D, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Adopting a multi-aligned foreign policy"
+       ],
+       [
+        "B",
+        "Winning the Confidence of the neighbours"
+       ],
+       [
+        "C",
+        "Getting closer to its efforts to get the permanent seat in the UNSC"
+       ],
+       [
+        "D",
+        "Getting IMF quota revised to its favour"
+       ],
+       [
+        "E",
+        "Emerging as a voice of the Global South"
+       ]
+      ],
+      "group": "g3",
+      "answer": 0,
+      "explanation": "India has adopted multi-alignment and become a voice of the Global South. The passage says neighbours remain uneasy and India's bids for bodies like the UNSC are stuck, and the IMF quota has not been revised in its favour."
+     },
+     {
+      "n": 94,
+      "nta_n": 144,
+      "qid": "4324494151",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Against which of the following organizations, India's candidature has objections from one quarter or the other ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and C Only",
+       "A, C, E Only",
+       "B, D, E Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Nuclear Supplier Group"
+       ],
+       [
+        "B",
+        "Shanghai Cooperation Organizations"
+       ],
+       [
+        "C",
+        "Permanent membership in the UN Security Council"
+       ],
+       [
+        "D",
+        "QUAD"
+       ],
+       [
+        "E",
+        "Indian Ocean Rim Association of Regional Cooperation"
+       ]
+      ],
+      "group": "g3",
+      "answer": 0,
+      "explanation": "India's entry into the Nuclear Suppliers Group and its bid for a permanent UNSC seat have both been blocked, chiefly by China; India is already a member of the SCO, the Quad and IORA."
+     },
+     {
+      "n": 95,
+      "nta_n": 145,
+      "qid": "4324494152",
+      "section": "South Asia",
+      "q": "India's ascendency is the South Asia has been received with a suspicion, how have some of the South Asian neighbours responded to it :\nChoose the correct answer from the options below :",
+      "options": [
+       "A, B, C, D",
+       "A, B, D Only",
+       "B, C, D Only",
+       "B, C Only"
+      ],
+      "items": [
+       [
+        "A",
+        "By coming together vis-a vis India"
+       ],
+       [
+        "B",
+        "By forming economic alliance with the extra regional powers"
+       ],
+       [
+        "C",
+        "By entering into military agreements with the major powers"
+       ],
+       [
+        "D",
+        "Expressing their unease by all the neighbours"
+       ]
+      ],
+      "group": "g3",
+      "answer": 3,
+      "explanation": "The passage says some neighbours seek close military and economic ties with powers outside the region. It does not say they are uniting against India, or that all neighbours are uneasy."
+     },
+     {
+      "n": 96,
+      "nta_n": 146,
+      "qid": "4324494154",
+      "section": "West Asia",
+      "q": "The Strait of Hormuz is a 21-mile wide passage between which of the following countries?",
+      "options": [
+       "Iran and Kuwait",
+       "Iraq and Kuwait",
+       "Bahrain and Qatar",
+       "Oman and Iran"
+      ],
+      "group": "g4",
+      "answer": 3,
+      "explanation": "The Strait of Hormuz separates Iran to the north from Oman's Musandam peninsula to the south."
+     },
+     {
+      "n": 97,
+      "nta_n": 147,
+      "qid": "4324494155",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "The Strait of Malacca is situated between which of the following countries?",
+      "options": [
+       "Singapore and Thailand",
+       "Indonesia and Thailand",
+       "Indonesia and Singapore",
+       "Indonesia and Malaysia"
+      ],
+      "group": "g4",
+      "answer": 3,
+      "explanation": "The Strait of Malacca runs between Peninsular Malaysia and the Indonesian island of Sumatra."
+     },
+     {
+      "n": 98,
+      "nta_n": 148,
+      "qid": "4324494156",
+      "section": "Africa",
+      "q": "Which of these is a China's first overseas military base in Africa ?",
+      "options": [
+       "Djibouti",
+       "Yemen",
+       "Egypt",
+       "Horn of Africa"
+      ],
+      "group": "g4",
+      "answer": 0,
+      "explanation": "China opened its first overseas military base, the PLA Support Base in Djibouti, in 2017."
+     },
+     {
+      "n": 99,
+      "nta_n": 149,
+      "qid": "4324494157",
+      "section": "Contemporary International Developments",
+      "q": "Geo-politics of energy determines :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "A, B, C Only",
+       "B, C, D Only",
+       "A, B, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "The distribution of common resources"
+       ],
+       [
+        "B",
+        "The routes through which the resources are transported"
+       ],
+       [
+        "C",
+        "Power play between the stake holders"
+       ],
+       [
+        "D",
+        "Non-conventional energy strategies"
+       ]
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "The geopolitics of energy shapes how resources are distributed, the routes they travel and the power play among stakeholders; non-conventional energy strategy is a policy choice, not something it determines."
+     },
+     {
+      "n": 100,
+      "nta_n": 150,
+      "qid": "4324494158",
+      "section": "West Asia",
+      "q": "The Strait located between Horn of Africa and the Middle East is :",
+      "options": [
+       "Strait of Malacca",
+       "Strait of Bab-el-Mandeb",
+       "Suez Canal",
+       "Strait of Hormuz"
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "Bab-el-Mandeb lies between Djibouti/Eritrea in the Horn of Africa and Yemen on the Arabian Peninsula."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "pyq-2025-06-27",
+  "kind": "pyq",
+  "date": "2025-06-27",
+  "label": "PYQ · 27 Jun 2025 (Shift 2)",
+  "level": "Real paper",
+  "blurb": "The exact NTA paper held on 27 June 2025, Shift 2. Answers from NTA's official final answer key.",
+  "exam": {
+   "exam": "UGC-NET June 2025",
+   "date": "2025-06-27",
+   "dateText": "27 June 2025",
+   "shift": "Shift 2",
+   "sourcePdf": "UGC_NET_2025_Politics_Question_Paper_PDF_Jun_27_2025_Shift_2__efb5fb8514a75f4e7ccc80f72b14a392.pdf",
+   "keyUrl": "https://ugcnet.nta.ac.in/images/UGC_JUNE_2025_FINALKEY/090.pdf",
+   "keyHeader": "Exam Date : 27.06.2025 | Exam Shift : Second"
+  },
+  "papers": {
+   "paper1": {
+    "id": "paper1",
+    "title": "Paper I",
+    "subtitle": "General Paper on Teaching & Research Aptitude",
+    "minutes": 60,
+    "marksPerQ": 2,
+    "groups": {
+     "books": {
+      "title": "Study the table carefully and answer the questions : The given data is regarding the number of paperback and hardbound books sold by four different book shops A, B, C and D :",
+      "table": {
+       "headers": [
+        "Shops",
+        "Number of Hardbound books sold",
+        "Number of Paperback books sold"
+       ],
+       "rows": [
+        [
+         "A",
+         "3500",
+         "2000"
+        ],
+        [
+         "B",
+         "3900",
+         "5200"
+        ],
+        [
+         "C",
+         "4400",
+         "5500"
+        ],
+        [
+         "D",
+         "5500",
+         "6600"
+        ]
+       ]
+      }
+     },
+     "truth": {
+      "title": "Read the following passage and answer the questions :",
+      "text": "A person who takes the trouble to form his own opinions and beliefs, will feel that he owes no responsibility to the majority for his conclusions. If he is a genuine lover of truth, if he is inspired by a passion for seeing things as they are and an abhorrence of holding ideas which do not conform to facts, he will be wholly independent of the assent of those around him. When he proceeds to apply his beliefs in the practical conduct of life, the position is different. There are then good reasons why his attitude should be less inflexible. The society in which he is placed is an ancient and composite growth. The people from whom he dissents have not come by their opinions, customs and by a process of mere haphazard.\n\nThese opinions and customs all had their origin in a certain real supposed fitness. They have certain depth of root in the lives of a proportion of the existing generation. Their congruity with one another may have come to an end. That is only one side of the truth. The most zealous propagandism cannot penetrate to them. In common language, we speak of a generation as something possessed of a kind of exact unity, with all its parts and members homogenous. Yet, plainly it is not this. It is a whole but a whole in a state of constant flux, its factors and elements are eternally shifting. It is not one but many generations."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 1,
+      "qid": "42558911346",
+      "section": "Data Interpretation",
+      "q": "Number of total books (hardbound and paperback together) sold by the highest selling shop is what percent higher than the lowest selling shop ?",
+      "options": [
+       "50%",
+       "100%",
+       "120%",
+       "150%"
+      ],
+      "group": "books",
+      "answer": 2,
+      "explanation": "Totals: A 5500, B 9100, C 9900, D 12100. Highest D (12100) vs lowest A (5500): (12100 - 5500)/5500 = 6600/5500 = 120%."
+     },
+     {
+      "n": 2,
+      "nta_n": 2,
+      "qid": "42558911347",
+      "section": "Data Interpretation",
+      "q": "Number of hardbound books sold by shop A is approximately what percent less than the number of paperback books sold by shop C ?",
+      "options": [
+       "32",
+       "36",
+       "38",
+       "42"
+      ],
+      "group": "books",
+      "answer": 1,
+      "explanation": "Hardbound A = 3500, paperback C = 5500; (5500 - 3500)/5500 = 2000/5500 = 36.4%, i.e. about 36%."
+     },
+     {
+      "n": 3,
+      "nta_n": 3,
+      "qid": "42558911348",
+      "section": "Data Interpretation",
+      "q": "What is the ratio between total number of hard bound books sold by shop C and D together and number of paperback books sold by shop D ?",
+      "options": [
+       "2:1",
+       "5:4",
+       "3:2",
+       "9:7"
+      ],
+      "group": "books",
+      "answer": 2,
+      "explanation": "Hardbound C + D = 4400 + 5500 = 9900; paperback D = 6600; 9900 : 6600 = 3 : 2."
+     },
+     {
+      "n": 4,
+      "nta_n": 4,
+      "qid": "42558911349",
+      "section": "Data Interpretation",
+      "q": "What is the ratio between total sale by shops A and C together to the total sale by shops B and D ?",
+      "options": [
+       "77:106",
+       "73:102",
+       "17:33",
+       "21:27"
+      ],
+      "group": "books",
+      "answer": 0,
+      "explanation": "A + C = 5500 + 9900 = 15400; B + D = 9100 + 12100 = 21200; 15400 : 21200 = 77 : 106."
+     },
+     {
+      "n": 5,
+      "nta_n": 5,
+      "qid": "42558911350",
+      "section": "Data Interpretation",
+      "q": "What is the difference between the average number of hardbound books sold by shops A, B and D and the average number of paper back books sold by shops C and D ?",
+      "options": [
+       "267",
+       "400",
+       "1570",
+       "1750"
+      ],
+      "group": "books",
+      "answer": 3,
+      "explanation": "Average hardbound of A, B, D = (3500 + 3900 + 5500)/3 = 4300; average paperback of C, D = (5500 + 6600)/2 = 6050; difference = 1750."
+     },
+     {
+      "n": 6,
+      "nta_n": 6,
+      "qid": "42558911351",
+      "section": "Research Aptitude",
+      "q": "Which of the following statements is false in the context of research ?",
+      "options": [
+       "Inductive and deductive reasoning are applied in the research process.",
+       "Verifiable findings are derived by the research process.",
+       "Research is conducted to find answers of meaningful questions scientifically.",
+       "It necessarily improves quality of functioning of the area in which it is conducted."
+      ],
+      "answer": 3,
+      "explanation": "Research generates verifiable knowledge through inductive and deductive reasoning, but it does not necessarily improve the functioning of the area studied, so statement 4 is false."
+     },
+     {
+      "n": 7,
+      "nta_n": 7,
+      "qid": "42558911352",
+      "section": "Research Aptitude",
+      "q": "Select correct order of finalising a research problem :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, C, D, A, E",
+       "D, B, C, E, A",
+       "B, D, C, E, A",
+       "D, B, A, C, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Defining the research problem"
+       ],
+       [
+        "B",
+        "Selecting the area of research"
+       ],
+       [
+        "C",
+        "Finding the research gap"
+       ],
+       [
+        "D",
+        "Study of reference material and reports of previous researches"
+       ],
+       [
+        "E",
+        "Identifying a research problem"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "First select the broad area (B), study literature and previous research (D), find the gap (C), identify the problem (E) and finally define it (A)."
+     },
+     {
+      "n": 8,
+      "nta_n": 8,
+      "qid": "42558911353",
+      "section": "Research Aptitude",
+      "q": "Which are the characteristics of research ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "B, C and D Only",
+       "A, B and C Only",
+       "B, C and E Only",
+       "C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "It always aims to develop new theory."
+       ],
+       [
+        "B",
+        "It is a scientific process."
+       ],
+       [
+        "C",
+        "Logical reasoning is used in decision making during research process."
+       ],
+       [
+        "D",
+        "Hypothesis testing is done in every kind of research."
+       ],
+       [
+        "E",
+        "It collects and analyses evidences to derive findings."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Research is a scientific process that uses logical reasoning and derives findings from collected evidence (B, C, E). It does not always aim at new theory, and not every study tests hypotheses."
+     },
+     {
+      "n": 9,
+      "nta_n": 9,
+      "qid": "42558911354",
+      "section": "Research Aptitude",
+      "q": "In which conditions, Karl Pearson's correlation coefficient can be calculated ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "C and D Only",
+       "C, D and E Only",
+       "B, D and E Only",
+       "A, C and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "If means of both the variables are equal"
+       ],
+       [
+        "B",
+        "If one variable is measured in interval scale and another is measured in ordinal scale"
+       ],
+       [
+        "C",
+        "If there is linear relationship between two variables"
+       ],
+       [
+        "D",
+        "If data are obtained in interval or ratio scale for both the variables"
+       ],
+       [
+        "E",
+        "If direction of relationship between two variables is known"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Pearson's r requires a linear relationship (C) and both variables measured on interval or ratio scales (D). Equal means or a known direction are not requirements."
+     },
+     {
+      "n": 10,
+      "nta_n": 10,
+      "qid": "42558911355",
+      "section": "Research Aptitude",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-I, D-II",
+       "A-III, B-IV, C-II, D-I",
+       "A-IV, B-III, C-II, D-I",
+       "A-III, B-IV, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Context of Research)",
+        "List - II (Method)"
+       ],
+       "left": [
+        "Researcher continues data collection and analyses till the satisfactory findings are derived",
+        "Study of change in emotional maturity of the students with passage of time",
+        "Study of the effect of one variable on other variable in controlled situation",
+        "Study of social problems faced by working women"
+       ],
+       "right": [
+        "Survey",
+        "Experimental",
+        "Developmental",
+        "Grounded theory"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Collecting and analysing until saturation is grounded theory (IV); change with time is developmental (III); effect of a variable under control is experimental (II); social problems of working women suit a survey (I)."
+     },
+     {
+      "n": 11,
+      "nta_n": 11,
+      "qid": "42558911356",
+      "section": "Higher Education System",
+      "q": "Under which section of the UGC Act, Inter-University Centres (IUCs) were established ?",
+      "options": [
+       "12 (ccc)",
+       "12 (B)",
+       "12 (a)",
+       "12 (h)"
+      ],
+      "answer": 0,
+      "explanation": "Section 12(ccc) of the UGC Act, 1956 empowers the UGC to establish institutions providing common facilities, under which the Inter-University Centres were set up."
+     },
+     {
+      "n": 12,
+      "nta_n": 12,
+      "qid": "42558911357",
+      "section": "Higher Education System",
+      "q": "The Rigveda comprises __________ hymns.",
+      "options": [
+       "1028",
+       "10600",
+       "1064",
+       "11300"
+      ],
+      "answer": 0,
+      "explanation": "The Rigveda contains 1028 hymns (suktas, including the 11 Valakhilya hymns) arranged in ten mandalas, with about 10,600 verses."
+     },
+     {
+      "n": 13,
+      "nta_n": 13,
+      "qid": "42558911358",
+      "section": "Higher Education System",
+      "q": "Arrange chronologically the establishment of given digital initiatives :\nChoose the correct answer from the options given below :",
+      "options": [
+       "C, D, B, A",
+       "D, B, C, A",
+       "B, D, A, C",
+       "B, C, A, D"
+      ],
+      "items": [
+       [
+        "A",
+        "National Digital Library (N.D.L.)"
+       ],
+       [
+        "B",
+        "Shodhganga"
+       ],
+       [
+        "C",
+        "Academic Bank of Credit (A.B.C.)"
+       ],
+       [
+        "D",
+        "DIKSHA"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Shodhganga (2011), DIKSHA (2017), National Digital Library of India (formally launched 2018), Academic Bank of Credit (2021): B, D, A, C."
+     },
+     {
+      "n": 14,
+      "nta_n": 14,
+      "qid": "42558911359",
+      "section": "Higher Education System",
+      "q": "Major thrusts of National Policy on Education (NPE), 1986, were :\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, C and D Only",
+       "C, D and E Only",
+       "A, B and D Only",
+       "B, C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "State level planning and coordination through state council for higher education"
+       ],
+       [
+        "B",
+        "Expansion of open universities and distance education system"
+       ],
+       [
+        "C",
+        "Establishment of National Assessment Centre PARAKH"
+       ],
+       [
+        "D",
+        "Conferring autonomous status on selected colleges"
+       ],
+       [
+        "E",
+        "Establishment of two multidisciplinary education and research universities (MERU) in each state"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "NPE 1986 proposed State Councils for Higher Education, expansion of open and distance learning, and autonomous colleges. PARAKH and MERUs are NEP 2020 ideas."
+     },
+     {
+      "n": 15,
+      "nta_n": 15,
+      "qid": "42558911360",
+      "section": "Higher Education System",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-I, C-IV, D-II",
+       "A-II, B-III, C-IV, D-I",
+       "A-IV, B-I, C-II, D-III",
+       "A-II, B-IV, C-I, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Institutions of National Importance (INI) Acts)",
+        "List - II (Year of Enactment)"
+       ],
+       "left": [
+        "National Institute of Technology Act",
+        "Indian Institute of Management Act",
+        "Indian Institutes of Information Technology Act",
+        "Institutes of Technology Act"
+       ],
+       "right": [
+        "2017",
+        "1961",
+        "2007",
+        "2014"
+       ]
+      },
+      "answer": 0,
+      "explanation": "NIT Act 2007 (III), IIM Act 2017 (I), IIIT Act 2014 (IV), Institutes of Technology Act 1961 (II)."
+     },
+     {
+      "n": 16,
+      "nta_n": 16,
+      "qid": "42558911361",
+      "section": "ICT",
+      "q": "What is the full form of ARPANET ?",
+      "options": [
+       "Advanced Research Project Agency Network",
+       "Advanced Resource Project Agency Network",
+       "Applied Research Project Agency Network",
+       "American Research Project Agency Network"
+      ],
+      "answer": 0,
+      "explanation": "ARPANET, the forerunner of the Internet, was the Advanced Research Projects Agency Network of the US Department of Defense."
+     },
+     {
+      "n": 17,
+      "nta_n": 17,
+      "qid": "42558911362",
+      "section": "Communication",
+      "q": "Which of the following is not an element of communication within the communication process cycle ?",
+      "options": [
+       "Channel",
+       "Receiver",
+       "Sender",
+       "Time"
+      ],
+      "answer": 3,
+      "explanation": "The communication cycle consists of sender, message, channel (medium), receiver and feedback; time is not one of its elements."
+     },
+     {
+      "n": 18,
+      "nta_n": 18,
+      "qid": "42558911363",
+      "section": "Communication",
+      "q": "Arrange the following steps in model of listening in sequence :\nChoose the correct answer from the options given below :",
+      "options": [
+       "E, C, A, B, D",
+       "D, E, C, A, B",
+       "D, A, B, C, E",
+       "A, B, D, E, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Interpreting"
+       ],
+       [
+        "B",
+        "Responding"
+       ],
+       [
+        "C",
+        "Remembering"
+       ],
+       [
+        "D",
+        "Hearing"
+       ],
+       [
+        "E",
+        "Understanding"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The HURIER-type listening sequence runs Hearing, Understanding, Remembering, Interpreting and Responding: D, E, C, A, B."
+     },
+     {
+      "n": 19,
+      "nta_n": 19,
+      "qid": "42558911364",
+      "section": "Communication",
+      "q": "What are the factors to be considered while selecting a communication media ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "C, D and E Only",
+       "B, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "No need to think about receiver"
+       ],
+       [
+        "B",
+        "Reliability"
+       ],
+       [
+        "C",
+        "It should be costly"
+       ],
+       [
+        "D",
+        "Confidentiality"
+       ],
+       [
+        "E",
+        "Availability"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Reliability, confidentiality and availability matter when choosing a medium; the receiver must always be considered and cost is not a virtue."
+     },
+     {
+      "n": 20,
+      "nta_n": 20,
+      "qid": "42558911365",
+      "section": "Communication",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-II, D-I",
+       "A-IV, B-I, C-III, D-II",
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-II, C-I, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "The source is not visible to the receiver because of Geographical distance",
+        "The people are having individual differences, motivation and attitude and anxiety and prejudice",
+        "With faulty expression, poor translation, ambiguous words",
+        "With poor quality of audio and video signals, the message may not be sent to target group"
+       ],
+       "right": [
+        "Technical Barriers to Communication",
+        "Linguistic Barriers to Communication",
+        "Psychological Barriers to Communication",
+        "Physical Barriers to Communication"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Geographical distance is a physical barrier (IV); attitudes and prejudice are psychological (III); faulty expression and translation are linguistic (II); poor audio-video signals are technical (I)."
+     },
+     {
+      "n": 21,
+      "nta_n": 21,
+      "qid": "42558911366",
+      "section": "Mathematical Reasoning",
+      "q": "What is the sum of the first 15 terms of the following series ?\n2², 3², 4², 5², ........",
+      "options": [
+       "1261",
+       "1240",
+       "1239",
+       "1259"
+      ],
+      "answer": 0,
+      "dropped": true,
+      "explanation": "NTA dropped this question; the sum 2² + ... + 16² = (16 x 17 x 33)/6 - 1 = 1496 - 1 = 1495, which matches none of the options."
+     },
+     {
+      "n": 22,
+      "nta_n": 22,
+      "qid": "42558911367",
+      "section": "Mathematical Reasoning",
+      "q": "A sum of Rs. 10,000 is invested for a term of 2½ years at an interest rate of 8% compounded annually. The amount on maturity will be :",
+      "options": [
+       "Rs. 12520.50",
+       "Rs. 12024.62",
+       "Rs. 12130.56",
+       "Rs. 11664.48"
+      ],
+      "answer": 2,
+      "explanation": "Two full years: 10000 x 1.08² = 11664; the remaining half year at 4%: 11664 x 1.04 = 12130.56."
+     },
+     {
+      "n": 23,
+      "nta_n": 23,
+      "qid": "42558911368",
+      "section": "Mathematical Reasoning",
+      "q": "Arrange the areas for following shapes in descending order of their values :\nChoose the correct answer from the options given below :",
+      "options": [
+       "D, B, C, A",
+       "A, B, C, D",
+       "B, A, C, D",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "The area of the curved surface of a cylindrical wire of radius 1.0 mm and length 3.5 cm"
+       ],
+       [
+        "B",
+        "The surface of a spherical ball of radius 3.5 mm"
+       ],
+       [
+        "C",
+        "The area of a rhombus having diagonals 1.5 cm and 1.8 cm"
+       ],
+       [
+        "D",
+        "The area of a circle of diameter 7.0 mm"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "A = 2π(0.1)(3.5) ≈ 2.20 cm²; B = 4π(0.35)² ≈ 1.54 cm²; C = (1.5 x 1.8)/2 = 1.35 cm²; D = π(0.35)² ≈ 0.385 cm². Descending: A, B, C, D."
+     },
+     {
+      "n": 24,
+      "nta_n": 24,
+      "qid": "42558911369",
+      "section": "Mathematical Reasoning",
+      "q": "Identify the correct statement :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, B and D Only",
+       "A and B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "If 2^x = 256/√2 ; then x = 15/2"
+       ],
+       [
+        "B",
+        "1/3 of 50% of 150 is greater than √576"
+       ],
+       [
+        "C",
+        "In the merit list of an examination result, the rank of a student is 5th from the top among 20 students. His rank from the bottom of the list is at 15th position"
+       ],
+       [
+        "D",
+        "In a class of 30 students, the average of weights of 20 students is 45 kg and the rest of students have an average weight of 40 kg. The average weight of the class is 42.5 kg"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "A: 256/√2 = 2^7.5, so x = 15/2 (true). B: 1/3 of 75 = 25 > √576 = 24 (true). C: rank from bottom = 20 - 5 + 1 = 16th (false). D: (900 + 400)/30 = 43.33 kg (false)."
+     },
+     {
+      "n": 25,
+      "nta_n": 25,
+      "qid": "42558911370",
+      "section": "Mathematical Reasoning",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-II, C-IV, D-I",
+       "A-IV, B-III, C-I, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "The numerator of a fraction is increased by 25% and the denominator is increased by 50% leading to a value of 5/3. The original fraction is __________.",
+        "4 1/3 − 3 1/2 = __________.",
+        "The fraction equivalent to 40% is __________.",
+        "0.064 / (3.25 × 3.20 − 3.20 × 3.05)"
+       ],
+       "right": [
+        "1/10",
+        "2/5",
+        "5/6",
+        "2/1"
+       ]
+      },
+      "answer": 3,
+      "explanation": "A: (1.25x)/(1.5y) = 5/3 gives x/y = 2/1 (IV). B: 13/3 - 7/2 = 5/6 (III). C: 40% = 2/5 (II). D: 0.064/(3.20 x 0.20) = 0.064/0.64 = 1/10 (I)."
+     },
+     {
+      "n": 26,
+      "nta_n": 26,
+      "qid": "42558911371",
+      "section": "Logical Reasoning",
+      "q": "Vyapti in Indian Logic refers to :",
+      "options": [
+       "Logical contradiction",
+       "Direct perception",
+       "Invariable concomitance",
+       "Verbal testimony"
+      ],
+      "answer": 2,
+      "explanation": "Vyapti is the relation of invariable concomitance between the middle term (hetu) and the major term (sadhya), e.g. wherever there is smoke there is fire."
+     },
+     {
+      "n": 27,
+      "nta_n": 27,
+      "qid": "42558911372",
+      "section": "Logical Reasoning",
+      "q": "In a categorical proposition, the subject and predicate are connected by :",
+      "options": [
+       "A question",
+       "A fallacy",
+       "A copula",
+       "A mood"
+      ],
+      "answer": 2,
+      "explanation": "A standard-form categorical proposition has quantifier, subject term, copula (is/are) and predicate term; the copula links subject and predicate."
+     },
+     {
+      "n": 28,
+      "nta_n": 28,
+      "qid": "42558911373",
+      "section": "Logical Reasoning",
+      "q": "Arrange the steps of evaluating a deductive argument :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D",
+       "A, C, B, D",
+       "B, C, A, D",
+       "D, B, A, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Assess the truth of premises"
+       ],
+       [
+        "B",
+        "Identify premises and conclusion"
+       ],
+       [
+        "C",
+        "Test logical structure"
+       ],
+       [
+        "D",
+        "Determine soundness"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Identify premises and conclusion, test the logical structure (validity), assess the truth of the premises, and then judge soundness: B, C, A, D."
+     },
+     {
+      "n": 29,
+      "nta_n": 29,
+      "qid": "42558911374",
+      "section": "Logical Reasoning",
+      "q": "Which of the following are considered as fallacies of relevance ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and D Only",
+       "B and C Only",
+       "A, C and D Only",
+       "A, B, and C Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Ad hominem"
+       ],
+       [
+        "B",
+        "False cause"
+       ],
+       [
+        "C",
+        "Straw man"
+       ],
+       [
+        "D",
+        "Red herring"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Ad hominem, straw man and red herring rely on irrelevant premises; false cause is a fallacy of weak induction (presumption), not of relevance."
+     },
+     {
+      "n": 30,
+      "nta_n": 30,
+      "qid": "42558911375",
+      "section": "Logical Reasoning",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-IV, C-III, D-I",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-IV, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Asiddha",
+        "Badhita",
+        "Viruddha",
+        "Savyabhicharra"
+       ],
+       "right": [
+        "Irrelevant middle term",
+        "Unproven middle term",
+        "Contrary middle term",
+        "Contradicted middle term"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Among the hetvabhasas, asiddha is the unproven middle (II), badhita the contradicted middle (IV), viruddha the contrary middle (III) and savyabhichara the irregular/irrelevant middle (I)."
+     },
+     {
+      "n": 31,
+      "nta_n": 31,
+      "qid": "42558911376",
+      "section": "Teaching Aptitude",
+      "q": "To experience the educational value, one must extract its net meaning through :",
+      "options": [
+       "Reflections",
+       "Communication",
+       "Consequences",
+       "Decisions"
+      ],
+      "answer": 0,
+      "explanation": "Following Dewey, experience becomes educative only when its meaning is drawn out through reflection on it."
+     },
+     {
+      "n": 32,
+      "nta_n": 32,
+      "qid": "42558911377",
+      "section": "Teaching Aptitude",
+      "q": "The study of how the mind creates knowledge has resulted in what are currently referred to as __________ view of Education.",
+      "options": [
+       "Pragmatic",
+       "Idealistic",
+       "Metacognitive",
+       "Constructive"
+      ],
+      "answer": 3,
+      "explanation": "Research on how learners build knowledge in the mind gave rise to the constructive (constructivist) view of education."
+     },
+     {
+      "n": 33,
+      "nta_n": 33,
+      "qid": "42558911378",
+      "section": "Teaching Aptitude",
+      "q": "Arrange the following in sequence as they are introduced in increasing order of age of the students :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, D, B, C",
+       "B, A, D, C",
+       "C, A, D, B",
+       "C, D, A, B"
+      ],
+      "items": [
+       [
+        "A",
+        "Taxonomy of Educational Objectives"
+       ],
+       [
+        "B",
+        "Team Teaching"
+       ],
+       [
+        "C",
+        "Personalised system of Instructions"
+       ],
+       [
+        "D",
+        "Concept of Interaction model of Teaching"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key's sequence is Team Teaching (1950s), Bloom's Taxonomy of Educational Objectives (1956), the interaction model of teaching (Flanders, 1960s) and Keller's Personalised System of Instruction (1968): B, A, D, C."
+     },
+     {
+      "n": 34,
+      "nta_n": 34,
+      "qid": "42558911379",
+      "section": "Teaching Aptitude",
+      "q": "Find out the 'RIGHT' combinations below :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and D Only",
+       "B and C Only",
+       "A and B Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Learning a second language takes little time and efforts - Myth"
+       ],
+       [
+        "B",
+        "All bilinguals easily maintain both languages - True"
+       ],
+       [
+        "C",
+        "Learning a second language takes little time and efforts - True"
+       ],
+       [
+        "D",
+        "All bilinguals easily maintain both languages - Myth"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "It is a myth that a second language takes little time and effort (A), and a myth that all bilinguals easily maintain both languages (D)."
+     },
+     {
+      "n": 35,
+      "nta_n": 35,
+      "qid": "42558911380",
+      "section": "Teaching Aptitude",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-II, C-I, D-III",
+       "A-IV, B-III, C-I, D-II",
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-I, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List - I",
+        "List - II"
+       ],
+       "left": [
+        "Goals are decided in the context of the needs of a nation",
+        "Feedback is obtained at local level",
+        "Team Teaching",
+        "Time for completion of a task is same for all students"
+       ],
+       "right": [
+        "Modern Teaching Technology",
+        "Traditional Teaching Technology",
+        "Instructional Technology",
+        "Educational Technology"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Goals set by national needs belong to educational technology (IV); local feedback to instructional technology (III); team teaching is modern teaching technology (I); the same time for all students marks traditional teaching (II)."
+     },
+     {
+      "n": 36,
+      "nta_n": 36,
+      "qid": "42558911381",
+      "section": "ICT",
+      "q": "An IP address consists of a :",
+      "options": [
+       "16 - bit integer",
+       "32 - bit integer",
+       "64 - bit integer",
+       "96 - bit integer"
+      ],
+      "answer": 1,
+      "explanation": "An IPv4 address is a 32-bit number, usually written as four 8-bit octets in dotted decimal notation."
+     },
+     {
+      "n": 37,
+      "nta_n": 37,
+      "qid": "42558911382",
+      "section": "ICT",
+      "q": "CD - ROM stands for :",
+      "options": [
+       "Compressed Disk Read Only Memory",
+       "Compact Device for Reading out Messages",
+       "Compact Device for Read/Write Over Mobiles",
+       "Compact Disk Read Only Memory"
+      ],
+      "answer": 3,
+      "explanation": "CD-ROM is Compact Disc Read-Only Memory."
+     },
+     {
+      "n": 38,
+      "nta_n": 38,
+      "qid": "42558911383",
+      "section": "ICT",
+      "q": "Choose the 'WRONG' statement :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A and C Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Machine Language is a low level language"
+       ],
+       [
+        "B",
+        "'FORTRAN' is a high level language"
+       ],
+       [
+        "C",
+        "'C' is a low level language"
+       ],
+       [
+        "D",
+        "'SQL' is a low level language"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Machine language is low level and FORTRAN is high level; C is a high/middle-level language and SQL a high-level query language, so C and D are wrong."
+     },
+     {
+      "n": 39,
+      "nta_n": 39,
+      "qid": "42558911384",
+      "section": "ICT",
+      "q": "Choose the correct statements :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "A and C Only",
+       "C and D Only",
+       "A and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "MS-Word saves the files in '.doc' format"
+       ],
+       [
+        "B",
+        "SQL server is a local network server"
+       ],
+       [
+        "C",
+        "'MATLAB' is a mathematical software"
+       ],
+       [
+        "D",
+        "Bootstrap loader is an example of entertainment software"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "MS-Word saves files in .doc format (.docx in newer versions) and MATLAB is mathematical software. SQL Server is a database server, and a bootstrap loader is system software."
+     },
+     {
+      "n": 40,
+      "nta_n": 40,
+      "qid": "42558911385",
+      "section": "ICT",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-II, D-I",
+       "A-II, B-III, C-I, D-IV",
+       "A-I, B-II, C-IV, D-III",
+       "A-IV, B-I, C-II, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (System Name)",
+        "List - II (Year/Time period)"
+       ],
+       "left": [
+        "The Mark I computer",
+        "IBM - 701",
+        "IBM - 650",
+        "The Universal Automatic Computer One (UNIVAC - I)"
+       ],
+       "right": [
+        "1951",
+        "1953",
+        "1937-44",
+        "1952"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Harvard Mark I was developed 1937-44 (III), IBM 701 in 1952 (IV), IBM 650 in 1953 (II) and UNIVAC I in 1951 (I)."
+     },
+     {
+      "n": 41,
+      "nta_n": 41,
+      "qid": "42558911386",
+      "section": "People, Development & Environment",
+      "q": "When was the Paris agreement adopted ?",
+      "options": [
+       "5 October 2020",
+       "12 December 2015",
+       "7 November 2018",
+       "8 July 1998"
+      ],
+      "answer": 1,
+      "explanation": "The Paris Agreement was adopted at COP21 on 12 December 2015 and entered into force on 4 November 2016."
+     },
+     {
+      "n": 42,
+      "nta_n": 42,
+      "qid": "42558911387",
+      "section": "People, Development & Environment",
+      "q": "How many Millenium Development Goals (MDG) were adopted by United Nations ?",
+      "options": [
+       "8",
+       "7",
+       "5",
+       "10"
+      ],
+      "answer": 0,
+      "explanation": "The Millennium Declaration (2000) led to eight MDGs, to be achieved by 2015; they were followed by the 17 SDGs."
+     },
+     {
+      "n": 43,
+      "nta_n": 43,
+      "qid": "42558911388",
+      "section": "People, Development & Environment",
+      "q": "Arrange the phases of life cycle analysis for information on environmental effects of products (from first to last) :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, D, C",
+       "C, D, A, B",
+       "D, C, B, A",
+       "B, A, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Inventory"
+       ],
+       [
+        "B",
+        "Initiation"
+       ],
+       [
+        "C",
+        "Impact"
+       ],
+       [
+        "D",
+        "Improvement"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The classic SETAC life cycle assessment runs initiation (goal and scope), inventory analysis, impact assessment and improvement analysis: B, A, C, D."
+     },
+     {
+      "n": 44,
+      "nta_n": 44,
+      "qid": "42558911389",
+      "section": "People, Development & Environment",
+      "q": "For disaster management, following processes must be adopted :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B and C Only",
+       "B and E Only",
+       "A, B and C Only",
+       "A, C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Training"
+       ],
+       [
+        "B",
+        "Migration"
+       ],
+       [
+        "C",
+        "Mitigation"
+       ],
+       [
+        "D",
+        "Response"
+       ],
+       [
+        "E",
+        "Detection"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Training, mitigation, response and detection (early warning) are parts of the disaster management cycle; migration is not a prescribed process."
+     },
+     {
+      "n": 45,
+      "nta_n": 45,
+      "qid": "42558911390",
+      "section": "People, Development & Environment",
+      "q": "Match List - I with List - II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-IV, C-III, D-I",
+       "A-II, B-I, C-III, D-IV",
+       "A-III, B-IV, C-I, D-II",
+       "A-II, B-III, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List - I (Ecosystem)",
+        "List - II (Biogeographic Realms)"
+       ],
+       "left": [
+        "Eurasia",
+        "South and South East Asia",
+        "North America",
+        "South America"
+       ],
+       "right": [
+        "Neotropical realm",
+        "Palearctic realms",
+        "Nearctic realm",
+        "Oriental realm"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Eurasia is Palearctic (II), South and South East Asia Oriental (IV), North America Nearctic (III) and South America Neotropical (I)."
+     },
+     {
+      "n": 46,
+      "nta_n": 46,
+      "qid": "42558911392",
+      "section": "Comprehension",
+      "q": "A genuine lover of truth will :",
+      "options": [
+       "appreciate the quality of food",
+       "make compromise with situation",
+       "criticise what he does not like",
+       "be wholly independent of the assent of those around him"
+      ],
+      "group": "truth",
+      "answer": 3,
+      "explanation": "The passage says a genuine lover of truth will be wholly independent of the assent of those around him."
+     },
+     {
+      "n": 47,
+      "nta_n": 47,
+      "qid": "42558911393",
+      "section": "Comprehension",
+      "q": "According to the passage, customs and traditions originate from :",
+      "options": [
+       "Conflicts of life",
+       "Ignorance",
+       "The old generation",
+       "Beliefs"
+      ],
+      "group": "truth",
+      "answer": 2,
+      "explanation": "The key takes customs to come down from the old generation: the passage says they are not haphazard but rooted in the lives of earlier and existing generations."
+     },
+     {
+      "n": 48,
+      "nta_n": 48,
+      "qid": "42558911394",
+      "section": "Comprehension",
+      "q": "According to the author, a generation is a whole but it is always :",
+      "options": [
+       "Constant",
+       "Growing",
+       "Homogeneous",
+       "Heterogeneous"
+      ],
+      "group": "truth",
+      "answer": 1,
+      "accept": [
+       3
+      ],
+      "explanation": "Both 2 and 4 were accepted: a generation is a whole in constant flux, its elements eternally shifting (so always growing/changing), and it is not homogenous but many generations (heterogeneous)."
+     },
+     {
+      "n": 49,
+      "nta_n": 49,
+      "qid": "42558911395",
+      "section": "Comprehension",
+      "q": "One's position is usually different when a person __________.",
+      "options": [
+       "turns a deaf ear to what others say",
+       "pays attention to what people say",
+       "proceeds to apply his beliefs in the practical conduct of life",
+       "remains ignorant of happenings around him"
+      ],
+      "group": "truth",
+      "answer": 2,
+      "explanation": "The passage states that when he proceeds to apply his beliefs in the practical conduct of life, the position is different."
+     },
+     {
+      "n": 50,
+      "nta_n": 50,
+      "qid": "42558911396",
+      "section": "Comprehension",
+      "q": "According to the author, the attitude of self - opinionated person in the practical social life should be :",
+      "options": [
+       "flexible",
+       "rigid",
+       "indifferent",
+       "proactive"
+      ],
+      "group": "truth",
+      "answer": 0,
+      "explanation": "The author says there are good reasons why his attitude should be less inflexible, i.e. flexible, in practical life."
+     }
+    ]
+   },
+   "paper2": {
+    "id": "paper2",
+    "title": "Paper II",
+    "subtitle": "Code 90 — Politics including International Relations",
+    "minutes": 120,
+    "marksPerQ": 2,
+    "groups": {
+     "sindoor": {
+      "title": "Read the passage and answer the questions : Operation Sindoor",
+      "text": "On April 22, 2025, terror struck Pahalgam. Pakistan-backed attackers stormed a village, asked people their religion, and killed them, resulting in 26 deaths. In response, on May 07, the Indian Armed Forces launched 'Operation Sindoor', hitting terrorist infrastructure in Pakistan and Pakistan-occupied Jammu and Kashmir from where terrorist attacks against India have been planned and directed. Altogether, nine sites were targeted. India's actions were focused, measured and non-escalatory in nature. No Pakistani military facilities were targeted. Instead of supporting India's actions on terror infrastructure, Pakistan decided to attack India with drones and missiles. India's strong air defence systems neutralized the incoming Pakistani projectiles. India responded to drone and missile attacks by hitting Pakistan air bases. On May 10, after a call from Pakistan, both countries agreed to stop all firing and military actions with effect from 5 PM on the same date. On May 12th, Prime Minister Modi addressed the nation and articulated India's three-fold policy on terrorism. First, India will respond to any future terror attack on it. Second, India will not tolerate any nuclear blackmail while responding to a terror attack. Third, India will not distinguish between terrorists and their backers."
+     },
+     "nato": {
+      "title": "Read the passage and answer the questions : NATO Without America",
+      "text": "During its 76-year history, NATO has faced its share of crises, but none have been as grave as what it confronts today. Since returning to office, US President Trump has questioned the two core principles of the alliance's collective defence commitment: that there is a shared understanding of the threats to NATO members and that security among all those members is indivisible. The US sided with Russia and against every other NATO member in February 2025 when it opposed a UN resolution condemning Russia's invasion of Ukraine. Moreover, Trump has repeatedly called into question NATO's collective defensive provision by declaring that the US will not defend allies who \"don't pay\"—despite the fact that nearly all NATO members have dramatically increased their defence spending since 2014. Given Trump's low regard for the alliance and its collective defence commitment, it would be no surprise if his administration decided to withdraw from NATO. In late 2023, Congress passed a law prohibiting the president from doing this without congressional assent—a bill that, ironically, was cosponsored by then Senator Marco Rubio, who is now Trump's secretary of state. But if the administration were to decide to flout the law, it is unlikely that the Supreme Court would do anything to stop it."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 51,
+      "qid": "42558911397",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who is associated with Offensive Realism?",
+      "options": [
+       "Kenneth Waltz",
+       "John Mearsheimer",
+       "Robert Gilpin",
+       "Johan Galtung"
+      ],
+      "answer": 1,
+      "explanation": "John Mearsheimer developed offensive realism in The Tragedy of Great Power Politics (2001); Waltz is the founder of defensive/structural realism."
+     },
+     {
+      "n": 2,
+      "nta_n": 52,
+      "qid": "42558911398",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who is associated with Constructivism in IR?",
+      "options": [
+       "Karl Deutsch",
+       "Alexander Wendt",
+       "Morton Kaplan",
+       "Paul Baran"
+      ],
+      "answer": 1,
+      "explanation": "Alexander Wendt ('Anarchy is What States Make of It', 1992; Social Theory of International Politics, 1999) is the leading constructivist."
+     },
+     {
+      "n": 3,
+      "nta_n": 53,
+      "qid": "42558911399",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who among the following is NOT a scholar of 'Dependency Theory'?",
+      "options": [
+       "Andre Gunder Frank",
+       "Milton Friedman",
+       "Raul Prebish",
+       "Fernando Henrique Cardoso"
+      ],
+      "answer": 1,
+      "explanation": "Milton Friedman was a monetarist free-market economist; Frank, Prebisch and Cardoso are dependency theorists."
+     },
+     {
+      "n": 4,
+      "nta_n": 54,
+      "qid": "42558911400",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who has given the concept of 'Complex Interdependency?",
+      "options": [
+       "Joseph Stiglitz",
+       "Noam Chomsky",
+       "Robert Keohane",
+       "Rosenstein"
+      ],
+      "answer": 2,
+      "explanation": "Robert Keohane, with Joseph Nye, set out complex interdependence in Power and Interdependence (1977)."
+     },
+     {
+      "n": 5,
+      "nta_n": 55,
+      "qid": "42558911401",
+      "section": "Political Theory & Thought",
+      "q": "Who is associated with the concept of 'Creative Destruction'?",
+      "options": [
+       "Joseph Schumpeter",
+       "Vilfredo Pareto",
+       "Donald Trump",
+       "C. Wright Mills"
+      ],
+      "answer": 0,
+      "explanation": "Joseph Schumpeter popularised 'creative destruction' in Capitalism, Socialism and Democracy (1942)."
+     },
+     {
+      "n": 6,
+      "nta_n": 56,
+      "qid": "42558911402",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Brahmos missile is named after:",
+      "options": [
+       "Two Indian sages",
+       "Two rivers",
+       "Two nuclear scientists",
+       "Two mountains"
+      ],
+      "answer": 1,
+      "explanation": "BrahMos combines the names of the Brahmaputra (India) and the Moskva (Russia) rivers."
+     },
+     {
+      "n": 7,
+      "nta_n": 57,
+      "qid": "42558911403",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Bayraktar TB2 is a :",
+      "options": [
+       "Surface-to-air missile",
+       "Cruise missile",
+       "Unmanned aerial vehicle",
+       "Tank"
+      ],
+      "answer": 2,
+      "explanation": "The Bayraktar TB2 is a Turkish medium-altitude long-endurance combat drone (UAV) made by Baykar."
+     },
+     {
+      "n": 8,
+      "nta_n": 58,
+      "qid": "42558911404",
+      "section": "Contemporary International Developments",
+      "q": "Elon Musk does not own :",
+      "options": [
+       "X",
+       "X AI",
+       "Starlink",
+       "Palantir"
+      ],
+      "answer": 3,
+      "explanation": "Musk owns X, xAI and SpaceX's Starlink; Palantir was co-founded by Peter Thiel and is led by Alex Karp."
+     },
+     {
+      "n": 9,
+      "nta_n": 59,
+      "qid": "42558911405",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Stilwell Road connects which two places?",
+      "options": [
+       "Ledo-Kunming",
+       "Kolkata-Kunming",
+       "Kohima-Kunming",
+       "Aizwal-Kunming"
+      ],
+      "answer": 0,
+      "explanation": "The WWII Stilwell (Ledo) Road ran from Ledo in Assam through Myanmar to Kunming in China."
+     },
+     {
+      "n": 10,
+      "nta_n": 60,
+      "qid": "42558911406",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Moreh-Tamu border trading point is between which two countries?",
+      "options": [
+       "India-Myanmar",
+       "Bangladesh-Myanmar",
+       "India-Bangladesh",
+       "Bhutan-Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "Moreh (Manipur, India) and Tamu (Sagaing, Myanmar) form the main India-Myanmar border trade point."
+     },
+     {
+      "n": 11,
+      "nta_n": 61,
+      "qid": "42558911407",
+      "section": "Thinkers, Books & Authors",
+      "q": "Which of the following books is NOT written by Henry Kissinger?",
+      "options": [
+       "Diplomacy",
+       "World Order",
+       "White House Years",
+       "War by Other Means"
+      ],
+      "answer": 3,
+      "explanation": "War by Other Means: Geoeconomics and Statecraft is by Robert Blackwill and Jennifer Harris; the other three are Kissinger's."
+     },
+     {
+      "n": 12,
+      "nta_n": 62,
+      "qid": "42558911408",
+      "section": "International History & Chronology",
+      "q": "'Concert of Europe' included :",
+      "options": [
+       "Austria, Britain, France, Prussia and Russia",
+       "United Kingdom, France, Germany, Spain and Poland",
+       "Italy, Britain, Portugal, France and Ireland",
+       "European Union, United Kingdom, European Economic Community and NATO"
+      ],
+      "answer": 0,
+      "explanation": "The post-1815 Concert of Europe was led by Austria, Britain, Prussia and Russia, joined by France in 1818."
+     },
+     {
+      "n": 13,
+      "nta_n": 63,
+      "qid": "42558911409",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which Article of the UN Charter permits countries to use force for self-defence?",
+      "options": [
+       "Article 2",
+       "Article 13",
+       "Article 51",
+       "Article 41"
+      ],
+      "answer": 2,
+      "explanation": "Article 51 preserves the inherent right of individual or collective self-defence if an armed attack occurs."
+     },
+     {
+      "n": 14,
+      "nta_n": 64,
+      "qid": "42558911410",
+      "section": "West Asia",
+      "q": "Which among these countries is NOT a member of GCC?",
+      "options": [
+       "Saudi Arabia",
+       "Kuwait",
+       "Qatar",
+       "Yemen"
+      ],
+      "answer": 3,
+      "explanation": "The GCC (1981) comprises Saudi Arabia, Kuwait, Qatar, UAE, Bahrain and Oman; Yemen is not a member."
+     },
+     {
+      "n": 15,
+      "nta_n": 65,
+      "qid": "42558911411",
+      "section": "Africa",
+      "q": "When was the African Union (AU) launched?",
+      "options": [
+       "1963",
+       "1976",
+       "1999",
+       "2002"
+      ],
+      "answer": 3,
+      "explanation": "The AU was launched in Durban in July 2002, replacing the OAU (founded 1963); the 1999 Sirte Declaration called for it."
+     },
+     {
+      "n": 16,
+      "nta_n": 66,
+      "qid": "42558911412",
+      "section": "South Asia",
+      "q": "Which of the following countries is NOT a member of BIMSTEC ?",
+      "options": [
+       "Bangladesh",
+       "Myanmar",
+       "Bhutan",
+       "Maldives"
+      ],
+      "answer": 3,
+      "explanation": "BIMSTEC members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand; Maldives is not a member."
+     },
+     {
+      "n": 17,
+      "nta_n": 67,
+      "qid": "42558911413",
+      "section": "South Asia",
+      "q": "When did Nepal become Federal Democratic Republic ?",
+      "options": [
+       "2004",
+       "2006",
+       "2008",
+       "2010"
+      ],
+      "answer": 2,
+      "explanation": "Nepal's first Constituent Assembly abolished the monarchy and declared a federal democratic republic on 28 May 2008."
+     },
+     {
+      "n": 18,
+      "nta_n": 68,
+      "qid": "42558911414",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Indus Water Treaty of 1960 gives rights to Pakistan over which rivers ?",
+      "options": [
+       "Indus, Jhelum and Chenab",
+       "Ravi, Indus and Sutlej",
+       "Jhelum, Sutlej and Beas",
+       "Beas, Indus and Ravi"
+      ],
+      "answer": 0,
+      "explanation": "The treaty gives Pakistan the western rivers (Indus, Jhelum, Chenab) and India the eastern rivers (Ravi, Beas, Sutlej)."
+     },
+     {
+      "n": 19,
+      "nta_n": 69,
+      "qid": "42558911415",
+      "section": "South Asia",
+      "q": "Who was the first Field Marshal of Pakistan ?",
+      "options": [
+       "Ayub Khan",
+       "Yahya Khan",
+       "Pervez Musharraf",
+       "Asim Munir"
+      ],
+      "answer": 0,
+      "explanation": "Ayub Khan made himself Field Marshal in 1959; Asim Munir became the second in May 2025."
+     },
+     {
+      "n": 20,
+      "nta_n": 70,
+      "qid": "42558911416",
+      "section": "South Asia",
+      "q": "Yarlung Tsangpo river originates from :",
+      "options": [
+       "Bhutan",
+       "Myanmar",
+       "Tibet",
+       "Nepal"
+      ],
+      "answer": 2,
+      "explanation": "The Yarlung Tsangpo (Brahmaputra) rises from the Angsi glacier near Mansarovar in Tibet."
+     },
+     {
+      "n": 21,
+      "nta_n": 71,
+      "qid": "42558911417",
+      "section": "West Asia",
+      "q": "Which country is NOT part of I2U2?",
+      "options": [
+       "Indonesia",
+       "India",
+       "United States",
+       "UAE"
+      ],
+      "answer": 0,
+      "explanation": "I2U2 (2021-22) groups India, Israel, the UAE and the US; Indonesia is not part of it."
+     },
+     {
+      "n": 22,
+      "nta_n": 72,
+      "qid": "42558911418",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "When was Indo-Nepal Treaty of Peace and Friendship signed ?",
+      "options": [
+       "1947",
+       "1948",
+       "1950",
+       "1952"
+      ],
+      "answer": 2,
+      "explanation": "The India-Nepal Treaty of Peace and Friendship was signed on 31 July 1950."
+     },
+     {
+      "n": 23,
+      "nta_n": 73,
+      "qid": "42558911419",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who is the main proponent of the 'World Systems Theory' ?",
+      "options": [
+       "Barry Buzan",
+       "Kenneth Waltz",
+       "Immanuel Wallerstein",
+       "E.H.Carr"
+      ],
+      "answer": 2,
+      "explanation": "Immanuel Wallerstein developed world-systems theory (core, semi-periphery, periphery) in The Modern World-System (1974)."
+     },
+     {
+      "n": 24,
+      "nta_n": 74,
+      "qid": "42558911420",
+      "section": "South Asia",
+      "q": "When did Bhutan hold its first democratic election to its National Assembly ?",
+      "options": [
+       "2007",
+       "2008",
+       "2011",
+       "2015"
+      ],
+      "answer": 1,
+      "explanation": "Bhutan's first National Assembly election was held on 24 March 2008, won by the Druk Phuensum Tshogpa."
+     },
+     {
+      "n": 25,
+      "nta_n": 75,
+      "qid": "42558911421",
+      "section": "International History & Chronology",
+      "q": "Where was the first Afro-Asian Conference held ?",
+      "options": [
+       "Bandung",
+       "Belgrade",
+       "Cairo",
+       "New Delhi"
+      ],
+      "answer": 0,
+      "explanation": "The first Afro-Asian Conference was held at Bandung, Indonesia, in April 1955."
+     },
+     {
+      "n": 26,
+      "nta_n": 76,
+      "qid": "42558911422",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who is the author of Neo-colonialism: The Last Stage of Imperialism ?",
+      "options": [
+       "Lenin",
+       "Kwame Nkrumah",
+       "Che Guevara",
+       "Fidel Castro"
+      ],
+      "answer": 1,
+      "explanation": "Kwame Nkrumah of Ghana wrote Neo-Colonialism: The Last Stage of Imperialism (1965), echoing Lenin's title."
+     },
+     {
+      "n": 27,
+      "nta_n": 77,
+      "qid": "42558911423",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Under which treaty the European Union was established ?",
+      "options": [
+       "Maastricht Treaty",
+       "Copenhagen Treaty",
+       "Paris Treaty",
+       "Stockholm Treaty"
+      ],
+      "answer": 0,
+      "explanation": "The Maastricht Treaty (signed 1992, in force 1993) established the European Union."
+     },
+     {
+      "n": 28,
+      "nta_n": 78,
+      "qid": "42558911424",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which country is the newest member of NATO?",
+      "options": [
+       "Sweden",
+       "Bulgaria",
+       "Ukraine",
+       "Finland"
+      ],
+      "answer": 0,
+      "explanation": "Sweden joined NATO on 7 March 2024, after Finland (April 2023); Ukraine is not a member."
+     },
+     {
+      "n": 29,
+      "nta_n": 79,
+      "qid": "42558911425",
+      "section": "South Asia",
+      "q": "Which is NOT true of China-Pakistan Economic Corridor (CPEC) ?",
+      "options": [
+       "CPEC was launched in 2013",
+       "CPEC connects Xinxiang province of China with Gwadar port of Pakistan",
+       "CPEC is part of BRI",
+       "India has opposed CPEC"
+      ],
+      "answer": 0,
+      "explanation": "The key treats the launch date as wrong: CPEC was proposed in 2013 but formally launched in April 2015 during Xi Jinping's visit to Pakistan."
+     },
+     {
+      "n": 30,
+      "nta_n": 80,
+      "qid": "42558911426",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who is the proponent of 'Heartland Theory'?",
+      "options": [
+       "A.T. Mahan",
+       "Halford Mackinder",
+       "Henry Kissinger",
+       "Carl Von Clausewitz"
+      ],
+      "answer": 1,
+      "explanation": "Halford Mackinder put forward the Heartland theory in 'The Geographical Pivot of History' (1904); Mahan stressed sea power."
+     },
+     {
+      "n": 31,
+      "nta_n": 81,
+      "qid": "42558911427",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which are the two multilateral financial institutions that emerged out of the Bretton Woods Conference ?",
+      "options": [
+       "UNCTAD and World Bank",
+       "IMF and WTO",
+       "IMF and World Bank",
+       "IMF and ADB"
+      ],
+      "answer": 2,
+      "explanation": "The 1944 Bretton Woods Conference created the IMF and the IBRD (World Bank)."
+     },
+     {
+      "n": 32,
+      "nta_n": 82,
+      "qid": "42558911428",
+      "section": "Americas",
+      "q": "The 'Monroe Doctrine' is concerned with :",
+      "options": [
+       "U.S. preeminence in the Western Hemisphere",
+       "Hollywood's domination in the world cinema",
+       "Domination of U.S. dollar in the world economy",
+       "A war doctrine of U.S. in the Pacific Theatre during the Second World War"
+      ],
+      "answer": 0,
+      "explanation": "The Monroe Doctrine (1823) warned European powers against intervening in the Americas, asserting US preeminence in the Western Hemisphere."
+     },
+     {
+      "n": 33,
+      "nta_n": 83,
+      "qid": "42558911429",
+      "section": "International History & Chronology",
+      "q": "Westphalian World Order principally emphasizes :",
+      "options": [
+       "State sovereignty",
+       "Western supremacy",
+       "European dominance",
+       "Role of Church"
+      ],
+      "answer": 0,
+      "explanation": "The Peace of Westphalia (1648) is associated with sovereign, territorial states and non-interference in internal affairs."
+     },
+     {
+      "n": 34,
+      "nta_n": 84,
+      "qid": "42558911430",
+      "section": "West Asia",
+      "q": "Balfour Declaration is concerned with :",
+      "options": [
+       "National home for the Palestinians",
+       "National home for the Jewish people",
+       "Nationalization of Suez Canal",
+       "National home for the Irish people"
+      ],
+      "answer": 1,
+      "explanation": "The Balfour Declaration (1917) declared British support for a national home for the Jewish people in Palestine."
+     },
+     {
+      "n": 35,
+      "nta_n": 85,
+      "qid": "42558911431",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "When did India announce 'Connect Central Asia' Policy ?",
+      "options": [
+       "2010",
+       "2012",
+       "2014",
+       "2016"
+      ],
+      "answer": 1,
+      "explanation": "India's Connect Central Asia policy was announced in June 2012 at Bishkek, Kyrgyzstan."
+     },
+     {
+      "n": 36,
+      "nta_n": 86,
+      "qid": "42558911432",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which countries are part of South Caucasus ?",
+      "options": [
+       "Azerbaijan, Armenia, Georgia",
+       "Ukraine, Belarus, Turkey",
+       "Azerbaijan, Uzbekistan, Turkmenistan",
+       "Armenia, Uzbekistan, Tajikistan"
+      ],
+      "answer": 0,
+      "explanation": "The South Caucasus comprises Armenia, Azerbaijan and Georgia."
+     },
+     {
+      "n": 37,
+      "nta_n": 87,
+      "qid": "42558911433",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "ASEAN-Plus countries include :",
+      "options": [
+       "Laos, Japan, North Korea",
+       "India, US, Australia",
+       "Myanmar, Laos, China",
+       "China, Japan, South Korea"
+      ],
+      "answer": 3,
+      "explanation": "ASEAN Plus Three adds China, Japan and South Korea to the ten ASEAN members."
+     },
+     {
+      "n": 38,
+      "nta_n": 88,
+      "qid": "42558911434",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following countries is not a member of SCO :",
+      "options": [
+       "Kazakhstan",
+       "China",
+       "India",
+       "Turkey"
+      ],
+      "answer": 3,
+      "explanation": "Turkey is only a dialogue partner of the SCO; Kazakhstan, China and India are full members."
+     },
+     {
+      "n": 39,
+      "nta_n": 89,
+      "qid": "42558911435",
+      "section": "South Asia",
+      "q": "Which amendment of the Bangladesh Constitution scrapped the caretaker government?",
+      "options": [
+       "14th Amendment",
+       "5th Amendment",
+       "15th Amendment",
+       "16th Amendment"
+      ],
+      "answer": 2,
+      "explanation": "The Fifteenth Amendment (2011) abolished the non-party caretaker government system."
+     },
+     {
+      "n": 40,
+      "nta_n": 90,
+      "qid": "42558911436",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which country is NOT in the FATF's 'black list' ?",
+      "options": [
+       "North Korea",
+       "Iran",
+       "Myanmar",
+       "Pakistan"
+      ],
+      "answer": 3,
+      "explanation": "The FATF black list (high-risk jurisdictions subject to a call for action) has North Korea, Iran and Myanmar; Pakistan left the grey list in 2022."
+     },
+     {
+      "n": 41,
+      "nta_n": 91,
+      "qid": "42558911437",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following on the basis of their year of establishment :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, C, A, D",
+       "B, A, C, D",
+       "A, D, B, C",
+       "B, D, A, C"
+      ],
+      "items": [
+       [
+        "A",
+        "SAARC"
+       ],
+       [
+        "B",
+        "ASEAN"
+       ],
+       [
+        "C",
+        "SCO"
+       ],
+       [
+        "D",
+        "GCC"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "ASEAN 1967, GCC 1981, SAARC 1985, SCO 2001: B, D, A, C."
+     },
+     {
+      "n": 42,
+      "nta_n": 92,
+      "qid": "42558911438",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Chronologically arrange the following treaties based on the year of signing.\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, C, A, D",
+       "A, B, D, C",
+       "A, D, B, C",
+       "B, D, A, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Outer Space Treaty"
+       ],
+       [
+        "B",
+        "NPT"
+       ],
+       [
+        "C",
+        "CTBT"
+       ],
+       [
+        "D",
+        "INF Treaty"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Outer Space Treaty 1967, NPT 1968, INF Treaty 1987, CTBT 1996: A, B, D, C."
+     },
+     {
+      "n": 43,
+      "nta_n": 93,
+      "qid": "42558911439",
+      "section": "International History & Chronology",
+      "q": "Chronologically arrange the following treaties.\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, C, A, D",
+       "A, B, D, C",
+       "A, D, B, C",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "ANZUS"
+       ],
+       [
+        "B",
+        "SEATO"
+       ],
+       [
+        "C",
+        "NATO"
+       ],
+       [
+        "D",
+        "Warsaw"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "NATO 1949, ANZUS 1951, SEATO 1954, Warsaw Pact 1955: C, A, B, D."
+     },
+     {
+      "n": 44,
+      "nta_n": 94,
+      "qid": "42558911440",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Chronologically arrange the following :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, C, A, D",
+       "A, B, C, D",
+       "A, D, B, C",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Montreal Protocol"
+       ],
+       [
+        "B",
+        "Rio Conference"
+       ],
+       [
+        "C",
+        "Kyoto Protocol"
+       ],
+       [
+        "D",
+        "COP 29"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Montreal Protocol 1987, Rio Conference 1992, Kyoto Protocol 1997, COP 29 (Baku) 2024: A, B, C, D."
+     },
+     {
+      "n": 45,
+      "nta_n": 95,
+      "qid": "42558911441",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Chronologically arrange the following :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, D, C",
+       "A, B, C, D",
+       "B, D, A, C",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Universal Declaration of Human Rights"
+       ],
+       [
+        "B",
+        "International Covenant of Civil and Political Rights"
+       ],
+       [
+        "C",
+        "Convention on the Rights of Child"
+       ],
+       [
+        "D",
+        "Convention on Elimination of Discrimination against Women"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "UDHR 1948, ICCPR 1966, CEDAW 1979, CRC 1989: A, B, D, C."
+     },
+     {
+      "n": 46,
+      "nta_n": 96,
+      "qid": "42558911442",
+      "section": "International History & Chronology",
+      "q": "Chronologically arrange the following countries based on their year of independence.\nChoose the correct answer from the options given below :",
+      "options": [
+       "D, A, C, B",
+       "A, B, C, D",
+       "B, D, A, C",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Burma"
+       ],
+       [
+        "B",
+        "Zimbabwe"
+       ],
+       [
+        "C",
+        "Guinea"
+       ],
+       [
+        "D",
+        "Syria"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Syria 1946, Burma 1948, Guinea 1958, Zimbabwe 1980: D, A, C, B."
+     },
+     {
+      "n": 47,
+      "nta_n": 97,
+      "qid": "42558911443",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Chronologially arrange the following French presidents based on their presidencies :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, D, C, B",
+       "A, B, D, C",
+       "B, D, A, C",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Georges Pompidou"
+       ],
+       [
+        "B",
+        "Valery d'Estaing"
+       ],
+       [
+        "C",
+        "Nicholas Sarkozy"
+       ],
+       [
+        "D",
+        "Jacques Chirac"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Pompidou (1969-74), Giscard d'Estaing (1974-81), Chirac (1995-2007), Sarkozy (2007-12): A, B, D, C."
+     },
+     {
+      "n": 48,
+      "nta_n": 98,
+      "qid": "42558911444",
+      "section": "International History & Chronology",
+      "q": "Chronologially arrange the following wars :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, D, B, C",
+       "A, B, D, C",
+       "B, C, A, D",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Russo-Japanese War"
+       ],
+       [
+        "B",
+        "Yom Kippur War"
+       ],
+       [
+        "C",
+        "Falklands War"
+       ],
+       [
+        "D",
+        "Italo-Ethiopian War"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Russo-Japanese War 1904-05, Italo-Ethiopian War 1935-36, Yom Kippur War 1973, Falklands War 1982: A, D, B, C."
+     },
+     {
+      "n": 49,
+      "nta_n": 99,
+      "qid": "42558911445",
+      "section": "International History & Chronology",
+      "q": "Chronologially arrange the following canals based on the year of their opening :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, D, C, A",
+       "A, B, D, C",
+       "B, C, A, D",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Panama Canal"
+       ],
+       [
+        "B",
+        "Suez Canal"
+       ],
+       [
+        "C",
+        "Kiel Canal"
+       ],
+       [
+        "D",
+        "Corinth Canal"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Suez 1869, Corinth 1893, Kiel 1895, Panama 1914: B, D, C, A."
+     },
+     {
+      "n": 50,
+      "nta_n": 100,
+      "qid": "42558911446",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Chronologially arrange the following former UN Secretary Generals :\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, D, C, A",
+       "A, B, C, D",
+       "B, C, A, D",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Trygve Lie"
+       ],
+       [
+        "B",
+        "Dag Hammarskjold"
+       ],
+       [
+        "C",
+        "U Thant"
+       ],
+       [
+        "D",
+        "Javier Perez de Cuellar"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Trygve Lie (1946-52), Dag Hammarskjold (1953-61), U Thant (1961-71), Javier Perez de Cuellar (1982-91): A, B, C, D."
+     },
+     {
+      "n": 51,
+      "nta_n": 101,
+      "qid": "42558911447",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Chronologically arrange the following persons in the order of their service as external affairs ministers :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, B, C, D",
+       "A, C, B, D",
+       "D, A, B, C",
+       "B, C, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "M.C. Chagla"
+       ],
+       [
+        "B",
+        "Y.B. Chavan"
+       ],
+       [
+        "C",
+        "Bali Ram Bhagat"
+       ],
+       [
+        "D",
+        "Madhav Singh Solanki"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "M.C. Chagla (1966-67), Y.B. Chavan (1974-77), Bali Ram Bhagat (1985-86), Madhav Singh Solanki (1991-92): A, B, C, D."
+     },
+     {
+      "n": 52,
+      "nta_n": 102,
+      "qid": "42558911448",
+      "section": "International History & Chronology",
+      "q": "Chronologically arrange the following NAM Summits :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C, D, B",
+       "B, A, C, D",
+       "D, A, B, C",
+       "C, D, A, B"
+      ],
+      "items": [
+       [
+        "A",
+        "Lusaka Summit"
+       ],
+       [
+        "B",
+        "Cairo Summit"
+       ],
+       [
+        "C",
+        "Colombo Summit"
+       ],
+       [
+        "D",
+        "Havana Summit"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Cairo 1964, Lusaka 1970, Colombo 1976, Havana 1979: B, A, C, D."
+     },
+     {
+      "n": 53,
+      "nta_n": 103,
+      "qid": "42558911449",
+      "section": "Americas",
+      "q": "Chronologically arrange the following U.S. Presidencies :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A, C, D, B",
+       "B, A, C, D",
+       "D, A, B, C",
+       "A, D, C, B"
+      ],
+      "items": [
+       [
+        "A",
+        "James Monroe"
+       ],
+       [
+        "B",
+        "Herbert Hoover"
+       ],
+       [
+        "C",
+        "William Howard Taft"
+       ],
+       [
+        "D",
+        "Abraham Lincoln"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "James Monroe (1817-25), Abraham Lincoln (1861-65), William Howard Taft (1909-13), Herbert Hoover (1929-33): A, D, C, B."
+     },
+     {
+      "n": 54,
+      "nta_n": 104,
+      "qid": "42558911450",
+      "section": "International History & Chronology",
+      "q": "Chronologically arrange the following treaties/agreements/pacts:\nChoose the correct answer from the options given below :",
+      "options": [
+       "B, A, D, C",
+       "C, A, B, D",
+       "D, C, B, D",
+       "A, D, C, B"
+      ],
+      "items": [
+       [
+        "A",
+        "Treaty of Versailles"
+       ],
+       [
+        "B",
+        "Sykes-Picot Agreement"
+       ],
+       [
+        "C",
+        "Kellogg-Briand Pact"
+       ],
+       [
+        "D",
+        "Treaty of Lausanne"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Sykes-Picot 1916, Versailles 1919, Lausanne 1923, Kellogg-Briand 1928: B, A, D, C."
+     },
+     {
+      "n": 55,
+      "nta_n": 105,
+      "qid": "42558911451",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Chronologically arrange the following countries based on the year of their first nuclear test :\nChoose the correct answer from the options given below :",
+      "options": [
+       "C, D, A, B",
+       "C, B, D, A",
+       "C, A, B, D",
+       "C, B, A, D"
+      ],
+      "items": [
+       [
+        "A",
+        "France"
+       ],
+       [
+        "B",
+        "UK"
+       ],
+       [
+        "C",
+        "USSR"
+       ],
+       [
+        "D",
+        "China"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "USSR 1949, UK 1952, France 1960, China 1964: C, B, A, D."
+     },
+     {
+      "n": 56,
+      "nta_n": 106,
+      "qid": "42558911452",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which among the following are true?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and D Only",
+       "A, B and C Only",
+       "B, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "First chair of international politics was founded at the University of Wales in 1919"
+       ],
+       [
+        "B",
+        "The chair of international politics is named after Woodrow Wilson"
+       ],
+       [
+        "C",
+        "The first occupant of the Woodrow Wilson chair was Alfred Zimmern"
+       ],
+       [
+        "D",
+        "The second occupant of the Woodrow Wilson chair was Hans J. Morgenthou"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The Woodrow Wilson Chair at Aberystwyth (University of Wales), founded 1919, was first held by Alfred Zimmern; the second holder was C.K. Webster, not Morgenthau."
+     },
+     {
+      "n": 57,
+      "nta_n": 107,
+      "qid": "42558911453",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which among the following are true about India's first area studies programme?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "A, B and D Only",
+       "B, C and D Only",
+       "B and C Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The programme was established in 1955"
+       ],
+       [
+        "B",
+        "The programme was established in Delhi University"
+       ],
+       [
+        "C",
+        "The programme's objective was to promote research on South Asia"
+       ],
+       [
+        "D",
+        "The programme's objective was to promote research on Africa"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "India's first area studies programme was the Department of African Studies at Delhi University, set up in 1955 to promote research on Africa."
+     },
+     {
+      "n": 58,
+      "nta_n": 108,
+      "qid": "42558911454",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Which of the following are true of Asia Pacific Economic Cooperation (APEC) ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A, B and C Only",
+       "A, B, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "APEC was established in 1989"
+       ],
+       [
+        "B",
+        "APEC is headquartered in Singapore"
+       ],
+       [
+        "C",
+        "US is a member of APEC"
+       ],
+       [
+        "D",
+        "APEC has 15 members"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "APEC was set up in 1989, has its secretariat in Singapore and includes the US; it has 21 member economies, not 15."
+     },
+     {
+      "n": 59,
+      "nta_n": 109,
+      "qid": "42558911455",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following are true of Chemical Weapons Convention (CWC) ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A, B and C Only",
+       "B, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "CWC was signed in 2003"
+       ],
+       [
+        "B",
+        "CWC comprises a preamble, 24 articles and three annexes"
+       ],
+       [
+        "C",
+        "CWC has 'challenge inspection' provision whereby any State Party in doubt about another State Party's compliance can request a surprise inspection"
+       ],
+       [
+        "D",
+        "CWC has a verification regime for certain toxic chemicals and their precursors"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The CWC was signed in 1993 (in force 1997), so A is false; it has a preamble, 24 articles and three annexes, challenge inspections and a verification regime for scheduled chemicals."
+     },
+     {
+      "n": 60,
+      "nta_n": 110,
+      "qid": "42558911456",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which of the following are true of Morton Kaplan's models of international system ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "A, B and D Only",
+       "B, C and D Only",
+       "A, B, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Universal International System"
+       ],
+       [
+        "B",
+        "Hierarchical International System"
+       ],
+       [
+        "C",
+        "Multipolar system"
+       ],
+       [
+        "D",
+        "The Unit Veto system"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Kaplan's six models are balance of power, loose bipolar, tight bipolar, universal, hierarchical and unit veto; 'multipolar system' is not one of his named models."
+     },
+     {
+      "n": 61,
+      "nta_n": 111,
+      "qid": "42558911457",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which of the following are true ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "C and D Only",
+       "A, B and C only"
+      ],
+      "items": [
+       [
+        "A",
+        "Communication approach in international relations was developed by Karl Deutsch"
+       ],
+       [
+        "B",
+        "Richard Snyder is associated with decision making approach in international relations"
+       ],
+       [
+        "C",
+        "E. H. Carr is a leading expert of neo liberal approach in international relations"
+       ],
+       [
+        "D",
+        "Reinhold Niebuhr is associated with Marxist approach in international relations"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Karl Deutsch developed the communication approach and Richard Snyder the decision-making approach; E.H. Carr was a classical realist and Niebuhr a Christian realist."
+     },
+     {
+      "n": 62,
+      "nta_n": 112,
+      "qid": "42558911458",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who among the following scholars are associated with post-structuralist approach to international relations?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "Richard Ashley"
+       ],
+       [
+        "B",
+        "James Der Derian"
+       ],
+       [
+        "C",
+        "AFK Organski"
+       ],
+       [
+        "D",
+        "Max Weber"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Richard Ashley and James Der Derian are leading post-structuralists; Organski (power transition) and Weber (classical sociology) are not."
+     },
+     {
+      "n": 63,
+      "nta_n": 113,
+      "qid": "42558911459",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who among the following are the scholars on neo-functionalism in international relations?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "A and B Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Ernst B Hass"
+       ],
+       [
+        "B",
+        "Leon Lindberg"
+       ],
+       [
+        "C",
+        "George Kennan"
+       ],
+       [
+        "D",
+        "Keneth W Thompson"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Ernst B. Haas and Leon Lindberg developed neo-functionalism (spillover in European integration); Kennan and Thompson were realists."
+     },
+     {
+      "n": 64,
+      "nta_n": 114,
+      "qid": "42558911460",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following groups have been declared as terrorist organisations by the Indian Ministry of Home Affairs?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "Al-Umar-Mujaheedin"
+       ],
+       [
+        "B",
+        "Khalistan Commando Force"
+       ],
+       [
+        "C",
+        "Kangleipak Communist Party"
+       ],
+       [
+        "D",
+        "Akhil Bharat Nepali Ekta Samaj"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "All four (Al-Umar-Mujahideen, Khalistan Commando Force, Kangleipak Communist Party and Akhil Bharat Nepali Ekta Samaj) are on the MHA's list of banned terrorist organisations under UAPA."
+     },
+     {
+      "n": 65,
+      "nta_n": 115,
+      "qid": "42558911461",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following states of India share border with Myanmar?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A, B and C Only",
+       "A, B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Arunachal Pradesh"
+       ],
+       [
+        "B",
+        "Mizoram"
+       ],
+       [
+        "C",
+        "Meghalaya"
+       ],
+       [
+        "D",
+        "Tripura"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Arunachal Pradesh, Nagaland, Manipur and Mizoram border Myanmar; Meghalaya and Tripura do not."
+     },
+     {
+      "n": 66,
+      "nta_n": 116,
+      "qid": "42558911462",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following are true of IMF?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and D Only",
+       "A, B and C Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "IMF was established in 1946"
+       ],
+       [
+        "B",
+        "The headquarter of IMF is in Washington DC"
+       ],
+       [
+        "C",
+        "Paris Conference led to establishment of IMF"
+       ],
+       [
+        "D",
+        "Camille Gutt is the first Managing Director of IMF"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The IMF is headquartered in Washington DC and Camille Gutt was its first Managing Director; it came into being in December 1945 out of the Bretton Woods (not Paris) conference."
+     },
+     {
+      "n": 67,
+      "nta_n": 117,
+      "qid": "42558911463",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following are true of G-20?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A, B and C Only",
+       "B, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "G-20 was established in 1999"
+       ],
+       [
+        "B",
+        "G-20 does not have a secretariat"
+       ],
+       [
+        "C",
+        "First G-20 summit was held 2008"
+       ],
+       [
+        "D",
+        "15th G-20 summit was held in UAE"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The G20 was set up in 1999, has no permanent secretariat and held its first leaders' summit in 2008; the 15th summit (2020) was hosted virtually by Saudi Arabia, not the UAE."
+     },
+     {
+      "n": 68,
+      "nta_n": 118,
+      "qid": "42558911464",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following are true of Trusteeship Council (TC) ?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "Trusteeship Council suspended its operations in 1994"
+       ],
+       [
+        "B",
+        "Palau was the last UN Trust territory to gain independence"
+       ],
+       [
+        "C",
+        "East Timor was part of UN Trust Territory"
+       ],
+       [
+        "D",
+        "Trusteeship Council consisted of five permanent members of the UN Security Council"
+       ]
+      ],
+      "answer": 0,
+      "dropped": true,
+      "explanation": "NTA dropped this question; A (suspension in 1994) and B (Palau as the last trust territory) are true and East Timor was never a trust territory, but D is ambiguous because the TC's membership by 1994 was reduced to the five permanent members."
+     },
+     {
+      "n": 69,
+      "nta_n": 119,
+      "qid": "42558911465",
+      "section": "International History & Chronology",
+      "q": "Which of the following are true of World War II?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "A, B and C Only",
+       "C, B and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "World War II ended in 1945"
+       ],
+       [
+        "B",
+        "Axis Power consisted of Germany, Japan and Italy"
+       ],
+       [
+        "C",
+        "France, Great Britain, US, Soviet Union and Spain were part of the Allied Force"
+       ],
+       [
+        "D",
+        "Woodrow Wilson was the president of the US during World War II"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "WWII ended in 1945 and the Axis was Germany, Japan and Italy; Spain stayed out of the Allies and Franklin D. Roosevelt (not Wilson) was the US President."
+     },
+     {
+      "n": 70,
+      "nta_n": 120,
+      "qid": "42558911466",
+      "section": "International History & Chronology",
+      "q": "Which of the following are true of Cuban Missile Crisis?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and B Only",
+       "A, B and C Only",
+       "C, B and D Only",
+       "A, B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Cuban Missile crisis occurred in 1962"
+       ],
+       [
+        "B",
+        "Kennedy was the US President during the crisis"
+       ],
+       [
+        "C",
+        "Brezhnev was the leader of the USSR during the crisis"
+       ],
+       [
+        "D",
+        "Cuban Missile crisis followed the Bay of Pigs invasion"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The crisis of October 1962 under President Kennedy followed the failed Bay of Pigs invasion (1961); the Soviet leader was Khrushchev, not Brezhnev."
+     },
+     {
+      "n": 71,
+      "nta_n": 121,
+      "qid": "42558911467",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following are true of India's nuclear doctrine?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B, C and D",
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Building and maintaining a minimum credible nuclear deterrence"
+       ],
+       [
+        "B",
+        "Non-use of nuclear weapons against non-nuclear weapons states"
+       ],
+       [
+        "C",
+        "Nuclear retaliation attacks can be authorized by the civilian political leadership through the Nuclear Command Authority"
+       ],
+       [
+        "D",
+        "Nuclear retaliation to a 1st strike will be massive and designed to inflict unacceptable damage"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The key accepts B, C and D: non-use against non-nuclear weapon states, authorisation of retaliation by the civilian political leadership through the NCA, and massive retaliation causing unacceptable damage; it treats A as not matching the 2003 wording ('building and maintaining a credible minimum deterrent')."
+     },
+     {
+      "n": 72,
+      "nta_n": 122,
+      "qid": "42558911468",
+      "section": "West Asia",
+      "q": "Which of the following are true of OPEC?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, B and D Only",
+       "B, C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "OPEC was formed in 1960"
+       ],
+       [
+        "B",
+        "OPEC was formed by five oil-producing countries"
+       ],
+       [
+        "C",
+        "OPEC headquarter moved to Vienna in 1965"
+       ],
+       [
+        "D",
+        "Russia became a member of OPEC in 1992"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "OPEC was founded in 1960 (Baghdad) by five oil producers and moved its headquarters from Geneva to Vienna in 1965; Russia has never been a member (it joined OPEC+ in 2016)."
+     },
+     {
+      "n": 73,
+      "nta_n": 123,
+      "qid": "42558911469",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following are related to cyber security threats?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A, B, C Only",
+       "A, B and D Only",
+       "B, C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "Cyberware"
+       ],
+       [
+        "B",
+        "Malware"
+       ],
+       [
+        "C",
+        "Phishing"
+       ],
+       [
+        "D",
+        "Ransomware"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Malware, phishing and ransomware are recognised cyber security threats; 'cyberware' is not a threat category."
+     },
+     {
+      "n": 74,
+      "nta_n": 124,
+      "qid": "42558911470",
+      "section": "Contemporary International Developments",
+      "q": "Which of the following are true of ISRO's 101st launch mission?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and C Only",
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "The mission was launched on 18 May 2025"
+       ],
+       [
+        "B",
+        "The mission involved launch of EOS-09 satellite aboard the PSLV-61"
+       ],
+       [
+        "C",
+        "The mission was not successful"
+       ],
+       [
+        "D",
+        "After the launch, problem was observed in the 4th stage of the flight"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "PSLV-C61 carrying EOS-09 was launched on 18 May 2025 and failed; the problem arose in the third stage, not the fourth, so D is false."
+     },
+     {
+      "n": 75,
+      "nta_n": 125,
+      "qid": "42558911471",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Which of the following are true about Quad?\nChoose the most appropriate answer from the options given below :",
+      "options": [
+       "A and C Only",
+       "C and D Only",
+       "B, C and D Only",
+       "A, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Quad is a grouping of four countries, namely, India, US, Japan and Australia"
+       ],
+       [
+        "B",
+        "The stated objective of Quad is to counter the Chinese influence in the Indo-Pacific"
+       ],
+       [
+        "C",
+        "The first in-person Quad Leaders' Summit was held in 2021 in Washington DC"
+       ],
+       [
+        "D",
+        "India is the host country for Quad Leaders' Summit in 2025"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The Quad is India, US, Japan and Australia; the first in-person leaders' summit was in Washington in September 2021 and India is the 2025 host. Countering China is not its stated objective."
+     },
+     {
+      "n": 76,
+      "nta_n": 126,
+      "qid": "42558911472",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-I, D-II",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-IV, C-II, D-I",
+       "A-I, B-III, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Country)",
+        "List-II (External Intelligence Agency)"
+       ],
+       "left": [
+        "North Korea",
+        "UK",
+        "Germany",
+        "Afghanistan"
+       ],
+       "right": [
+        "GDI",
+        "RGB",
+        "MI6",
+        "BND"
+       ]
+      },
+      "answer": 1,
+      "explanation": "North Korea's Reconnaissance General Bureau (II), UK's MI6 (III), Germany's BND (IV), Afghanistan's GDI (I)."
+     },
+     {
+      "n": 77,
+      "nta_n": 127,
+      "qid": "42558911473",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-I, D-II",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-III, C-II, D-IV",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Books)"
+       ],
+       "left": [
+        "Edward Said",
+        "Noam Chomsky",
+        "Michel Foucault",
+        "Samir Amin"
+       ],
+       "right": [
+        "Power",
+        "Only People Make Their Own History",
+        "Hegemony or Survival: America's Quest for Global Dominance",
+        "Orientalism"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Said wrote Orientalism (IV), Chomsky Hegemony or Survival (III), Foucault Power (I) and Samir Amin Only People Make Their Own History (II)."
+     },
+     {
+      "n": 78,
+      "nta_n": 128,
+      "qid": "42558911474",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-II, D-I",
+       "A-III, B-I, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Books)"
+       ],
+       "left": [
+        "Simone de Beauvoir",
+        "Cynthia Enloe",
+        "Mahasweta Devi",
+        "Gayatri Chakravorty Spivak"
+       ],
+       "right": [
+        "Outside in the Teaching Machine",
+        "The Second Sex",
+        "Bananas, Beaches and Bases: Making Feminist Sense of International Politics",
+        "Aranyar Adhikar (The Right of Forest)"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Beauvoir wrote The Second Sex (II), Enloe Bananas, Beaches and Bases (III), Mahasweta Devi Aranyer Adhikar (IV) and Spivak Outside in the Teaching Machine (I)."
+     },
+     {
+      "n": 79,
+      "nta_n": 129,
+      "qid": "42558911475",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-II, C-III, D-I",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Regional Organisation/Association)",
+        "List-II (Location of the Secretariat)"
+       ],
+       "left": [
+        "SAARC",
+        "BIMSTEC",
+        "SCO",
+        "ASEAN"
+       ],
+       "right": [
+        "Bangladesh",
+        "Indonesia",
+        "Nepal",
+        "China"
+       ]
+      },
+      "answer": 1,
+      "explanation": "SAARC secretariat is in Kathmandu, Nepal (III); BIMSTEC in Dhaka, Bangladesh (I); SCO in Beijing, China (IV); ASEAN in Jakarta, Indonesia (II)."
+     },
+     {
+      "n": 80,
+      "nta_n": 130,
+      "qid": "42558911476",
+      "section": "Contemporary International Developments",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (River)",
+        "List-II (Country of Origin)"
+       ],
+       "left": [
+        "Karun",
+        "Amazon",
+        "Volga",
+        "Mahaweli"
+       ],
+       "right": [
+        "Sri Lanka",
+        "Russia",
+        "Peru",
+        "Iran"
+       ]
+      },
+      "answer": 2,
+      "explanation": "The Karun rises in Iran (IV), the Amazon in Peru (III), the Volga in Russia (II) and the Mahaweli in Sri Lanka (I)."
+     },
+     {
+      "n": 81,
+      "nta_n": 131,
+      "qid": "42558911477",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-IV, C-II, D-III",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-I, C-II, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Missile)",
+        "List-II (Country of Manufacture)"
+       ],
+       "left": [
+        "Prithvi",
+        "Harpoon",
+        "Pongae",
+        "Dongfeng"
+       ],
+       "right": [
+        "China",
+        "North Korea",
+        "United States",
+        "India"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Prithvi is Indian (IV), Harpoon American (III), Pongae North Korean (II) and Dongfeng Chinese (I)."
+     },
+     {
+      "n": 82,
+      "nta_n": 132,
+      "qid": "42558911478",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-I, C-II, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Place of Protest)",
+        "List-II (Country)"
+       ],
+       "left": [
+        "Tahrir Square",
+        "Pearl Square",
+        "Tiananmen Square",
+        "Revolution Square"
+       ],
+       "right": [
+        "Romania",
+        "Egypt",
+        "Bahrain",
+        "China"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Tahrir Square is in Cairo, Egypt (II); Pearl Square in Manama, Bahrain (III); Tiananmen Square in Beijing, China (IV); Revolution Square in Bucharest, Romania (I)."
+     },
+     {
+      "n": 83,
+      "nta_n": 133,
+      "qid": "42558911479",
+      "section": "Contemporary International Developments",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-IV, B-III, C-I, D-II",
+       "A-III, B-II, C-IV, D-I",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Nobel Laureate)",
+        "List-II (Country)"
+       ],
+       "left": [
+        "Narges Mohammadi",
+        "Nihon Hidankyo",
+        "Linus Carl Pauling",
+        "Albert Luthuli"
+       ],
+       "right": [
+        "Japan",
+        "United States",
+        "South Africa",
+        "Iran"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Narges Mohammadi is Iranian (IV), Nihon Hidankyo Japanese (I), Linus Pauling American (II) and Albert Luthuli South African (III)."
+     },
+     {
+      "n": 84,
+      "nta_n": 134,
+      "qid": "42558911480",
+      "section": "Political Theory & Thought",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-II, C-IV, D-I",
+       "A-IV, B-III, C-I, D-II",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Thinker)",
+        "List-II (Concept/Ideas)"
+       ],
+       "left": [
+        "Antonio Gramsci",
+        "Karl Marx",
+        "Immanuel Kant",
+        "Nicholas Spykman"
+       ],
+       "right": [
+        "Rimland Theory",
+        "Hegemony",
+        "Historical Materialism",
+        "Perpetual Peace"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Gramsci: hegemony (II); Marx: historical materialism (III); Kant: perpetual peace (IV); Spykman: Rimland theory (I)."
+     },
+     {
+      "n": 85,
+      "nta_n": 135,
+      "qid": "42558911481",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-II, C-III, D-I",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-II, C-III, D-IV",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Radical Group)",
+        "List-II (Primary Base)"
+       ],
+       "left": [
+        "Hezbollah",
+        "Hamas",
+        "Boko Haram",
+        "Al Shabaab"
+       ],
+       "right": [
+        "Somalia",
+        "Nigeria",
+        "Gaza",
+        "Lebanon"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Hezbollah is based in Lebanon (IV), Hamas in Gaza (III), Boko Haram in Nigeria (II) and Al Shabaab in Somalia (I)."
+     },
+     {
+      "n": 86,
+      "nta_n": 136,
+      "qid": "42558911482",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-I, C-II, D-IV",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Nuclear Arms Control Agreement)",
+        "List-II (Purpose)"
+       ],
+       "left": [
+        "SALT – I",
+        "START – I",
+        "PTBT",
+        "NPT"
+       ],
+       "right": [
+        "Limits strategic nuclear weapons",
+        "Limits the number of nuclear warheads and delivery systems",
+        "Bans atmospheric, underwater and outer-space nuclear tests",
+        "Prohibits acquisition of nuclear weapons by non-nuclear states"
+       ]
+      },
+      "answer": 3,
+      "explanation": "SALT-I limited strategic nuclear weapons (I); START-I limited warheads and delivery systems (II); the PTBT banned tests in the atmosphere, underwater and outer space (III); the NPT bars acquisition by non-nuclear states (IV)."
+     },
+     {
+      "n": 87,
+      "nta_n": 137,
+      "qid": "42558911483",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-IV, B-III, C-I, D-II",
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-III, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Country)",
+        "List-II (Term of Lower House)"
+       ],
+       "left": [
+        "United States",
+        "Canada",
+        "Argentina",
+        "Mexico"
+       ],
+       "right": [
+        "3 years",
+        "2years",
+        "5 years",
+        "4 years"
+       ]
+      },
+      "answer": 3,
+      "explanation": "The US House of Representatives has a 2-year term (II), Canada's House of Commons up to 5 years (III), Argentina's Chamber of Deputies 4 years (IV) and Mexico's Chamber of Deputies 3 years (I)."
+     },
+     {
+      "n": 88,
+      "nta_n": 138,
+      "qid": "42558911484",
+      "section": "Contemporary International Developments",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-IV, C-I, D-III",
+       "A-II, B-III, C-I, D-IV",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Island Country)",
+        "List-II (Location)"
+       ],
+       "left": [
+        "Mauritius",
+        "Fiji",
+        "Bahamas",
+        "Cyprus"
+       ],
+       "right": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Mediterranean",
+        "Pacific Ocean"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Mauritius is in the Indian Ocean (II), Fiji in the Pacific (IV), the Bahamas in the Atlantic (I) and Cyprus in the Mediterranean (III)."
+     },
+     {
+      "n": 89,
+      "nta_n": 139,
+      "qid": "42558911485",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-I, C-II, D-IV",
+       "A-II, B-IV, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Country)",
+        "List-II (Capital)"
+       ],
+       "left": [
+        "Kyrgyzstan",
+        "Uzbekistan",
+        "Turkmenistan",
+        "Tajikistan"
+       ],
+       "right": [
+        "Tashkent",
+        "Ashgabat",
+        "Dushanbe",
+        "Bishkek"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Kyrgyzstan: Bishkek (IV); Uzbekistan: Tashkent (I); Turkmenistan: Ashgabat (II); Tajikistan: Dushanbe (III)."
+     },
+     {
+      "n": 90,
+      "nta_n": 140,
+      "qid": "42558911486",
+      "section": "Americas",
+      "q": "Match List-I with List-II :\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-II, D-I",
+       "A-III, B-II, C-IV, D-I",
+       "A-II, B-IV, C-III, D-I",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Leader)",
+        "List-II (Noted Policy/ Slogan)"
+       ],
+       "left": [
+        "Abraham Lincoln",
+        "Woodrow Wilson",
+        "Franklin D. Roosevelt",
+        "Donald Trump"
+       ],
+       "right": [
+        "Making America Great Again",
+        "The New Deal",
+        "The Fourteen Points",
+        "Abolition of Slavery"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Lincoln: abolition of slavery (IV); Wilson: Fourteen Points (III); F.D. Roosevelt: the New Deal (II); Trump: Make America Great Again (I)."
+     },
+     {
+      "n": 91,
+      "nta_n": 141,
+      "qid": "42558911488",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following is not true about Operation Sindoor?",
+      "options": [
+       "Operation Sindoor is a military action on Pakistan terror hideouts in response to the terror attacks in Pahalgam",
+       "India attacked nine terror sites, all located in Pakistan-occupied Jammu and Kashmir",
+       "Pakistan responded to India's May 07 attack with drone and missile attacks",
+       "India responded to Pakistan's retaliation with attacks on Pakistan's air bases"
+      ],
+      "group": "sindoor",
+      "answer": 1,
+      "explanation": "The passage says the nine sites were in Pakistan and Pakistan-occupied Jammu and Kashmir, not all in PoJK."
+     },
+     {
+      "n": 92,
+      "nta_n": 142,
+      "qid": "42558911489",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "How did Pakistan respond to India's May 07 military action?",
+      "options": [
+       "Pakistan reluctantly supported India's military action",
+       "Pakistan appealed to the UN Security Council to intervene",
+       "Pakistan attacked India with drones and missiles",
+       "Pakistan called President Trump to put pressure on India to stop further attack"
+      ],
+      "group": "sindoor",
+      "answer": 2,
+      "explanation": "Instead of supporting India's action, Pakistan decided to attack India with drones and missiles."
+     },
+     {
+      "n": 93,
+      "nta_n": 143,
+      "qid": "42558911490",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "On which date India and Pakistan agreed to a ceasefire?",
+      "options": [
+       "May 8",
+       "May 10",
+       "May 11",
+       "May 12"
+      ],
+      "group": "sindoor",
+      "answer": 1,
+      "explanation": "On May 10, after a call from Pakistan, both countries agreed to stop firing from 5 PM that day."
+     },
+     {
+      "n": 94,
+      "nta_n": 144,
+      "qid": "42558911491",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following is not part of India's policy on terrorism announced by PM Modi on May 12?",
+      "options": [
+       "India reserves the right to respond to any future terror attack on India",
+       "India will not tolerate nuclear blackmail",
+       "India will not distinguish between terrorist and their backers",
+       "India will send all-party delegation to foreign capitals each time after a terror attack to expose Pakistan's role"
+      ],
+      "group": "sindoor",
+      "answer": 3,
+      "explanation": "The three-fold policy covered responding to attacks, rejecting nuclear blackmail and not distinguishing terrorists from backers; all-party delegations are not part of it."
+     },
+     {
+      "n": 95,
+      "nta_n": 145,
+      "qid": "42558911492",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following is true about India's attack on terror sites on May 07?",
+      "options": [
+       "Some of the sites were Pakistani military installations",
+       "One of the sites was a civilian entity",
+       "The attack was focused, measured and escalatory in nature",
+       "The attack was focused, measured and non-escalatory in nature"
+      ],
+      "group": "sindoor",
+      "answer": 3,
+      "explanation": "The passage describes India's actions as focused, measured and non-escalatory, with no Pakistani military facilities targeted."
+     },
+     {
+      "n": 96,
+      "nta_n": 146,
+      "qid": "42558911494",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "When was NATO established?",
+      "options": [
+       "In late 1930s",
+       "In late 1940s",
+       "In early 1950s",
+       "In late 1950s"
+      ],
+      "group": "nato",
+      "answer": 1,
+      "explanation": "The passage's 76-year history (2025) points to 1949, when the North Atlantic Treaty was signed: the late 1940s."
+     },
+     {
+      "n": 97,
+      "nta_n": 147,
+      "qid": "42558911495",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "What has been Trump's stand on NATO since his return to office?",
+      "options": [
+       "Trump has stood by NATO's core principles",
+       "Trump has stopped US's financial contribution to NATO",
+       "Trump has raised questions on NATO's core principles",
+       "Trump has advocated for relocating NATO headquarter to the US"
+      ],
+      "group": "nato",
+      "answer": 2,
+      "explanation": "Since returning to office Trump has questioned the two core principles of NATO's collective defence commitment."
+     },
+     {
+      "n": 98,
+      "nta_n": 148,
+      "qid": "42558911496",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which of the following is incorrect?",
+      "options": [
+       "The US Congress has passed a law that prohibits the President from withdrawing US from NATO without the former's consent",
+       "It won't be a surprise if the Trump administration withdraws US from NATO",
+       "The US Supreme Court is unlikely to do anything if Trump withdraws US from NATO",
+       "Marco Rubio did not support US's association with NATO when he was a senator"
+      ],
+      "group": "nato",
+      "answer": 3,
+      "explanation": "As a senator, Rubio cosponsored the 2023 bill barring withdrawal from NATO without congressional assent, so statement 4 is incorrect."
+     },
+     {
+      "n": 99,
+      "nta_n": 149,
+      "qid": "42558911497",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which of the following is true of NATO?",
+      "options": [
+       "NATO's collective defence commitment remains strong",
+       "All NATO members are now spending more than 3% of GDP on their defence due to pressure from Trump",
+       "Trump has threatened not to defend any NATO member irrespective of their defence spending",
+       "NATO faces its history's gravest crisis in the second Trump administration"
+      ],
+      "group": "nato",
+      "answer": 3,
+      "explanation": "The passage opens by saying none of NATO's past crises has been as grave as what it confronts today under Trump."
+     },
+     {
+      "n": 100,
+      "nta_n": 150,
+      "qid": "42558911498",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which of the following is not true.",
+      "options": [
+       "Trump has high respect for NATO",
+       "All European members of NATO supported the UN resolution of February 2025 that condemned Russia's invasion of Ukraine",
+       "US was the only NATO member which opposed the February 2025 UN resolution that condemned Russian invasion of Ukraine",
+       "Many NATO members have significantly increased their defence spending since 2014"
+      ],
+      "group": "nato",
+      "answer": 0,
+      "explanation": "The passage speaks of Trump's low regard for the alliance, so 'high respect' is not true; the other statements follow from the passage."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "pyq-2025-01-16",
+  "kind": "pyq",
+  "date": "2025-01-16",
+  "label": "PYQ · 16 Jan 2025 (Shift 2)",
+  "level": "Real paper",
+  "blurb": "The exact NTA paper held on 16 January 2025, Shift 2. Answers from NTA's official final answer key.",
+  "exam": {
+   "exam": "UGC-NET December 2024 cycle",
+   "date": "2025-01-16",
+   "dateText": "16 January 2025",
+   "shift": "Shift 2",
+   "sourcePdf": "ugc_net_90_politics_ir_dec_2024_qp.pdf",
+   "keyUrl": "https://ugcnet.nta.ac.in/images/KEY_PDF/090.PDF",
+   "keyHeader": "Exam Date : 16.01.2025 | Exam Shift : Second"
+  },
+  "papers": {
+   "paper1": {
+    "id": "paper1",
+    "title": "Paper I",
+    "subtitle": "General Paper on Teaching & Research Aptitude",
+    "minutes": 60,
+    "marksPerQ": 2,
+    "groups": {
+     "g1": {
+      "title": "The following table shows the number of Hard Disk Drives (HDDs) sold by two different computer shops A and B on five different days from Monday to Friday along with the percentage of the number of HDDs purchased by females from these two shops. Based on the data in the table, answer the questions that follow.",
+      "text": "Day-wise sale Details of HDDs by Shops",
+      "table": {
+       "headers": [
+        "Day",
+        "Shop A: Number of HDDs Sold",
+        "Shop A: Percentage (%) of number of HDDs Purchased by Females",
+        "Shop B: Number of HDDs Sold",
+        "Shop B: Percentage (%) of number of HDDs Purchased by Females"
+       ],
+       "rows": [
+        [
+         "Monday",
+         "460",
+         "30%",
+         "640",
+         "30%"
+        ],
+        [
+         "Tuesday",
+         "560",
+         "45%",
+         "880",
+         "65%"
+        ],
+        [
+         "Wednesday",
+         "720",
+         "40%",
+         "540",
+         "80%"
+        ],
+        [
+         "Thursday",
+         "720",
+         "60%",
+         "760",
+         "25%"
+        ],
+        [
+         "Friday",
+         "840",
+         "65%",
+         "550",
+         "40%"
+        ]
+       ]
+      }
+     },
+     "g2": {
+      "title": "Read the passage below and answer the questions that follow:",
+      "text": "Spirituality plays a significant role in human life by offering individuals a sense of purpose, inner peace and connection to something higher than themselves. As opposed to religion, which often involves specific belief and rituals, spirituality is more personal and introspective. This is true that spirituality propels people to reflect deeper within themselves, cultivate compassion and decipher meaning in their day to day existence. Very often people turn to spirituality in difficult times, finding comfort and strength through meditation, prayer or nature. It has been argued that spirituality promotes mental well-being by reducing stress and nurturing resilience.\n\nResearch has suggested that spirituality is helpful in improving emotional health, contributing to a more fulfilling life. People believe spirituality involves exploring questions of life and existence while for others, it is a way to connect with others and contribute meaningfully to the ways of the world. In an increasingly busy world, spirituality can be understood as a way to mindfulness, helping people stay grounded and focus on what really counts."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 1,
+      "qid": "37674913427",
+      "section": "Data Interpretation",
+      "q": "Total number of HDDs purchased by females from shop A on Wednesday and Thursday together is ________% less than the total number of HDDS purchased by males from shop B on Thursday and Friday together:",
+      "options": [
+       "18",
+       "20",
+       "22.22",
+       "25"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Females from A: Wed 40% of 720 = 288, Thu 60% of 720 = 432, total 720. Males from B: Thu 75% of 760 = 570, Fri 60% of 550 = 330, total 900. (900 - 720)/900 = 20% less."
+     },
+     {
+      "n": 2,
+      "nta_n": 2,
+      "qid": "37674913428",
+      "section": "Data Interpretation",
+      "q": "What is the ratio between the total number of HDDs purchased by males from shop A on Tuesday and Wednesday together to the total number of HDDs purchased by females from shop B on Thursday and Friday together?",
+      "options": [
+       "45:73",
+       "71:41",
+       "73:41",
+       "74:41"
+      ],
+      "group": "g1",
+      "answer": 3,
+      "explanation": "Males from A: Tue 55% of 560 = 308, Wed 60% of 720 = 432, total 740. Females from B: Thu 25% of 760 = 190, Fri 40% of 550 = 220, total 410. 740:410 = 74:41."
+     },
+     {
+      "n": 3,
+      "nta_n": 3,
+      "qid": "37674913429",
+      "section": "Data Interpretation",
+      "q": "What the total number of HDDs purchased by males from shop B on all the five days?",
+      "options": [
+       "882",
+       "1704",
+       "1764",
+       "1664"
+      ],
+      "group": "g1",
+      "answer": 2,
+      "explanation": "Males from B = 70% of 640 + 35% of 880 + 20% of 540 + 75% of 760 + 60% of 550 = 448 + 308 + 108 + 570 + 330 = 1764."
+     },
+     {
+      "n": 4,
+      "nta_n": 4,
+      "qid": "37674913430",
+      "section": "Data Interpretation",
+      "q": "If the total number of HDDs purchased from shop A and shop B on Saturday are 20% more and 30% more than the total number of HDDs sold by shop A and shop B on Wednesday, respectively, then what is the total number of HDDs purchased from shop A and shop B together on Saturday?",
+      "options": [
+       "1656",
+       "1566",
+       "1624",
+       "1646"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Shop A on Saturday = 1.2 x 720 = 864; shop B on Saturday = 1.3 x 540 = 702; total = 864 + 702 = 1566."
+     },
+     {
+      "n": 5,
+      "nta_n": 5,
+      "qid": "37674913431",
+      "section": "Data Interpretation",
+      "q": "Total number of HDDs sold by shop A on Thursday and Friday together is ________% of the total number of HDDS sold by shop B on Wednesday and Thursday together.",
+      "options": [
+       "125",
+       "100",
+       "120",
+       "80"
+      ],
+      "group": "g1",
+      "answer": 2,
+      "explanation": "Shop A Thu + Fri = 720 + 840 = 1560; shop B Wed + Thu = 540 + 760 = 1300; 1560/1300 x 100 = 120%."
+     },
+     {
+      "n": 6,
+      "nta_n": 6,
+      "qid": "37674913432",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following is the function of Placement Evaluation?",
+      "options": [
+       "To know entry Behaviour",
+       "To know mastery in content",
+       "To solve learning difficulties",
+       "To certify the learner"
+      ],
+      "answer": 0,
+      "explanation": "Placement evaluation is done at the start of instruction to determine the learner's entry behaviour (prior knowledge and readiness) so the learner can be placed appropriately."
+     },
+     {
+      "n": 7,
+      "nta_n": 7,
+      "qid": "37674913433",
+      "section": "Higher Education System",
+      "q": "Which of the following are the features of Choice Based Credit System (CBCS)?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and D only",
+       "B, C and D only",
+       "A, B, C and D",
+       "A, B and C only"
+      ],
+      "items": [
+       [
+        "A",
+        "Enhancement of learning opportunities of the learners."
+       ],
+       [
+        "B",
+        "Flexibility for working learners to complete the programme over an extended period of time"
+       ],
+       [
+        "C",
+        "Improvement in educational quality and excellence"
+       ],
+       [
+        "D",
+        "Compatibility between the learners' scholastic abilities and aspirations"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "CBCS widens learning opportunities, lets learners (including working learners) accumulate credits over an extended period, aims at quality and excellence, and lets learners match courses to their abilities and aspirations, so all four are features."
+     },
+     {
+      "n": 8,
+      "nta_n": 8,
+      "qid": "37674913434",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following are the components of formative evaluation culture in classroom.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C only",
+       "B and D only",
+       "A and D only",
+       "B and C only"
+      ],
+      "items": [
+       [
+        "A",
+        "Use of multiple transactional approaches to address diverse needs of students"
+       ],
+       [
+        "B",
+        "Identification of learning goals and tracking of individual progress"
+       ],
+       [
+        "C",
+        "Feedback and adjustments in teaching learning process as per the needs of students"
+       ],
+       [
+        "D",
+        "Passive engagement of students in learning process"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "A formative culture uses varied transactional approaches, tracks individual progress against learning goals, and gives feedback with adjustments to teaching; passive engagement (D) is contrary to it."
+     },
+     {
+      "n": 9,
+      "nta_n": 9,
+      "qid": "37674913435",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following are the features of learner-centered assessment strategies?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C, D and E only",
+       "C and D only",
+       "B, D and E only",
+       "A, B, C and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "It involves multiple data sources"
+       ],
+       [
+        "B",
+        "It involves skills depending on the needs of the learners"
+       ],
+       [
+        "C",
+        "It involves individual and collaborative elements"
+       ],
+       [
+        "D",
+        "It is related to student's learning goals"
+       ],
+       [
+        "E",
+        "Learners are passively involved in the assessment process"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Learner-centred assessment uses multiple data sources, addresses skills according to learners' needs, combines individual and collaborative elements and is tied to the student's learning goals; learners are active, not passive (E is wrong)."
+     },
+     {
+      "n": 10,
+      "nta_n": 10,
+      "qid": "37674913436",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following learning provides strategic help in the initial stages of learning, gradually diminishing as students gain independence?",
+      "options": [
+       "Latent learning",
+       "Assisted learning",
+       "Active learning",
+       "Passive learning"
+      ],
+      "answer": 1,
+      "explanation": "Assisted learning (scaffolding in Vygotsky's sense) gives strategic help at the start and withdraws it gradually as the learner becomes independent."
+     },
+     {
+      "n": 11,
+      "nta_n": 11,
+      "qid": "37674913437",
+      "section": "Research Aptitude",
+      "q": "Which of the following is correct?",
+      "options": [
+       "Factor design is used for one dependent variable and two or more independent variables",
+       "Factor design is used for extraneous variables",
+       "Factor design has only one independent variable",
+       "Factor design is used for two or more dependent variables"
+      ],
+      "answer": 0,
+      "explanation": "A factorial design studies the effect of two or more independent variables (factors), and their interaction, on one dependent variable."
+     },
+     {
+      "n": 12,
+      "nta_n": 12,
+      "qid": "37674913438",
+      "section": "Research Aptitude",
+      "q": "What is 'ANOVA'?",
+      "options": [
+       "Analysis of Variables",
+       "Analysis of Variance",
+       "Analysis of Variations",
+       "Analysis of variable Averages"
+      ],
+      "answer": 1,
+      "explanation": "ANOVA stands for Analysis of Variance, a test comparing means of three or more groups by partitioning variance."
+     },
+     {
+      "n": 13,
+      "nta_n": 13,
+      "qid": "37674913439",
+      "section": "Research Aptitude",
+      "q": "Which of the following is correct?",
+      "options": [
+       "Validity does not focus on the accuracy of instrument's measurement",
+       "Validity does not check the systematic and random errors in the measurement process",
+       "Reliability and validity are related to each other",
+       "Face validity is probably the strongest way to find out the validity of the measurement for a research"
+      ],
+      "answer": 2,
+      "explanation": "Reliability and validity are related: a measure must be reliable to be valid, though reliability alone does not guarantee validity. Validity is about accuracy, and face validity is the weakest form."
+     },
+     {
+      "n": 14,
+      "nta_n": 14,
+      "qid": "37674913440",
+      "section": "Research Aptitude",
+      "q": "Identify the correct statements regarding variables.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and B only",
+       "A only",
+       "A, B and C only",
+       "B and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "The researcher manipulates an independent variable"
+       ],
+       [
+        "B",
+        "A dependent variable is the outcome being measured"
+       ],
+       [
+        "C",
+        "Extraneous variables are always controlled"
+       ],
+       [
+        "D",
+        "Control variables lead to spurious relationships"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The researcher manipulates the independent variable and measures the dependent variable as the outcome; extraneous variables are not always controlled, and control variables are used to avoid spurious relationships, not create them."
+     },
+     {
+      "n": 15,
+      "nta_n": 15,
+      "qid": "37674913441",
+      "section": "Research Aptitude",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-IV, B-II, C-I, D-III",
+       "A-II, B-IV, C-III, D-I",
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-IV, C-I, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Type of Sampling)",
+        "LIST-II (Statement)"
+       ],
+       "left": [
+        "Simple Random sampling",
+        "Non-Probability Sampling",
+        "Cluster Sampling",
+        "Systematic sampling"
+       ],
+       "right": [
+        "Population is divided into group of elements",
+        "Every sample element is selected independently from the population",
+        "Elements are selected by picking a random starting point and then choosing ith element consecutively from population",
+        "Selection of sample unit depends on the personal judgment"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Simple random sampling selects every element independently (II); non-probability sampling depends on personal judgment (IV); cluster sampling divides the population into groups (I); systematic sampling picks a random start and then every ith element (III)."
+     },
+     {
+      "n": 16,
+      "nta_n": 16,
+      "qid": "37674913442",
+      "section": "Communication",
+      "q": "Which of the following is a news website?",
+      "options": [
+       "Naptol.com",
+       "Hotstar.com",
+       "Hoot.com",
+       "NDTV.com"
+      ],
+      "answer": 3,
+      "explanation": "NDTV.com is the website of the news broadcaster NDTV; Naaptol is a shopping site and Hotstar a streaming platform."
+     },
+     {
+      "n": 17,
+      "nta_n": 17,
+      "qid": "37674913443",
+      "section": "Communication",
+      "q": "Who argued that \"technological changes in the ways in which we encode information lead to radical changes in the society.\"?",
+      "options": [
+       "Stuart Hall",
+       "Immanuel Castells",
+       "Harold Rheingold",
+       "Marshal McLuhan"
+      ],
+      "answer": 3,
+      "explanation": "Marshall McLuhan (\"the medium is the message\") argued that changes in communication technology transform society."
+     },
+     {
+      "n": 18,
+      "nta_n": 18,
+      "qid": "37674913444",
+      "section": "Communication",
+      "q": "Arrange the following developments in mass communication in chronological sequence.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C, D, B, E",
+       "A, B, D, C, E",
+       "A, B, C, D, E",
+       "A, C, B, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Invention of Printing Press"
+       ],
+       [
+        "B",
+        "Launch of first Television network"
+       ],
+       [
+        "C",
+        "Emergence of radio broadcasting"
+       ],
+       [
+        "D",
+        "Creation of the internet"
+       ],
+       [
+        "E",
+        "Introduction of social Media Platforms"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Printing press (15th century), radio broadcasting (1920s), first television networks (1930s-40s), the internet (ARPANET 1969 onwards) and then social media platforms (2000s)."
+     },
+     {
+      "n": 19,
+      "nta_n": 19,
+      "qid": "37674913445",
+      "section": "Communication",
+      "q": "Identify the correct statements about effective communication.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and B only",
+       "A, B and C only",
+       "B, C and D only",
+       "C and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Non-verbal Communication includes written words."
+       ],
+       [
+        "B",
+        "Cultural differences can affect the interpretation of a message."
+       ],
+       [
+        "C",
+        "Interpersonal communication involves direct interaction."
+       ],
+       [
+        "D",
+        "Effective communication ensures clarity and mutual understanding."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Cultural differences shape interpretation, interpersonal communication is direct interaction, and effective communication ensures clarity and mutual understanding; written words are verbal, not non-verbal, communication."
+     },
+     {
+      "n": 20,
+      "nta_n": 20,
+      "qid": "37674913446",
+      "section": "Communication",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-I, C-III, D-IV",
+       "A-I, B-II, C-IV, D-III",
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Terminology)",
+        "LIST-II (Meaning)"
+       ],
+       "left": [
+        "Verbal Communication",
+        "Non-Verbal Communication",
+        "Encoding",
+        "Decoding"
+       ],
+       "right": [
+        "Use of spoken or written words",
+        "Facial expression and body language",
+        "Converting thoughts into message",
+        "Interpreting the message"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Verbal communication uses spoken or written words (I); non-verbal uses facial expression and body language (II); encoding converts thoughts into a message (III); decoding interprets the message (IV)."
+     },
+     {
+      "n": 21,
+      "nta_n": 21,
+      "qid": "37674913447",
+      "section": "Mathematical Reasoning",
+      "q": "Find the next term of the letter series.\nAaC, BbD, DdF, HhJ, ________",
+      "options": [
+       "LlN",
+       "MmO",
+       "PpR",
+       "NnP"
+      ],
+      "answer": 2,
+      "explanation": "The first letter doubles its position: A(1), B(2), D(4), H(8), P(16); the pattern is Xx followed by the letter two places on, so the next term is PpR."
+     },
+     {
+      "n": 22,
+      "nta_n": 22,
+      "qid": "37674913448",
+      "section": "Mathematical Reasoning",
+      "q": "If the mean of x, y and z is K, then the mean of x/y, 1, z/y",
+      "options": [
+       "K",
+       "K/y",
+       "K/x",
+       "K/z"
+      ],
+      "answer": 1,
+      "explanation": "(x/y + 1 + z/y)/3 = (x + y + z)/(3y) = 3K/(3y) = K/y."
+     },
+     {
+      "n": 23,
+      "nta_n": 23,
+      "qid": "37674913449",
+      "section": "Mathematical Reasoning",
+      "q": "If V₁, V₂ are volumes and S₁, S₂ are the surface areas of two cubes then",
+      "options": [
+       "S₁³V₁² = S₂³V₂²",
+       "S₁/S₂ = (V₁/V₂)^(2/3)",
+       "V₁/V₂ = (S₁/S₂)^(2/3)",
+       "V₁S₁² = V₂S₂²"
+      ],
+      "answer": 1,
+      "explanation": "For a cube of side a, S = 6a² and V = a³, so a = V^(1/3) and S is proportional to V^(2/3); hence S₁/S₂ = (V₁/V₂)^(2/3)."
+     },
+     {
+      "n": 24,
+      "nta_n": 24,
+      "qid": "37674913450",
+      "section": "Mathematical Reasoning",
+      "q": "In a school survey of 400 students 100 were taking apple juice, 150 orange juice and 75 were taking both apple and orange juice. How many students were taking neither apple nor orange juice?",
+      "options": [
+       "275",
+       "250",
+       "175",
+       "225"
+      ],
+      "answer": 3,
+      "explanation": "Students taking at least one = 100 + 150 - 75 = 175; neither = 400 - 175 = 225."
+     },
+     {
+      "n": 25,
+      "nta_n": 25,
+      "qid": "37674913451",
+      "section": "Mathematical Reasoning",
+      "q": "Ayush and Bilal can do a job in 'D' days. If Ayush can alone do the job in D+3 days and Bilal alone can do the job in D+12 days, find the value of D.",
+      "options": [
+       "9",
+       "8",
+       "6",
+       "5"
+      ],
+      "answer": 2,
+      "explanation": "1/(D+3) + 1/(D+12) = 1/D gives D² = 3 x 12 = 36, so D = 6."
+     },
+     {
+      "n": 26,
+      "nta_n": 26,
+      "qid": "37674913452",
+      "section": "Logical Reasoning",
+      "q": "Which of the following statements are logically equivalent?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C only",
+       "A and B only",
+       "B, C and D only",
+       "A and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Some animals are herbivores"
+       ],
+       [
+        "B",
+        "Some non-herbivores are not animals"
+       ],
+       [
+        "C",
+        "Some animals are non-herbivores"
+       ],
+       [
+        "D",
+        "Some animals are not non-herbivores"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "\"Some animals are not non-herbivores\" is the obverse of \"Some animals are herbivores\", so A and D are equivalent; the others are not."
+     },
+     {
+      "n": 27,
+      "nta_n": 27,
+      "qid": "37674913453",
+      "section": "Logical Reasoning",
+      "q": "If the statement-\"All cows are herbivores\" is given as true, then which of the following statements can be immediately inferred to be true?",
+      "options": [
+       "No herbivores are cows",
+       "Some cows are herbivores",
+       "Some herbivores are not cows",
+       "All non-cows are non-herbivores"
+      ],
+      "answer": 1,
+      "explanation": "By subalternation, if the A proposition \"All cows are herbivores\" is true, the I proposition \"Some cows are herbivores\" is also true."
+     },
+     {
+      "n": 28,
+      "nta_n": 28,
+      "qid": "37674913454",
+      "section": "Logical Reasoning",
+      "q": "Which of the following statements are so related that they cannot both be true, nor can they both be false?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and C only",
+       "B and C only",
+       "C and D only",
+       "A and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "All dogs are omnivores"
+       ],
+       [
+        "B",
+        "Some dogs are omnivores"
+       ],
+       [
+        "C",
+        "Some dogs are not omnivores"
+       ],
+       [
+        "D",
+        "No dogs are omnivores"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Statements that can neither both be true nor both be false are contradictories; A (All S are P) and C (Some S are not P) form a contradictory pair."
+     },
+     {
+      "n": 29,
+      "nta_n": 29,
+      "qid": "37674913455",
+      "section": "Logical Reasoning",
+      "q": "\"There is no theoretical principle that can not be put into practice because such theoretical principle is no theoretical principle at all\"\nWhich logical fallacy is committed in the above argument?",
+      "options": [
+       "Slippery slope",
+       "Straw man",
+       "Inappropriate authority",
+       "Begging the question"
+      ],
+      "answer": 3,
+      "explanation": "The premise simply restates the conclusion by definition, so the argument assumes what it sets out to prove: begging the question."
+     },
+     {
+      "n": 30,
+      "nta_n": 30,
+      "qid": "37674913456",
+      "section": "Logical Reasoning",
+      "q": "According to classical Indian logicians (Naiyāyikas), which of the following arguments commits the fallacy of irregular middle?",
+      "options": [
+       "Sound is a quality because it is visible",
+       "Sound is eternal because it is produced",
+       "Sound is eternal because is is audible",
+       "Fire is cold because it a substance"
+      ],
+      "answer": 2,
+      "explanation": "The irregular (inconclusive, savyabhicāra) middle includes the uncommon (asādhāraṇa) form, where the reason (audibility) belongs only to the subject and is found in neither similar nor dissimilar instances; \"produced\" is a contradictory reason and \"visible\" an unproved one."
+     },
+     {
+      "n": 31,
+      "nta_n": 31,
+      "qid": "37674913457",
+      "section": "ICT",
+      "q": "The abbreviation S/MIME implies",
+      "options": [
+       "Secure / Multimedia Internet Mailing Extensions",
+       "Secure / Multipurpose Internet Multimedia Extensions",
+       "Standard / Multimedia Internet Media Extensions",
+       "Secure / Multipurpose Internet Mail Extensions"
+      ],
+      "answer": 3,
+      "explanation": "S/MIME stands for Secure/Multipurpose Internet Mail Extensions, a standard for signing and encrypting e-mail."
+     },
+     {
+      "n": 32,
+      "nta_n": 32,
+      "qid": "37674913458",
+      "section": "ICT",
+      "q": "Performance of computer hardware components is measured in different ways. Which of the following hardware component's performance is measured in Hertz?",
+      "options": [
+       "Hard Disk Drive (HDD)",
+       "Solid State Drive (SSD)",
+       "CPU",
+       "Laser Printer"
+      ],
+      "answer": 2,
+      "explanation": "CPU clock speed is measured in hertz (GHz); drives are rated by capacity, RPM or transfer rate and printers by pages per minute."
+     },
+     {
+      "n": 33,
+      "nta_n": 33,
+      "qid": "37674913459",
+      "section": "ICT",
+      "q": "Identify the correct order of the terms A-E related to document production to complete the following paragraph.\nThe unit used to measure the size of a font is called ________. A page orientation can be either ________ or ________. The special margin that is placed at the top or edge to clear the text from the fold in a page is called the ________. When the first line of a paragraph appears in the last line of a page, then this is called ________.\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, A, E, B, D",
+       "B, E, A, C, D",
+       "A, D, B, C, E",
+       "C, B, A, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Portrait"
+       ],
+       [
+        "B",
+        "Gutter"
+       ],
+       [
+        "C",
+        "Point"
+       ],
+       [
+        "D",
+        "Orphan"
+       ],
+       [
+        "E",
+        "Landscape"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Font size is measured in points (C); orientation is portrait (A) or landscape (E); the binding margin is the gutter (B); a paragraph's first line stranded at the bottom of a page is an orphan (D)."
+     },
+     {
+      "n": 34,
+      "nta_n": 34,
+      "qid": "37674913460",
+      "section": "ICT",
+      "q": "Which of the following are examples of an application software?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C only",
+       "A, B, C and D only",
+       "D and E only",
+       "A, B, C, D and E"
+      ],
+      "items": [
+       [
+        "A",
+        "Internet Explorer"
+       ],
+       [
+        "B",
+        "Mozilla Firefox"
+       ],
+       [
+        "C",
+        "Microsoft office"
+       ],
+       [
+        "D",
+        "Apache Open office"
+       ],
+       [
+        "E",
+        "Apple iOS"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Browsers (Internet Explorer, Firefox) and office suites (Microsoft Office, Apache OpenOffice) are application software; Apple iOS is an operating system (system software)."
+     },
+     {
+      "n": 35,
+      "nta_n": 35,
+      "qid": "37674913461",
+      "section": "ICT",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-III, B-I, C-II, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-II, C-I, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Malware term)",
+        "LIST-II (Definition)"
+       ],
+       "left": [
+        "Payload",
+        "Worm",
+        "Phishing",
+        "Spamming"
+       ],
+       "right": [
+        "A program that can replicate itself and travels over network",
+        "Scam in which a perpetrator sends an official looking email message that attempts to obtain personal and/or financial information",
+        "Destructive event or prank, a virus was created to deliver",
+        "E-mailing an unsolicited message to many people at the same time"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Payload is the destructive event or prank a virus delivers (III); a worm replicates itself across a network (I); phishing is the official-looking scam e-mail (II); spamming is mass unsolicited e-mail (IV)."
+     },
+     {
+      "n": 36,
+      "nta_n": 36,
+      "qid": "37674913462",
+      "section": "People, Development & Environment",
+      "q": "T of BTEX (Air pollutant) stands for.",
+      "options": [
+       "Tetra Ethyl lead (TEL)",
+       "Toluene",
+       "TriNitro Toluene (TNT)",
+       "Tri Chloroethylene (TCE)"
+      ],
+      "answer": 1,
+      "explanation": "BTEX stands for Benzene, Toluene, Ethylbenzene and Xylene, a group of volatile aromatic pollutants."
+     },
+     {
+      "n": 37,
+      "nta_n": 37,
+      "qid": "37674913463",
+      "section": "People, Development & Environment",
+      "q": "Which of the following is the full form of PCB?",
+      "options": [
+       "Poly Cyclic Benzene",
+       "Poly Chlorinated Benzene",
+       "Poly Chlorinated Biphenyls",
+       "Poly Cyclic Bi phenyls"
+      ],
+      "answer": 2,
+      "explanation": "PCBs are polychlorinated biphenyls, persistent organic pollutants listed under the Stockholm Convention."
+     },
+     {
+      "n": 38,
+      "nta_n": 38,
+      "qid": "37674913464",
+      "section": "People, Development & Environment",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-IV, B-II, C-I, D-III",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-IV, C-II, D-I",
+       "A-III, B-IV, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Nuclear Fuel cycle Processes)",
+        "LIST-II (Their Products)"
+       ],
+       "left": [
+        "Mining",
+        "Milling",
+        "Enrichment",
+        "Disposal"
+       ],
+       "right": [
+        "Spent fuels",
+        "Reactor grade uranium",
+        "Uranium ore",
+        "Yellow coke"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Mining yields uranium ore (III); milling yields yellow cake (IV); enrichment yields reactor-grade uranium (II); disposal deals with spent fuel (I)."
+     },
+     {
+      "n": 39,
+      "nta_n": 39,
+      "qid": "37674913465",
+      "section": "People, Development & Environment",
+      "q": "Which of the following are units of measuring turbidity?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C only",
+       "A, C and E only",
+       "B, D and E only",
+       "A, D and E only"
+      ],
+      "items": [
+       [
+        "A",
+        "Jackson Turbidity Unit"
+       ],
+       [
+        "B",
+        "Darcy Turbidity Unit"
+       ],
+       [
+        "C",
+        "Nephelometric Turbidity Unit"
+       ],
+       [
+        "D",
+        "Fermi Turbidity Unit"
+       ],
+       [
+        "E",
+        "Formazin Turbidity Unit"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Turbidity is measured in Jackson Turbidity Units (JTU), Nephelometric Turbidity Units (NTU) and Formazin Turbidity Units (FTU); there are no Darcy or Fermi turbidity units."
+     },
+     {
+      "n": 40,
+      "nta_n": 40,
+      "qid": "37674913466",
+      "section": "People, Development & Environment",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-III, C-I, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-IV, B-III, C-I, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Millennium Development Goal (MDG))",
+        "LIST-II (Goal)"
+       ],
+       "left": [
+        "MDG 1",
+        "MDG 2",
+        "MDG 4",
+        "MDG 7"
+       ],
+       "right": [
+        "Ensure Environmental sustainability",
+        "Reduce Child Mortality",
+        "Achieve universal Primary education",
+        "End poverty and Hunger"
+       ]
+      },
+      "answer": 3,
+      "explanation": "MDG 1 is to end poverty and hunger (IV), MDG 2 universal primary education (III), MDG 4 reduce child mortality (II) and MDG 7 environmental sustainability (I)."
+     },
+     {
+      "n": 41,
+      "nta_n": 41,
+      "qid": "37674913467",
+      "section": "Higher Education System",
+      "q": "Which of the following was established in 1925 to promote University activities by sharing information and co-operation in the field of education, culture, sports and allied areas",
+      "options": [
+       "Inter-University Accelerator",
+       "Board of Higher Studies",
+       "Central Board of University Education",
+       "Inter-University Board (later known as Association of Indian Universities)"
+      ],
+      "answer": 3,
+      "explanation": "The Inter-University Board, set up in 1925 and later renamed the Association of Indian Universities, promotes cooperation among universities in education, culture and sports."
+     },
+     {
+      "n": 42,
+      "nta_n": 42,
+      "qid": "37674913468",
+      "section": "Higher Education System",
+      "q": "The bill floated by Ministry of Human Resourse development to repeal the UGC Act, 1956, is called.",
+      "options": [
+       "Higher Education Reforms Bill",
+       "University Education Reforms Bill",
+       "University Education Commission Bill",
+       "Higher Education Commission of India Bill"
+      ],
+      "answer": 3,
+      "explanation": "The draft Higher Education Commission of India (Repeal of University Grants Commission Act) Bill, 2018 proposed replacing the UGC with HECI."
+     },
+     {
+      "n": 43,
+      "nta_n": 43,
+      "qid": "37674913469",
+      "section": "Higher Education System",
+      "q": "Which of the following statements are true regarding Takshashila?\nChoose the correct answer from the options given below:",
+      "options": [
+       "B and D only",
+       "A, B and C only",
+       "A and D only",
+       "A, B and D only"
+      ],
+      "items": [
+       [
+        "A",
+        "The great grammarian Panini had his education there."
+       ],
+       [
+        "B",
+        "Kautilya was a learner there"
+       ],
+       [
+        "C",
+        "It had its gates open to all providing free education"
+       ],
+       [
+        "D",
+        "Students had to pay for their education"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Panini and Kautilya are both associated with Takshashila, and students there paid fees to their teachers (or served them if poor); free education open to all is not the accepted description."
+     },
+     {
+      "n": 44,
+      "nta_n": 44,
+      "qid": "37674913470",
+      "section": "Higher Education System",
+      "q": "Act of Incorporation, passed by Lord Canning in January 1857, provided for the establishment of which of the following Universities?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C only",
+       "A, C and D only",
+       "B and D only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "University of Calcutta"
+       ],
+       [
+        "B",
+        "University of Delhi"
+       ],
+       [
+        "C",
+        "University of Madras"
+       ],
+       [
+        "D",
+        "Bombay University"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The 1857 Acts of Incorporation set up the Universities of Calcutta, Bombay and Madras; Delhi University came only in 1922."
+     },
+     {
+      "n": 45,
+      "nta_n": 45,
+      "qid": "37674913471",
+      "section": "Higher Education System",
+      "q": "Which of the following commissions under the chairmanship of Dr. K. L. Shrimali submitted its report in 1955 regarding problems in Higher education in rural parts of India?",
+      "options": [
+       "The Education Commission for State Universities",
+       "Rural Higher Eduaction Commission",
+       "Shrimali Commission for Rural Education",
+       "Inter State Universities Board"
+      ],
+      "answer": 1,
+      "explanation": "The Rural Higher Education Committee chaired by K. L. Shrimali reported in 1955 and led to the rural institutes scheme."
+     },
+     {
+      "n": 46,
+      "nta_n": 46,
+      "qid": "37674913473",
+      "section": "Comprehension",
+      "q": "What benefit does spirituality offer for mental well being?",
+      "options": [
+       "Increases Intelligence",
+       "reduces stress and promotes resilience",
+       "Improves physical strength",
+       "Leads to financial success"
+      ],
+      "group": "g2",
+      "answer": 1,
+      "explanation": "The passage says spirituality promotes mental well-being by reducing stress and nurturing resilience."
+     },
+     {
+      "n": 47,
+      "nta_n": 47,
+      "qid": "37674913474",
+      "section": "Comprehension",
+      "q": "Which of the following practices is mentioned as a way by which people engage with spirituality?",
+      "options": [
+       "Travelling to new places",
+       "Scientific experiments",
+       "Meditation or prayer",
+       "Sports and Music"
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage names meditation, prayer or nature as sources of comfort and strength."
+     },
+     {
+      "n": 48,
+      "nta_n": 48,
+      "qid": "37674913475",
+      "section": "Comprehension",
+      "q": "What do people gain from spirituality during difficult times?",
+      "options": [
+       "Fame and profit",
+       "Material wealth",
+       "Social recognition",
+       "Confort and strength"
+      ],
+      "group": "g2",
+      "answer": 3,
+      "explanation": "People turning to spirituality in difficult times find comfort and strength, according to the passage."
+     },
+     {
+      "n": 49,
+      "nta_n": 49,
+      "qid": "37674913476",
+      "section": "Comprehension",
+      "q": "According to the passage how does spirituality differ from religion?",
+      "options": [
+       "Religion is less comforting",
+       "Religion is more about common rituals",
+       "Spirituality is more personal and introspective",
+       "Religion is primarily a social practice"
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage states that, as opposed to religion, spirituality is more personal and introspective."
+     },
+     {
+      "n": 50,
+      "nta_n": 50,
+      "qid": "37674913477",
+      "section": "Comprehension",
+      "q": "What does spirituality help people focus on in an increasingly busy world?",
+      "options": [
+       "On what truly matters",
+       "On personal fame",
+       "On scientific discovery",
+       "On economic growth"
+      ],
+      "group": "g2",
+      "answer": 0,
+      "explanation": "The passage ends by saying spirituality helps people stay grounded and focus on what really counts."
+     }
+    ]
+   },
+   "paper2": {
+    "id": "paper2",
+    "title": "Paper II",
+    "subtitle": "Code 90 — Politics including International Relations",
+    "minutes": 120,
+    "marksPerQ": 2,
+    "groups": {
+     "g3": {
+      "title": "Read the passage and answer the questions that follow (Questions 141 to 145).",
+      "text": "The BRICS re-narrated a specific cluster of large emerging economies as safe, long-term financial asset providers. This attempted to balance the adoption of select parts of the Washington Consensus template while defending and often reinventing the relevance of state-led development policies under the guise of being compliant with the Washington Consensus itself. In so doing, they have neither pioneered a post-neoliberal transformation, nor have they proved to be simply forces for the continuation of Washington Consensus ideas and policies in the global economy.\n\nWhat makes them particularly interesting to us, however, is that although these countries went through their impressive growth spurts in an international context dominated by neoliberal economic ideas and narratives about the dos and don'ts of development, they nevertheless reclaimed the role of the state in development far beyond the limits of the Washington Consensus framework, The BRICS have a greater degree of policy autonomy from the Washington Consensus core institutions-International Monetary Fund and World Bank- than other states in the 'Global South.'"
+     },
+     "g4": {
+      "title": "Read the passage and answer the questions that follow (Questions 146 to 150).",
+      "text": "Kautilya's theory assumes that every state bordering on yours is an enemy, and every state that does not touch yours but is a neighbour of your enemy is a potential ally. For Kautilya, principles of justice or fairness or the rule of law do not apply in international relations. Nations act for self-interest. If both sides observe a treaty, it is because there is a balance of power. Diplomatic missions do not serve the cause of peace, but rather they help with the timing of conquest.\n\nIn process to win a war, Kautilya set forth elaborate discussions of propaganda, disinformation, the use of religion to enhance the morale of his troops. Kautilya classified warfare into three categories. Open warfare is traditional warfare, armies arrayed openly against each other and concealed warfare is what we call the guerrilla warfare, attacking and fleeing, harassing an enemy with surprise. Silent warfare involves openly praising another king as a friend and an ally, all while striking him again and again with calamity after calamity, assassination after assassination and quarrel after quarrel among high-ranking officials and officers instigated by spies and saboteurs. Strike the enemy again and again, said Kautilya, all while openly declaring peace and friendship."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 51,
+      "qid": "37674913478",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following is NOT the fundamental objective of national security?",
+      "options": [
+       "Safeguarding territorial integrity",
+       "Maintaining domestic tranquillity",
+       "Preserving sovereignty",
+       "Promoting universal tranquillity"
+      ],
+      "answer": 3,
+      "explanation": "National security is about a state's own territorial integrity, sovereignty and internal order; promoting universal tranquillity is a broader global aim, not a core national-security objective."
+     },
+     {
+      "n": 2,
+      "nta_n": 52,
+      "qid": "37674913479",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who among the following is known as the 'father of international law'?",
+      "options": [
+       "J. G. Starke",
+       "Saint Augustine",
+       "Hugo Grotius",
+       "Marcus T. Cicero"
+      ],
+      "answer": 2,
+      "explanation": "Hugo Grotius, author of De Jure Belli ac Pacis (1625), is called the father of international law."
+     },
+     {
+      "n": 3,
+      "nta_n": 53,
+      "qid": "37674913480",
+      "section": "Americas",
+      "q": "The infamous 'watergate scandal' is associated with the administration of which US President?",
+      "options": [
+       "Richard Nixon",
+       "Jimmy Cater",
+       "Lyndon B. Johnson",
+       "Ronald Reagan"
+      ],
+      "answer": 0,
+      "explanation": "The Watergate break-in (1972) and cover-up led to Richard Nixon's resignation in 1974."
+     },
+     {
+      "n": 4,
+      "nta_n": 54,
+      "qid": "37674913481",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who formulated the Neo-liberal traditions in International Relations?",
+      "options": [
+       "E. H. Carr",
+       "Robert O. Keohane and Josaph Nye",
+       "R. Niebhur",
+       "G. F. Kennon"
+      ],
+      "answer": 1,
+      "explanation": "Neoliberal institutionalism and complex interdependence were formulated by Robert Keohane and Joseph Nye (Power and Interdependence, 1977); Carr, Niebuhr and Kennan are realists."
+     },
+     {
+      "n": 5,
+      "nta_n": 55,
+      "qid": "37674913482",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who among the following stated that \"Geopolitics is a Pseudo-Science\"?",
+      "options": [
+       "Barry Buzan",
+       "N. J. Spikman",
+       "H. J. Morgenthau",
+       "S. P. Cohen"
+      ],
+      "answer": 2,
+      "explanation": "In Politics Among Nations, Hans Morgenthau dismissed geopolitics as a pseudo-science that makes geography an absolute."
+     },
+     {
+      "n": 6,
+      "nta_n": 56,
+      "qid": "37674913483",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The concept of mixed-motive game is offered by:",
+      "options": [
+       "Anatol Rapoport",
+       "John Mearsheimer",
+       "Thomas Schelling",
+       "A. F. K. Organski"
+      ],
+      "answer": 2,
+      "explanation": "Thomas Schelling (The Strategy of Conflict, 1960) described bargaining as a mixed-motive game combining conflict and common interest."
+     },
+     {
+      "n": 7,
+      "nta_n": 57,
+      "qid": "37674913484",
+      "section": "Thinkers, Books & Authors",
+      "q": "The idea of \"risk society\" is given by",
+      "options": [
+       "Alexander Wendt",
+       "Ulrich Beck",
+       "David Held",
+       "Fareed Zakaria"
+      ],
+      "answer": 1,
+      "explanation": "Ulrich Beck developed the idea of the risk society (Risikogesellschaft, 1986)."
+     },
+     {
+      "n": 8,
+      "nta_n": 58,
+      "qid": "37674913485",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who coined the word \"casino capitalism\"?",
+      "options": [
+       "Robert Keohane",
+       "Samir Amin",
+       "A.G. Frank",
+       "Susan Strange"
+      ],
+      "answer": 3,
+      "explanation": "Susan Strange used the term in her book Casino Capitalism (1986) to describe volatile, speculative global finance."
+     },
+     {
+      "n": 9,
+      "nta_n": 59,
+      "qid": "37674913486",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Which one of the following Islands has no dispute between China and its neighbours?",
+      "options": [
+       "Spartly Islands",
+       "Pitcairn Islands",
+       "Scarborough Islands",
+       "Paracel Islands"
+      ],
+      "answer": 1,
+      "explanation": "The Pitcairn Islands are a British territory in the South Pacific; the Spratly, Scarborough and Paracel features are disputed in the South China Sea."
+     },
+     {
+      "n": 10,
+      "nta_n": 60,
+      "qid": "37674913487",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "The term \"sustainable development\" was firstly used by :",
+      "options": [
+       "Brundtland Commission",
+       "Shah Commission",
+       "Canberra Commission",
+       "Srikrishna Commission"
+      ],
+      "answer": 0,
+      "explanation": "The Brundtland Commission's report Our Common Future (1987) popularised and defined sustainable development."
+     },
+     {
+      "n": 11,
+      "nta_n": 61,
+      "qid": "37674913488",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Electronic spying operation called \"Ghost.Net\" is related to:",
+      "options": [
+       "Israel",
+       "France",
+       "China",
+       "Singapore"
+      ],
+      "answer": 2,
+      "explanation": "GhostNet, exposed in 2009, was a large cyber-espionage network traced mainly to servers in China."
+     },
+     {
+      "n": 12,
+      "nta_n": 62,
+      "qid": "37674913489",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "The concept of human security was for the first time put forward by which organisation?",
+      "options": [
+       "World Bank",
+       "United Nations Development Program",
+       "Redcross Society",
+       "Amnesty International"
+      ],
+      "answer": 1,
+      "explanation": "UNDP's Human Development Report 1994 first set out the concept of human security."
+     },
+     {
+      "n": 13,
+      "nta_n": 63,
+      "qid": "37674913490",
+      "section": "International History & Chronology",
+      "q": "The Nuremberg Trials were associated with:",
+      "options": [
+       "Human rights violation",
+       "Land mines",
+       "Intellectual property rights disputes",
+       "War between Egypt and Great Britain"
+      ],
+      "answer": 0,
+      "explanation": "The Nuremberg Trials (1945-46) prosecuted Nazi leaders for war crimes and crimes against humanity, i.e. grave human rights violations."
+     },
+     {
+      "n": 14,
+      "nta_n": 64,
+      "qid": "37674913491",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "In which of these countries does India have a military air base?",
+      "options": [
+       "Uzbekistan",
+       "Turkmenistan",
+       "Kyrgyzstan",
+       "Tajikistan"
+      ],
+      "answer": 3,
+      "explanation": "India has operated the Ayni (Gissar) air base and earlier Farkhor in Tajikistan."
+     },
+     {
+      "n": 15,
+      "nta_n": 65,
+      "qid": "37674913492",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "What was the theme of India's G20 Presidency?",
+      "options": [
+       "One Earth, One Family, One Future",
+       "Recover Together, Recover Stronger",
+       "People, Planet and Prosperity",
+       "Vasudhaiva Kutumbakam"
+      ],
+      "answer": 0,
+      "explanation": "The theme of India's 2023 G20 Presidency was \"One Earth, One Family, One Future\" (drawn from Vasudhaiva Kutumbakam); \"Recover Together, Recover Stronger\" was Indonesia's."
+     },
+     {
+      "n": 16,
+      "nta_n": 66,
+      "qid": "37674913493",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which among the following countries is not a part of a Memorandum of Understanding (MoU) to set up the India-Middle East-Europe Economic Corridor (IMEC) during the G20 summit in New Delhi?",
+      "options": [
+       "India",
+       "USA",
+       "Saudi Arabia",
+       "Turkiye"
+      ],
+      "answer": 3,
+      "explanation": "The IMEC MoU (September 2023) was signed by India, the USA, Saudi Arabia, the UAE, the EU, France, Germany and Italy; Turkiye was not a party."
+     },
+     {
+      "n": 17,
+      "nta_n": 67,
+      "qid": "37674913494",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following types of intellectual property rights are not covered in Trade Related Intellectual Property Rights (TRIPS)",
+      "options": [
+       "Copyrights and related rights",
+       "Geographical indications",
+       "Industrial designs",
+       "Moral rights of authors"
+      ],
+      "answer": 3,
+      "explanation": "TRIPS Article 9 incorporates the Berne Convention but expressly excludes the moral rights of Article 6bis."
+     },
+     {
+      "n": 18,
+      "nta_n": 68,
+      "qid": "37674913495",
+      "section": "Thinkers, Books & Authors",
+      "q": "Which one of the following books is written by S. Jaishankar?",
+      "options": [
+       "Cross Winds: Nehru, Zhou and the Anglo-American Competition over China",
+       "Modi : The Challenges of 2024",
+       "Strategic Choices: Ethical Dilemmas",
+       "Why Bharat Matters"
+      ],
+      "answer": 3,
+      "explanation": "S. Jaishankar wrote Why Bharat Matters (2024), after The India Way (2020)."
+     },
+     {
+      "n": 19,
+      "nta_n": 69,
+      "qid": "37674913496",
+      "section": "South Asia",
+      "q": "Under the Indus Water Treaty (IWT), waters of which river were distributed to India?",
+      "options": [
+       "Indus, Jhelum, Beas",
+       "Ravi, Jhelum, Beas",
+       "Ravi, Beas, Sutlej",
+       "Jhelum, Sutlej, Indus"
+      ],
+      "answer": 2,
+      "explanation": "The 1960 treaty gave India the eastern rivers (Ravi, Beas, Sutlej) and Pakistan the western rivers (Indus, Jhelum, Chenab)."
+     },
+     {
+      "n": 20,
+      "nta_n": 70,
+      "qid": "37674913497",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "What is NOT true about 'Track -II Diplomacy?",
+      "options": [
+       "Individuals outside the government carry out negotiations",
+       "Takes longer process of sustained dialogue",
+       "Government officials participate in negotiations",
+       "Influencing public opinion in their respective states"
+      ],
+      "answer": 2,
+      "explanation": "Track II involves unofficial actors outside government; negotiations by government officials are Track I diplomacy."
+     },
+     {
+      "n": 21,
+      "nta_n": 71,
+      "qid": "37674913498",
+      "section": "Indian Government & Politics",
+      "q": "Under the Constitution of India, promotion of international peace and security is the part of :",
+      "options": [
+       "Fundamental Rights (Article - 19e)",
+       "Fundamental Duties (Article - 51A)",
+       "Preamble",
+       "Directive Principles of State Policy (Article-51)"
+      ],
+      "answer": 3,
+      "explanation": "Article 51, a Directive Principle, directs the State to promote international peace and security."
+     },
+     {
+      "n": 22,
+      "nta_n": 72,
+      "qid": "37674913499",
+      "section": "South Asia",
+      "q": "Which of the following countries has conferred the Indian Prime Minister Narendra Modi the Order of the 'Druk Gyalpo', in 2024 making him the first foreign head of the Government to receive the honour?",
+      "options": [
+       "Myanmar",
+       "Vietnam",
+       "Bhutan",
+       "Nepal"
+      ],
+      "answer": 2,
+      "explanation": "Bhutan's King conferred the Order of the Druk Gyalpo on Narendra Modi in March 2024."
+     },
+     {
+      "n": 23,
+      "nta_n": 73,
+      "qid": "37674913500",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "The International Solar Alliance (ISA) is headquartered in which city of India?",
+      "options": [
+       "New Delhi",
+       "Gurugram",
+       "Chennai",
+       "Nagpur"
+      ],
+      "answer": 1,
+      "explanation": "The ISA secretariat is at Gwal Pahari, Gurugram (Haryana)."
+     },
+     {
+      "n": 24,
+      "nta_n": 74,
+      "qid": "37674913501",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "India is not a party of which of the following pacts/agreements",
+      "options": [
+       "East Asia Summit (EAS)",
+       "Regional Comprehensive Economic Partnership (RCEP)",
+       "Asia Pacific Trade Agreement (APTA)",
+       "Asian Infrastructure Investment Bank (AIIB)"
+      ],
+      "answer": 1,
+      "explanation": "India withdrew from the RCEP negotiations in November 2019 and did not join; it is a member of EAS, APTA and AIIB."
+     },
+     {
+      "n": 25,
+      "nta_n": 75,
+      "qid": "37674913502",
+      "section": "South Asia",
+      "q": "Who was World Bank's chief negotiator in Indus Water Treaty (1960)?",
+      "options": [
+       "Sir William Alfrad Mahan",
+       "Sir William Radcliff",
+       "Sir William Illif",
+       "John Foster Dulles"
+      ],
+      "answer": 2,
+      "explanation": "W. A. B. Iliff, Vice-President of the World Bank, led the Bank's mediation that produced the Indus Waters Treaty."
+     },
+     {
+      "n": 26,
+      "nta_n": 76,
+      "qid": "37674913503",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "The \"Necklace of Diamonds\" is a counter strategy of India to the Chinese \"String of Pearls.\" Which of the following ports is not the part of the \"Necklace of Diamonds\"?",
+      "options": [
+       "Changi Naval Base, Singapore",
+       "Duqm Port, Oman",
+       "Assumpation Island, Seychelles",
+       "Kyaukphyu, Myanmar"
+      ],
+      "answer": 3,
+      "explanation": "Kyaukphyu in Myanmar is a Chinese-built port (part of the String of Pearls); Changi, Duqm and Assumption Island are Indian access points."
+     },
+     {
+      "n": 27,
+      "nta_n": 77,
+      "qid": "37674913504",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "The \"Cabbage Wrapping\" tactics is a military strategy of which country?",
+      "options": [
+       "Ukraine",
+       "Russia",
+       "China",
+       "Israel"
+      ],
+      "answer": 2,
+      "explanation": "China's cabbage strategy surrounds a disputed feature with layers of fishing, coast-guard and naval vessels, as at Scarborough Shoal."
+     },
+     {
+      "n": 28,
+      "nta_n": 78,
+      "qid": "37674913505",
+      "section": "South Asia",
+      "q": "Which among the following is the largest ethnic community in Afghanistan.",
+      "options": [
+       "Hazaras",
+       "Nuristanis",
+       "Pashtuns",
+       "Tajiks"
+      ],
+      "answer": 2,
+      "explanation": "Pashtuns form the largest ethnic group in Afghanistan, followed by Tajiks."
+     },
+     {
+      "n": 29,
+      "nta_n": 79,
+      "qid": "37674913506",
+      "section": "Americas",
+      "q": "In recent years, a scandal involving Brazil's state oil company, Petrobas, underwent an investigation under which codename?",
+      "options": [
+       "Laundry List",
+       "Petro Parade",
+       "Car Wash",
+       "Oil Slick"
+      ],
+      "answer": 2,
+      "explanation": "Operation Lava Jato (Car Wash), begun in 2014, probed bribery at Petrobras."
+     },
+     {
+      "n": 30,
+      "nta_n": 80,
+      "qid": "37674913507",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "'Operation Ganga' of the Government of India is related to which of the following:",
+      "options": [
+       "Ensure 'zero-discharge' of untreated Industrial waste in river Ganga by 2025",
+       "Development of the National Waterways 1 (NW-1) or Ganga - Bhagirathi - Hooghly river system",
+       "Promoting policies for increased participation of women in Armed Forces",
+       "Evacuation and repatriation of Indians stuck in Ukraine during the Russia-Ukraine conflict"
+      ],
+      "answer": 3,
+      "explanation": "Operation Ganga (2022) evacuated Indian nationals, mostly students, from Ukraine through neighbouring countries."
+     },
+     {
+      "n": 31,
+      "nta_n": 81,
+      "qid": "37674913508",
+      "section": "Africa",
+      "q": "Which among the following is a buffer state?",
+      "options": [
+       "Angola",
+       "Chad",
+       "Namibia",
+       "South Africa"
+      ],
+      "answer": 1,
+      "explanation": "The key treats Chad as a buffer state, lying between Arab North Africa (Libya) and sub-Saharan states and long contested by Libya and France; the others are not usually so described."
+     },
+     {
+      "n": 32,
+      "nta_n": 82,
+      "qid": "37674913509",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Which of the following is a 'Double-Landlocked' country?",
+      "options": [
+       "Paraguay",
+       "Moldova",
+       "Uzbekistan",
+       "Bhutan"
+      ],
+      "answer": 2,
+      "explanation": "Uzbekistan (with Liechtenstein) is doubly landlocked: every neighbour is itself landlocked."
+     },
+     {
+      "n": 33,
+      "nta_n": 83,
+      "qid": "37674913510",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which among the following countries is India's top importer of Akash Surface-to-Air Missile (SAM)",
+      "options": [
+       "Armenia",
+       "Azerbaijan",
+       "Georgia",
+       "Lithuania"
+      ],
+      "answer": 0,
+      "explanation": "Armenia became the first foreign buyer of the Akash air-defence system (2023)."
+     },
+     {
+      "n": 34,
+      "nta_n": 84,
+      "qid": "37674913511",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following is NOT correct about the Exclusive Economic Zones (EEZ)?",
+      "options": [
+       "They are prescribed by the United Nation's Convention on the Law of the Sea (UNCLOS)",
+       "It gives a state exclusive rights reagarding the exploration and use of marine resources",
+       "The states have full sovereignty over the areas coming under its EEZ",
+       "It may extend upto 200 nautical miles from the coastal baseline of a state"
+      ],
+      "answer": 2,
+      "explanation": "In the EEZ a state has only sovereign rights over resources, not full sovereignty, which applies to the 12-nautical-mile territorial sea."
+     },
+     {
+      "n": 35,
+      "nta_n": 85,
+      "qid": "37674913512",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "'Samudra Laksamana' is a Bilateral Maritime Exercise between India and which other country?",
+      "options": [
+       "Thailand",
+       "Malaysia",
+       "Sri Lanka",
+       "Vietnam"
+      ],
+      "answer": 1,
+      "explanation": "Samudra Laksamana is the India-Malaysia bilateral naval exercise."
+     },
+     {
+      "n": 36,
+      "nta_n": 86,
+      "qid": "37674913513",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "NATO was created by 12 countries from Europe and North America on 4th April 1949, which of the following countries was not part of the original 12 founding members of NATO?",
+      "options": [
+       "Luxembourg",
+       "Germany",
+       "Denmark",
+       "Belgium"
+      ],
+      "answer": 1,
+      "explanation": "West Germany joined NATO only in 1955; Luxembourg, Denmark and Belgium were founding members."
+     },
+     {
+      "n": 37,
+      "nta_n": 87,
+      "qid": "37674913514",
+      "section": "International History & Chronology",
+      "q": "In which year the Warsaw Pact was dissolved?",
+      "options": [
+       "1990",
+       "1991",
+       "1992",
+       "1993"
+      ],
+      "answer": 1,
+      "explanation": "The Warsaw Pact was formally dissolved on 1 July 1991."
+     },
+     {
+      "n": 38,
+      "nta_n": 88,
+      "qid": "37674913515",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Who among the following became the first Director General of World Trade Organisation on 1st January, 1995?",
+      "options": [
+       "Tedros Adhanom Ghebreyesu",
+       "Ngozi Okonjo Iweala",
+       "Peter Sutherland",
+       "Pascal LAmy"
+      ],
+      "answer": 2,
+      "explanation": "Peter Sutherland, the last GATT Director-General, was WTO Director-General when it came into being on 1 January 1995, until Renato Ruggiero took over in May 1995."
+     },
+     {
+      "n": 39,
+      "nta_n": 89,
+      "qid": "37674913516",
+      "section": "International History & Chronology",
+      "q": "Which of the following leaders from the USA and the USSR signed the SALT I Treaty?",
+      "options": [
+       "Eisenhover and Gromyko",
+       "Kennedy and Khrushchev",
+       "Reagan and Gorvachev",
+       "Brezhnev and Nixon"
+      ],
+      "answer": 3,
+      "explanation": "SALT I was signed in Moscow in May 1972 by Richard Nixon and Leonid Brezhnev."
+     },
+     {
+      "n": 40,
+      "nta_n": 90,
+      "qid": "37674913517",
+      "section": "South Asia",
+      "q": "Who among the following has become President of Sri Lanka in a presidential election held in September 2024?",
+      "options": [
+       "Mahinda Rajpakshe",
+       "Anura Kumara Dissanayake",
+       "Maithripal Sirisena",
+       "Ranil Wickremesinghe"
+      ],
+      "answer": 1,
+      "explanation": "Anura Kumara Dissanayake of the NPP won the 21 September 2024 presidential election."
+     },
+     {
+      "n": 41,
+      "nta_n": 91,
+      "qid": "37674913518",
+      "section": "International History & Chronology",
+      "q": "Arrange in ascending order with regard to the independence of following countries from Great Britain.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C, D",
+       "A, B, D, C",
+       "C, A, B, D",
+       "D, C, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Independence of Pakistan"
+       ],
+       [
+        "B",
+        "Independence of India"
+       ],
+       [
+        "C",
+        "Independence of Burma"
+       ],
+       [
+        "D",
+        "Independence of Sri Lanka"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Pakistan (14 August 1947), India (15 August 1947), Burma (4 January 1948), Sri Lanka (4 February 1948)."
+     },
+     {
+      "n": 42,
+      "nta_n": 92,
+      "qid": "37674913519",
+      "section": "International History & Chronology",
+      "q": "Arrange the following in descending order:\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, C, D, E, A",
+       "C, B, D, E, A",
+       "B, C, E, D, A",
+       "C, B, D, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "China's announcement of BRI Project"
+       ],
+       [
+        "B",
+        "Establishment of EU"
+       ],
+       [
+        "C",
+        "Birth of ARF"
+       ],
+       [
+        "D",
+        "Establishment of BRICS"
+       ],
+       [
+        "E",
+        "Establishment of BIMSTEC"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The key accepts B, C, E, D, A, which is the chronological sequence EU (1993), ARF (1994), BIMSTEC (1997), BRICS (2006/2009), BRI (2013); although the stem says descending, only this option orders the events correctly."
+     },
+     {
+      "n": 43,
+      "nta_n": 93,
+      "qid": "37674913520",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following organization in descending order of their establishment:\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, B, A, D",
+       "A, D, C, B",
+       "D, A, C, B",
+       "B, A, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "World Bank"
+       ],
+       [
+        "B",
+        "World Trade Organization"
+       ],
+       [
+        "C",
+        "International Atomic Energy Agency"
+       ],
+       [
+        "D",
+        "United Nations Organization"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key accepts A, D, C, B: World Bank (1944), UN (1945), IAEA (1957), WTO (1995). This is the chronological (oldest-first) sequence despite the word descending in the stem."
+     },
+     {
+      "n": 44,
+      "nta_n": 94,
+      "qid": "37674913521",
+      "section": "International History & Chronology",
+      "q": "Arrange the timeline of the Cold War in descending order.\nChoose the correct answer from the options given below:",
+      "options": [
+       "D, B, A, C",
+       "A, D, C, B",
+       "B, C, A, D",
+       "B, A, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Vietnamese intervention in Cambodia"
+       ],
+       [
+        "B",
+        "Unification of Germany"
+       ],
+       [
+        "C",
+        "Gorbachev becomes the President of the USSR"
+       ],
+       [
+        "D",
+        "Fall of the Berlin Wall"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key accepts A, D, C, B: Vietnamese intervention in Cambodia (1978), fall of the Berlin Wall (November 1989), Gorbachev as President of the USSR (March 1990), German unification (October 1990), i.e. the chronological sequence."
+     },
+     {
+      "n": 45,
+      "nta_n": 95,
+      "qid": "37674913522",
+      "section": "Africa",
+      "q": "Arrange the evolution of Unions in Africa in ascending order.\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, C, E, D & A",
+       "A, C, B, D & A",
+       "D, A, C, B & E",
+       "A, B, C, D & E"
+      ],
+      "items": [
+       [
+        "A",
+        "African Union"
+       ],
+       [
+        "B",
+        "Central African Customs and Economic Union"
+       ],
+       [
+        "C",
+        "Economic Community of West African States"
+       ],
+       [
+        "D",
+        "Southern African Development Community"
+       ],
+       [
+        "E",
+        "Economic Community of Central African States"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "UDEAC (1964), ECOWAS (1975), ECCAS (1983), SADC (1992) and the African Union (2002)."
+     },
+     {
+      "n": 46,
+      "nta_n": 96,
+      "qid": "37674913523",
+      "section": "International History & Chronology",
+      "q": "Arrange the following economic crisis in a ascending order :\nChoose the correct answer from the options given below:",
+      "options": [
+       "E, B, C, D, A",
+       "A, C, B, D, E",
+       "B, C, D, E, A",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "US Sub-prime Mortgage Crisis"
+       ],
+       [
+        "B",
+        "Asian Financial Crisis"
+       ],
+       [
+        "C",
+        "Dot-com Crisis"
+       ],
+       [
+        "D",
+        "Uruguay Banking Crisis"
+       ],
+       [
+        "E",
+        "Mexican Economic Crisis"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Mexican crisis (1994), Asian financial crisis (1997), dot-com crash (2000), Uruguay banking crisis (2002), US sub-prime crisis (2007-08)."
+     },
+     {
+      "n": 47,
+      "nta_n": 97,
+      "qid": "37674913524",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following International Instruments on Environment in ascending order.\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, B, D, A & E",
+       "D, E, C, A & B",
+       "B, D, E, A & C",
+       "A, B, C, D & E"
+      ],
+      "items": [
+       [
+        "A",
+        "Brundtland Commission"
+       ],
+       [
+        "B",
+        "Convention on International Trade in Endangered Species"
+       ],
+       [
+        "C",
+        "Antarctic Treaty"
+       ],
+       [
+        "D",
+        "United Nations Convention on the Law of the Sea"
+       ],
+       [
+        "E",
+        "Vienna Convention for the Protection of the Ozone Layer"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Antarctic Treaty (1959), CITES (1973), UNCLOS (1982), Brundtland Commission (set up 1983), Vienna Convention for the Protection of the Ozone Layer (1985)."
+     },
+     {
+      "n": 48,
+      "nta_n": 98,
+      "qid": "37674913525",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the international human rights documents in ascending order of their adoption.\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, A, B, D, E",
+       "C, D, E, A, B",
+       "C, D, A, B, E",
+       "C, D, B, A, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Convention on the Elimination of all Forms of Discrimination against Women"
+       ],
+       [
+        "B",
+        "Convention on the Rights of Child"
+       ],
+       [
+        "C",
+        "Universal Declaration of Human Rights"
+       ],
+       [
+        "D",
+        "Declaration of Torture"
+       ],
+       [
+        "E",
+        "Vienna convention on Human Right"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "UDHR (1948), Declaration against Torture (1975), CEDAW (1979), Convention on the Rights of the Child (1989), Vienna Declaration on Human Rights (1993)."
+     },
+     {
+      "n": 49,
+      "nta_n": 99,
+      "qid": "37674913526",
+      "section": "Americas",
+      "q": "Arrange the US Presidents in ascending order of their tenure.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C, D, B",
+       "D, B, A, C",
+       "B, C, D, A",
+       "C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Richard Nixon"
+       ],
+       [
+        "B",
+        "John F. Kennedy"
+       ],
+       [
+        "C",
+        "Ronald Reagan"
+       ],
+       [
+        "D",
+        "Harry S. Truman"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Truman (1945-53), Kennedy (1961-63), Nixon (1969-74), Reagan (1981-89)."
+     },
+     {
+      "n": 50,
+      "nta_n": 100,
+      "qid": "37674913527",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following organisations with the strength of their membership in ascending order.\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, A, C, D",
+       "C, A, D, B",
+       "A, B, C, D",
+       "C, B, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "SAARC"
+       ],
+       [
+        "B",
+        "OPEC"
+       ],
+       [
+        "C",
+        "BIMSTEC"
+       ],
+       [
+        "D",
+        "SCO"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "BIMSTEC has 7 members, SAARC 8, SCO 9 to 10 and OPEC 12 to 13, giving C, A, D, B."
+     },
+     {
+      "n": 51,
+      "nta_n": 101,
+      "qid": "37674913528",
+      "section": "Contemporary International Developments",
+      "q": "Arrange the following summit/conference in ascending order of their date of occurrence.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C, D, B",
+       "B, D, A, C",
+       "A, B, C, D",
+       "D, C, A, B"
+      ],
+      "items": [
+       [
+        "A",
+        "23rd SCO Summit"
+       ],
+       [
+        "B",
+        "16th BRICS Summit"
+       ],
+       [
+        "C",
+        "50th G7 Summit"
+       ],
+       [
+        "D",
+        "19th SAARC Summit"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The key accepts D, C, A, B: the 19th SAARC Summit (scheduled 2016, Islamabad) comes first and the 16th BRICS Summit (Kazan, October 2024) last. Strictly the 23rd SCO Summit (July 2023) preceded the 50th G7 Summit (June 2024), but option 4 is the closest sequence offered."
+     },
+     {
+      "n": 52,
+      "nta_n": 102,
+      "qid": "37674913529",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Starting from the event that happened first, arrange the following in ascending order:\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, C, D, E, A",
+       "C, B, D, A, E",
+       "B, A, D, E, C",
+       "C, D, B, E, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Bulgaria joining EU"
+       ],
+       [
+        "B",
+        "Introduction of Euro as the new currency"
+       ],
+       [
+        "C",
+        "Treaty of Maastricht was signed"
+       ],
+       [
+        "D",
+        "Austria, Finland and Sweden join the EU"
+       ],
+       [
+        "E",
+        "Cyprus, the Czech Republic, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia and Slovenia joined EU"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Maastricht Treaty signed (1992), Austria, Finland and Sweden join (1995), euro introduced (1999/2002), the ten-state enlargement (2004), Bulgaria joins (2007)."
+     },
+     {
+      "n": 53,
+      "nta_n": 103,
+      "qid": "37674913530",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following in ascending order of their year of establishment.\nChoose the correct answer from the options given below:",
+      "options": [
+       "D, A, C, B",
+       "A, D, B, C",
+       "B, A, C, D",
+       "C, D, B, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Food and Agricultural Organisation"
+       ],
+       [
+        "B",
+        "New Development Bank"
+       ],
+       [
+        "C",
+        "International Solar Alliance"
+       ],
+       [
+        "D",
+        "World Tourism Organisation"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "FAO (1945), World Tourism Organisation (1975), New Development Bank (agreed 2014, operational 2015), International Solar Alliance (launched November 2015)."
+     },
+     {
+      "n": 54,
+      "nta_n": 104,
+      "qid": "37674913531",
+      "section": "Americas",
+      "q": "Which of the following matches are correct about the country with its respective region?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B Only",
+       "A, B, D Only",
+       "C, D Only",
+       "A, B, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Dominica Republic is a part of the Caribbean"
+       ],
+       [
+        "B",
+        "Costa Rica is a part of the Central America"
+       ],
+       [
+        "C",
+        "Kiribati is a part of the Pacific Islands"
+       ],
+       [
+        "D",
+        "Bolivia is a South American Country"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The Dominican Republic is Caribbean, Costa Rica is Central American, Kiribati is a Pacific island state and Bolivia is South American, so all four are correct."
+     },
+     {
+      "n": 55,
+      "nta_n": 105,
+      "qid": "37674913532",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "The Sagarmala Programme was approved by the Government of India in 2015 with which of the following vision(s)?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C, D Only",
+       "A, B, D, E Only",
+       "A, B, C, E Only",
+       "B, C, D, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Reducing cost of transporting cargo"
+       ],
+       [
+        "B",
+        "Lowering logistics cost of bulk commodities by locating future industrial capacities near the coast."
+       ],
+       [
+        "C",
+        "Improving defense capabilities of India near the coast"
+       ],
+       [
+        "D",
+        "Optimizating time/cost EXIM container movement"
+       ],
+       [
+        "E",
+        "Improving export competitiveness by developing port proximate discrete manufacturing chesters"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Sagarmala's vision is to cut logistics costs: cheaper cargo transport, industrial capacity near the coast, optimised EXIM container movement and port-proximate manufacturing clusters; defence capability is not part of it."
+     },
+     {
+      "n": 56,
+      "nta_n": 106,
+      "qid": "37674913533",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Why Jawaharlal Nehru adopted non-alignment as the Lodestar of India's Foreign Policy?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C, D Only",
+       "A, B Only",
+       "B, C Only",
+       "B, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Avoid the opportunity cost of defence spending"
+       ],
+       [
+        "B",
+        "Intended to maintaining India's hard won independence"
+       ],
+       [
+        "C",
+        "Intended to contain Communism in the region"
+       ],
+       [
+        "D",
+        "Intended to contain Capitalism in the region"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Non-alignment let India avoid the cost of bloc-driven defence spending and protect its newly won independence of decision; it was not aimed at containing communism or capitalism."
+     },
+     {
+      "n": 57,
+      "nta_n": 107,
+      "qid": "37674913534",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "The last two countries who were admitted and made members of NATO in 2023?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A and D Only",
+       "B and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Poland"
+       ],
+       [
+        "B",
+        "Finland"
+       ],
+       [
+        "C",
+        "Hungary"
+       ],
+       [
+        "D",
+        "Latvia"
+       ],
+       [
+        "E",
+        "Sweden"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Finland (April 2023) and Sweden (March 2024) are NATO's two newest members; Poland, Hungary and Latvia joined in 1999 and 2004."
+     },
+     {
+      "n": 58,
+      "nta_n": 108,
+      "qid": "37674913535",
+      "section": "South Asia",
+      "q": "Who among the following military commanders have commanded the International Security Assistance Force (ISAF) in Afghanistan\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, C and D Only",
+       "B, C and D Only",
+       "A, B and C Only",
+       "A and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Stanley McChrystal"
+       ],
+       [
+        "B",
+        "David Richards"
+       ],
+       [
+        "C",
+        "David H. Petraeus"
+       ],
+       [
+        "D",
+        "William C. Westmoreland"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "McChrystal, David Richards and Petraeus all commanded ISAF; Westmoreland commanded US forces in Vietnam."
+     },
+     {
+      "n": 59,
+      "nta_n": 109,
+      "qid": "37674913536",
+      "section": "Contemporary International Developments",
+      "q": "Consider the following statements regarding the Russia-Ukraine War.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and B Only",
+       "B and C Only",
+       "A, B and C Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Russia-Ukraine war started in 2023"
+       ],
+       [
+        "B",
+        "Poland has seen the largest influx of Ukrainian refugees"
+       ],
+       [
+        "C",
+        "More than 6 million Ukrainians have sought refuge abroad"
+       ],
+       [
+        "D",
+        "By the end of 2023, 2.5 million civilians had lost their lives"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Poland received the largest initial influx of Ukrainian refugees and more than 6 million Ukrainians sought refuge abroad; the war began in February 2022 and civilian deaths were in the tens of thousands, not 2.5 million."
+     },
+     {
+      "n": 60,
+      "nta_n": 110,
+      "qid": "37674913537",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following are the principles of the New International Economic Order (NIEO) as per the UNGA declaration of 1974?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and C Only",
+       "A, B and D Only",
+       "A, B, C Only",
+       "B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Preferential and non-reciprocal treatment for developing countries wherever feasible, in all fields of international economic cooperation whenever possible"
+       ],
+       [
+        "B",
+        "The need for all states to put as end to the waste of natural resources, including food products"
+       ],
+       [
+        "C",
+        "The right of every country to adopt the economic and social system that it deems the most appropriate for its own development"
+       ],
+       [
+        "D",
+        "Extensions of active assistance to developing countries by the whole international community, depending on the political/military conditions"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The 1974 Declaration includes preferential non-reciprocal treatment, ending waste of natural resources and each state's right to choose its economic system; assistance was to be free of political or military conditions, so D is wrong."
+     },
+     {
+      "n": 61,
+      "nta_n": 111,
+      "qid": "37674913538",
+      "section": "Political Theory & Thought",
+      "q": "Which of the following is/are part of Shadgunya methods of foreign policy according to Kautilya?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, E Only",
+       "C, D, E Only",
+       "A, C, D Only",
+       "B, C, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Vigraha"
+       ],
+       [
+        "B",
+        "Yana"
+       ],
+       [
+        "C",
+        "Udasina"
+       ],
+       [
+        "D",
+        "Prakriti"
+       ],
+       [
+        "E",
+        "Asana"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The six measures (shadgunya) are sandhi, vigraha, asana, yana, samshraya and dvaidhibhava; udasina and prakriti are mandala terms, not gunas."
+     },
+     {
+      "n": 62,
+      "nta_n": 112,
+      "qid": "37674913539",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following statement is/are correct regarding migration studies\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "A and C Only",
+       "B, C and D Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The office of the UNHCR was created in 1950"
+       ],
+       [
+        "B",
+        "Refugees and Internally Displaced Persons come under the same category of migration"
+       ],
+       [
+        "C",
+        "The Twenty-first century witnessed major refugee crisis in Africa and Middle East Asia"
+       ],
+       [
+        "D",
+        "Rohingya refugees are the origins of Bangladesh"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "UNHCR was created by the UNGA in December 1950, and the 21st century saw major refugee crises in Africa and West Asia; refugees (who cross borders) differ from IDPs, and Rohingya originate from Myanmar."
+     },
+     {
+      "n": 63,
+      "nta_n": 113,
+      "qid": "37674913540",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following statements are correct?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, D, E Only",
+       "B, C, D Only",
+       "A, B, C, D Only",
+       "C, D, E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "India has a diplomatic mission in North Korea."
+       ],
+       [
+        "B",
+        "India has a diplomatic mission in Estonia."
+       ],
+       [
+        "C",
+        "India has a diplomatic relation with Solomon Island."
+       ],
+       [
+        "D",
+        "East Timor has diplomatic mission in India."
+       ],
+       [
+        "E",
+        "India has no diplomatic relations with Iraq."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "India has embassies in Pyongyang and Tallinn, relations with Solomon Islands, and Timor-Leste has a mission in India; India does have diplomatic relations with Iraq, so E is false."
+     },
+     {
+      "n": 64,
+      "nta_n": 114,
+      "qid": "37674913541",
+      "section": "Contemporary International Developments",
+      "q": "Which of the following events are correct ?\nChoose the correct answer from the options given below:",
+      "options": [
+       "B and C Only",
+       "A and B Only",
+       "D and E Only",
+       "C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The initial number of EU member was Six."
+       ],
+       [
+        "B",
+        "Morroco has withdrawn its membership from AU"
+       ],
+       [
+        "C",
+        "India has become the member of NSG"
+       ],
+       [
+        "D",
+        "USA re-established economic relation with Iran in 2023"
+       ],
+       [
+        "E",
+        "USA has withdrawn its forces from Afghanistan in 2020."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The European Communities began with six members, and Morocco withdrew from the OAU (the AU's predecessor) in 1984, rejoining in 2017; India is not in the NSG, the US did not restore economic ties with Iran, and US withdrawal from Afghanistan was in 2021."
+     },
+     {
+      "n": 65,
+      "nta_n": 115,
+      "qid": "37674913542",
+      "section": "International History & Chronology",
+      "q": "Which of the following statesmen are highly appreciated for their contribution to NAM?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, D, E Only",
+       "B, C, D Only",
+       "C, D, E Only",
+       "A, B, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Sukarno of Indonesia"
+       ],
+       [
+        "B",
+        "Tito of Yugoslavia"
+       ],
+       [
+        "C",
+        "Rhee of South Korea"
+       ],
+       [
+        "D",
+        "Nasser of Egypt"
+       ],
+       [
+        "E",
+        "Limann of Ghana"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Sukarno, Tito and Nasser, with Nehru and Nkrumah, are NAM's founding leaders; Syngman Rhee was a US ally and Limann a later Ghanaian president."
+     },
+     {
+      "n": 66,
+      "nta_n": 116,
+      "qid": "37674913543",
+      "section": "West Asia",
+      "q": "Correlate correctly the issues/events of the Israel-Palestine conflict.\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, D Only",
+       "A, B, C Only",
+       "A, B, D Only",
+       "B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Yom Kippur War is also known as 1973 Arab-Israeli War"
+       ],
+       [
+        "B",
+        "Hamas took over governance of Gaza after it won 2006 Palestinian legislative elections"
+       ],
+       [
+        "C",
+        "A popular uprising by the Palestinians against the Israeli occupation began in 1974"
+       ],
+       [
+        "D",
+        "Operation Al-Aqsa Flood is associated with Hamas"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Yom Kippur War is the 1973 Arab-Israeli War, Hamas took Gaza after winning the 2006 elections (consolidated in 2007), and Operation Al-Aqsa Flood was Hamas's 7 October 2023 attack; the first intifada began in 1987, not 1974."
+     },
+     {
+      "n": 67,
+      "nta_n": 117,
+      "qid": "37674913544",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which among the following are correct?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C Only",
+       "B, A Only",
+       "A, C Only",
+       "B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Country's soft power has been identified on the basis of its culture, its political values and its foreign policy"
+       ],
+       [
+        "B",
+        "Vibrant and open culture, values such as democracy, guarantee of a free press is seen as enhancing a country's soft power"
+       ],
+       [
+        "C",
+        "Foreign policy is currently encompassing many multi-lateral platforms to enable greater participation in international decision making"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Nye identifies soft power in culture, political values and foreign policy; open culture, democracy and a free press enhance it; and multilateral engagement widens participation in decision making."
+     },
+     {
+      "n": 68,
+      "nta_n": 118,
+      "qid": "37674913545",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Consider the following :\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "A and C Only",
+       "B, C and D Only",
+       "A, B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Gujral doctrine has been applied to improve relations with South Asian neighbours"
+       ],
+       [
+        "B",
+        "Bilateral Benificialism has been introduced by I. K. Gujral"
+       ],
+       [
+        "C",
+        "\"Neighbourhood First\" policy is adopted by Prime Minister Narendra Modi"
+       ],
+       [
+        "D",
+        "\"Neighbourhood First\" policy is one of the principals of SAARC"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The Gujral Doctrine sought better ties with South Asian neighbours and Neighbourhood First is the Modi government's policy; Gujral's principle was non-reciprocity rather than bilateral beneficialism, and Neighbourhood First is not a SAARC principle."
+     },
+     {
+      "n": 69,
+      "nta_n": 119,
+      "qid": "37674913546",
+      "section": "South Asia",
+      "q": "Which of the following is/are correct about SAARC?\nChoose the correct answer from the options given below:",
+      "options": [
+       "B Only",
+       "A, B and C Only",
+       "B and C Only",
+       "A and B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "In the SAARC Summit, all the bilateral issues are discussed in a manner to resolve them"
+       ],
+       [
+        "B",
+        "All the decisions in SAARC summit are taken on consensus"
+       ],
+       [
+        "C",
+        "Afghanistan become member of SAARC in 2010"
+       ],
+       [
+        "D",
+        "Myanmar became member of SAARC in 2007"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The SAARC Charter requires decisions by unanimity and excludes bilateral and contentious issues; Afghanistan joined in 2007 and Myanmar is not a member."
+     },
+     {
+      "n": 70,
+      "nta_n": 120,
+      "qid": "37674913547",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Identify the correct statements regarding QUAD's Indo-Pacific Strategy.\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, C Only",
+       "A, B, C Only",
+       "A, D Only",
+       "B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The core objective of the QUAD is to secure a rules-based global order"
+       ],
+       [
+        "B",
+        "The QUAD focuses on freedom of navigation and a liberal trading system"
+       ],
+       [
+        "C",
+        "Strategically to counter China's hegemonic design in the Indo-Pacific"
+       ],
+       [
+        "D",
+        "The QUAD countries are willing to establish a military-base in the North Pacific"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The Quad stresses a rules-based order, freedom of navigation and open trade, and is widely seen as balancing China; it has no plan for a joint military base in the North Pacific."
+     },
+     {
+      "n": 71,
+      "nta_n": 121,
+      "qid": "37674913548",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Correctly match the gender-related international conventions.\nChoose the correct answer from the options given below:",
+      "options": [
+       "B, C Only",
+       "A, C Only",
+       "A, B, C Only",
+       "B, C, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The first United Nations World Conference on Women was held in 1975 in Mexico City"
+       ],
+       [
+        "B",
+        "The UN General Assembly adopts the convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) in 1979"
+       ],
+       [
+        "C",
+        "The Beijing Platform was put forward in 1995"
+       ],
+       [
+        "D",
+        "Sustainable Development Goals (SDGs), including the achievement of gender equality was adopted in 2000"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The first UN World Conference on Women was in Mexico City (1975), CEDAW was adopted in 1979 and the Beijing Platform in 1995; the SDGs were adopted in 2015, not 2000."
+     },
+     {
+      "n": 72,
+      "nta_n": 122,
+      "qid": "37674913549",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which among the following are true about global commons?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C Only",
+       "B, C, D Only",
+       "A, C, D Only",
+       "C, B, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The Earth's atmosphere, Antartica, Ocean floor and outer space are considered as part of the global commons"
+       ],
+       [
+        "B",
+        "The global commons are outside sovereign jurisdiction"
+       ],
+       [
+        "C",
+        "The question of managing the global commons has reflected the North-South divide"
+       ],
+       [
+        "D",
+        "The countries of the North are more concerned about the protection of the global commons than the countries of the South"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The atmosphere, Antarctica, the ocean floor and outer space are global commons lying outside sovereign jurisdiction, and their management reflects the North-South divide; the key does not accept D as a settled claim."
+     },
+     {
+      "n": 73,
+      "nta_n": 123,
+      "qid": "37674913550",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which of the following is not correct for the thesis of the clash of civilizations?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A Only",
+       "A, C Only",
+       "B, C Only",
+       "A, B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The relative decline of the West"
+       ],
+       [
+        "B",
+        "The rise of the Asian economy and its associated cultural affirmation"
+       ],
+       [
+        "C",
+        "The never-ending quest of the West for market expansion"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The key gives B and C. Huntington's thesis rests on the relative decline of the West; the key treats Asian economic rise with cultural affirmation and the West's quest for market expansion as not part of the thesis as framed here."
+     },
+     {
+      "n": 74,
+      "nta_n": 124,
+      "qid": "37674913551",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Identify the incorrect answer in the following :\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C Only",
+       "C, B Only",
+       "D Only",
+       "A, D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Globalization has contributed to certain extent of deterritorialization"
+       ],
+       [
+        "B",
+        "State sovereignty has lost its significance due to globalization"
+       ],
+       [
+        "C",
+        "One can witness time-space compression in a globalized world"
+       ],
+       [
+        "D",
+        "The disaggregated state is the consequences of the process of globalization"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The key treats only D as incorrect: deterritorialisation, time-space compression and a changed role of sovereignty are accepted features of globalisation, while the disaggregated state is not simply a consequence of globalisation."
+     },
+     {
+      "n": 75,
+      "nta_n": 125,
+      "qid": "37674913552",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which of the following theoretical propositions is/are correct?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B Only",
+       "B, C Only",
+       "A Only",
+       "B Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Constructivists argue that identity shapes perception of \"reality\""
+       ],
+       [
+        "B",
+        "Positivists argue that language shapes perception of \"reality\""
+       ],
+       [
+        "C",
+        "Post-positivists argue that there is an objective reality that can be measured"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Constructivists hold that identity shapes perceived reality; it is post-positivists who stress language, and positivists who hold that an objective, measurable reality exists."
+     },
+     {
+      "n": 76,
+      "nta_n": 126,
+      "qid": "37674913553",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-IV, B-I, C-III, D-II",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-I, C-IV, D-II",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Agreements/Treaties)",
+        "LIST-II (Year)"
+       ],
+       "left": [
+        "Biological Weapons Convention (BWC)",
+        "Chemical Weapons Convention (CWC)",
+        "Comprehensive Test Ban Treaty (CTBT)",
+        "Nuclear Non-Proliferation Treaty (NPT)"
+       ],
+       "right": [
+        "1997",
+        "1968",
+        "1972",
+        "1996"
+       ]
+      },
+      "answer": 2,
+      "explanation": "BWC was opened for signature in 1972 (III), the CWC entered into force in 1997 (I), the CTBT was adopted in 1996 (IV) and the NPT signed in 1968 (II)."
+     },
+     {
+      "n": 77,
+      "nta_n": 127,
+      "qid": "37674913554",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-III, C-I, D-IV",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-IV, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (India's operations)",
+        "LIST-II (Related Issues)"
+       ],
+       "left": [
+        "Operation Cactus Lily",
+        "Operation Meghdoot",
+        "Operation Pawan",
+        "Operation Devi Shakti"
+       ],
+       "right": [
+        "Indo-Pak Border (1971)",
+        "Siachen Glacier (1984)",
+        "IPKF (1987)",
+        "Afghanistan Evacuation (2021)"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Operation Cactus Lily was the 1971 Indo-Pak operation (I), Meghdoot secured Siachen in 1984 (II), Pawan was the IPKF operation in Sri Lanka in 1987 (III) and Devi Shakti the 2021 Afghanistan evacuation (IV)."
+     },
+     {
+      "n": 78,
+      "nta_n": 128,
+      "qid": "37674913555",
+      "section": "International History & Chronology",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-III, B-I, C-IV, D-II",
+       "A-III, B-IV, C-I, D-II",
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-III, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (International Treaty/Accords)",
+        "LIST-II (Year)"
+       ],
+       "left": [
+        "Paris Climate Accords",
+        "Treaty on the Prohibition of Nuclear Weapons (TPNW)",
+        "Oslo Accords",
+        "India-USSR Peace and Friendship Treaty"
+       ],
+       "right": [
+        "1993",
+        "1971",
+        "2015",
+        "2017"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Paris Agreement 2015 (III), TPNW 2017 (IV), Oslo Accords 1993 (I), India-USSR Treaty of Peace and Friendship 1971 (II)."
+     },
+     {
+      "n": 79,
+      "nta_n": 129,
+      "qid": "37674913556",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-IV, B-II, C-III, D-I",
+       "A-II, B-IV, C-III, D-I",
+       "A-II, B-III, C-IV, D-I",
+       "A-III, B-II, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Ideas/Event)",
+        "LIST-II (Scholar/Stateman)"
+       ],
+       "left": [
+        "Era of Multiple Schism",
+        "Long Telegram",
+        "Thucydide Trap",
+        "Waves of Democracy"
+       ],
+       "right": [
+        "Samuel P. Huntington",
+        "Michael T. Klare",
+        "George F. Kennan",
+        "Graham T. Allison"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Michael Klare wrote of an era of multiple schisms (II), George Kennan sent the Long Telegram (III), Graham Allison coined the Thucydides Trap (IV) and Samuel Huntington described waves of democracy (I)."
+     },
+     {
+      "n": 80,
+      "nta_n": 130,
+      "qid": "37674913557",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-IV, C-III, D-I",
+       "A-IV, B-I, C-II, D-III",
+       "A-III, B-IV, C-II, D-I",
+       "A-I, B-IV, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Thinkers)",
+        "LIST-II (Books)"
+       ],
+       "left": [
+        "Kenneth Waltz",
+        "Robert O. Keohane",
+        "Andrew Linklater",
+        "Hans J. Morgenthau"
+       ],
+       "right": [
+        "After Hegemony : Cooperation and Discord in the World Political Economy",
+        "Men and Citizens in the Theory of International Relations",
+        "Politics Among Nations : The Struggle for Power and Peace",
+        "Theory of International Politics"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Waltz wrote Theory of International Politics (IV), Keohane After Hegemony (I), Linklater Men and Citizens in the Theory of International Relations (II) and Morgenthau Politics Among Nations (III)."
+     },
+     {
+      "n": 81,
+      "nta_n": 131,
+      "qid": "37674913558",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-I, B-II, C-IV, D-III",
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-II, C-III, D-I",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I",
+        "LIST-II"
+       ],
+       "left": [
+        "The Anarchical Society : A Study of Order in World Politics",
+        "Democratic Ideals and Realities",
+        "Tradition Never Dies",
+        "Terror and Resistance"
+       ],
+       "right": [
+        "Headley Bull",
+        "H. J. Mackinder",
+        "E. V. Walter",
+        "S. S. Bawa"
+       ]
+      },
+      "answer": 0,
+      "explanation": "The Anarchical Society is by Hedley Bull (I), Democratic Ideals and Reality by Mackinder (II), Tradition Never Dies by S. S. Bawa (IV) and Terror and Resistance by E. V. Walter (III)."
+     },
+     {
+      "n": 82,
+      "nta_n": 132,
+      "qid": "37674913559",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-IV, C-I, D-III",
+       "A-I, B-IV, C-II, D-II",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Theory)",
+        "LIST-II (Thinker)"
+       ],
+       "left": [
+        "Relative realism",
+        "Transcendental realism",
+        "Defensive neorealism",
+        "Neoclassical realism"
+       ],
+       "right": [
+        "Jack Snyder",
+        "George F. Kennan",
+        "Randall Schweller",
+        "Hans J. Morgenthau"
+       ]
+      },
+      "answer": 0,
+      "explanation": "The key pairs relative realism with Kennan (II), transcendental realism with Morgenthau (IV), defensive neorealism with Jack Snyder (I) and neoclassical realism with Randall Schweller (III)."
+     },
+     {
+      "n": 83,
+      "nta_n": 133,
+      "qid": "37674913560",
+      "section": "West Asia",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-II, B-IV, C-I, D-III",
+       "A-II, B-III, C-I, D-IV",
+       "A-I, B-II, C-III, D-IV",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Organizations)",
+        "LIST-II (Years of establishment)"
+       ],
+       "left": [
+        "OPEC",
+        "Islamic Conference Organization",
+        "Arab League",
+        "Gulf Co-operation Council"
+       ],
+       "right": [
+        "1945",
+        "1960",
+        "1969",
+        "1981"
+       ]
+      },
+      "answer": 1,
+      "explanation": "OPEC 1960 (II), Organisation of Islamic Conference 1969 (III), Arab League 1945 (I), Gulf Cooperation Council 1981 (IV)."
+     },
+     {
+      "n": 84,
+      "nta_n": 134,
+      "qid": "37674913561",
+      "section": "South Asia",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (SAARC centers)",
+        "LIST-II (Location)"
+       ],
+       "left": [
+        "SAARC Agricultural Information Centre",
+        "SAARC Tuberculosis Centre",
+        "SAARC Documentation Centre",
+        "SAARC Human Resources Development Centre"
+       ],
+       "right": [
+        "Kathmandu",
+        "Dhaka",
+        "Islamabad",
+        "New Delhi"
+       ]
+      },
+      "answer": 1,
+      "explanation": "SAARC Agricultural Information Centre was in Dhaka (II), the Tuberculosis Centre is in Kathmandu (I), the Documentation Centre in New Delhi (IV) and the Human Resources Development Centre in Islamabad (III)."
+     },
+     {
+      "n": 85,
+      "nta_n": 135,
+      "qid": "37674913562",
+      "section": "Americas",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Regional Trade Groups)",
+        "LIST-II (Member)"
+       ],
+       "left": [
+        "NAFTA",
+        "MERCOSUR",
+        "CAFTA-DR",
+        "CACM"
+       ],
+       "right": [
+        "USA",
+        "Costa Rica",
+        "Argentina",
+        "Canada"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Canada is in NAFTA (IV), Argentina in MERCOSUR (III), the USA in CAFTA-DR (I) and Costa Rica in the Central American Common Market (II)."
+     },
+     {
+      "n": 86,
+      "nta_n": 136,
+      "qid": "37674913563",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-III, C-II, D-I",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Authors)",
+        "LIST-II (Books)"
+       ],
+       "left": [
+        "Jagdish Bhagwati",
+        "Amartya Sen",
+        "Thomas Pogge",
+        "Sumit Ganguly"
+       ],
+       "right": [
+        "In Defense of Globalization",
+        "Realizing Rawls",
+        "Development as Freedom",
+        "India as an Emerging Power"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Bhagwati wrote In Defense of Globalization (I), Sen Development as Freedom (III), Pogge Realizing Rawls (II) and Sumit Ganguly India as an Emerging Power (IV)."
+     },
+     {
+      "n": 87,
+      "nta_n": 137,
+      "qid": "37674913564",
+      "section": "International History & Chronology",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-IV, B-III, C-I, D-II",
+       "A-III, B-IV, C-I, D-II",
+       "A-III, B-II, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Events)",
+        "LIST-II (Year of occurrence)"
+       ],
+       "left": [
+        "Rwanda Genocide",
+        "Kosovo War",
+        "September 11 terrorist attacks on the US",
+        "Gulf War"
+       ],
+       "right": [
+        "2001",
+        "1991",
+        "1994",
+        "1999"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Rwanda genocide 1994 (III), Kosovo War 1999 (IV), 9/11 attacks 2001 (I), Gulf War 1991 (II)."
+     },
+     {
+      "n": 88,
+      "nta_n": 138,
+      "qid": "37674913565",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-I, B-IV, C-II, D-III",
+       "A-III, B-II, C-IV, D-I",
+       "A-II, B-III, C-I, D-IV",
+       "A-III, B-IV, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Article of NPT)",
+        "LIST-II (Provisions)"
+       ],
+       "left": [
+        "ARTICLE I",
+        "ARTICLE IV",
+        "ARTICLE VI",
+        "ARTICLE X"
+       ],
+       "right": [
+        "Requires a nation to give 3 months notice to withdraw from the Treaty",
+        "Commits the NWSs to pursue negotiations for the cessation of the nuclear arms race for nuclear disarmament",
+        "NWS agree not to help non-nuclear weapon states to develop or acquire nuclear weapons",
+        "Acknowledges the inalienable right of NWSs to research, develop and use nuclear energy for non-weapons purposes"
+       ]
+      },
+      "answer": 3,
+      "explanation": "NPT Article I bars nuclear-weapon states from helping others acquire weapons (III), Article IV affirms the right to peaceful nuclear energy (IV), Article VI commits to disarmament negotiations (II) and Article X allows withdrawal on three months' notice (I)."
+     },
+     {
+      "n": 89,
+      "nta_n": 139,
+      "qid": "37674913566",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-III, B-II, C-IV, D-I",
+       "A-I, B-II, C-IV, D-III",
+       "A-I, B-III, C-IV, D-II",
+       "A-III, B-I, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (Politicians)",
+        "LIST-II (Statements)"
+       ],
+       "left": [
+        "MARGARET THATCHER",
+        "NAPOLEAN BONAPARTE",
+        "MAO ZEDONG",
+        "RONALD REAGAN"
+       ],
+       "right": [
+        "In Politics stupidity is not a handicap",
+        "Politics is war without bloodshed while war is politics with bloodshed",
+        "I am extraordinarily patient, provided I get my own way in the end",
+        "Inflation is as violent as a mugger, as frightening as an armed robber and as deadly as a hit man."
+       ]
+      },
+      "answer": 3,
+      "explanation": "Thatcher: \"I am extraordinarily patient, provided I get my own way in the end\" (III); Napoleon: \"In politics stupidity is not a handicap\" (I); Mao: \"Politics is war without bloodshed\" (II); Reagan compared inflation to a mugger (IV)."
+     },
+     {
+      "n": 90,
+      "nta_n": 140,
+      "qid": "37674913567",
+      "section": "International History & Chronology",
+      "q": "Match the LIST-I with LIST-II",
+      "options": [
+       "A-III, B-IV, C-II, D-I",
+       "A-IV, B-III, D-I, D-II",
+       "A-II, B-I, C-III, D-IV",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "LIST-I (War/Crisis)",
+        "LIST-II (Year)"
+       ],
+       "left": [
+        "The Korean War",
+        "The Bay of Pigs War",
+        "The Russo-Japanese War",
+        "The Suez Crisis"
+       ],
+       "right": [
+        "1904-1905",
+        "1956",
+        "1961",
+        "1950-1953"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Korean War 1950-1953 (IV), Bay of Pigs 1961 (III), Russo-Japanese War 1904-1905 (I), Suez Crisis 1956 (II); option 2 prints \"D-I\" where C-I is meant."
+     },
+     {
+      "n": 91,
+      "nta_n": 141,
+      "qid": "37674913569",
+      "section": "Contemporary International Developments",
+      "q": "What can you infer from the above passage?",
+      "options": [
+       "The BRICS rejects every aspect of Washington Consensus.",
+       "The BRICS accepts some aspects of Washington Consensus",
+       "The BRICS is a replica of Washington Consensus",
+       "The BRICS and Washington Consensus are not engaging with each other"
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "The passage says the BRICS balanced the adoption of select parts of the Washington Consensus template with state-led policies."
+     },
+     {
+      "n": 92,
+      "nta_n": 142,
+      "qid": "37674913570",
+      "section": "Contemporary International Developments",
+      "q": "Which of the following is not true about the BRICs?",
+      "options": [
+       "Its share in the global economy has increased",
+       "It has transformed the neoliberal economic order",
+       "It has autonomy from the Washington Consensus",
+       "It plays an important role in the global economy."
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "The passage states the BRICS have neither pioneered a post-neoliberal transformation, so saying they transformed the neoliberal order is not true."
+     },
+     {
+      "n": 93,
+      "nta_n": 143,
+      "qid": "37674913571",
+      "section": "Contemporary International Developments",
+      "q": "The author refers to \"transnational policy paradigm\" in the passage. It refers to :",
+      "options": [
+       "BRICS Policy",
+       "The policy of the rising states",
+       "Policy of Washington Consensus",
+       "Welfare policies of the government"
+      ],
+      "group": "g3",
+      "answer": 2,
+      "explanation": "The transnational policy paradigm the passage discusses is the Washington Consensus template promoted by the IMF and World Bank."
+     },
+     {
+      "n": 94,
+      "nta_n": 144,
+      "qid": "37674913572",
+      "section": "Contemporary International Developments",
+      "q": "What was considered as common denominator for the formation of BRICs?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and E",
+       "A, C and E",
+       "A, B and D",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "Sustainable financial assets providers for higher economic growth."
+       ],
+       [
+        "B",
+        "Protect emerging economy, nascent financial institutions"
+       ],
+       [
+        "C",
+        "Risk-taking, short term financial assets providers for low economic growth."
+       ],
+       [
+        "D",
+        "Protected, advanced economy, matured financial market"
+       ],
+       [
+        "E",
+        "To provide a greater degree of policy autonomy"
+       ]
+      ],
+      "group": "g3",
+      "answer": 0,
+      "explanation": "The passage presents the BRICS as safe, long-term financial asset providers with a greater degree of policy autonomy, i.e. A and E."
+     },
+     {
+      "n": 95,
+      "nta_n": 145,
+      "qid": "37674913573",
+      "section": "Contemporary International Developments",
+      "q": "Why is the Global South dependent on international financial institutions?",
+      "options": [
+       "Developed Economies",
+       "Weak domestic financial market",
+       "High economic growth",
+       "Stable political system"
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "States of the Global South lack the BRICS' autonomy because their weak domestic financial markets leave them reliant on the IMF and World Bank."
+     },
+     {
+      "n": 96,
+      "nta_n": 146,
+      "qid": "37674913575",
+      "section": "Political Theory & Thought",
+      "q": "Kautilya's view of inter-state relations belongs to which school of thought?",
+      "options": [
+       "Realist",
+       "Neo-realist",
+       "Liberalist",
+       "Neo-liberalist"
+      ],
+      "group": "g4",
+      "answer": 0,
+      "explanation": "Kautilya's emphasis on self-interest, power and the irrelevance of justice between states is classical realism."
+     },
+     {
+      "n": 97,
+      "nta_n": 147,
+      "qid": "37674913576",
+      "section": "Political Theory & Thought",
+      "q": "According to Kautilya in international relations.",
+      "options": [
+       "Diplomatic mission serves the cause of peace",
+       "Diplomatic mission serves as mediator",
+       "Diplomatic mission helps with the timing of the war",
+       "Diplomatic mission bridges the areas of conflict"
+      ],
+      "group": "g4",
+      "answer": 2,
+      "explanation": "The passage says diplomatic missions do not serve peace but help with the timing of conquest."
+     },
+     {
+      "n": 98,
+      "nta_n": 148,
+      "qid": "37674913577",
+      "section": "Political Theory & Thought",
+      "q": "Kautilya considers that nations co-exist because:",
+      "options": [
+       "They believe in justice",
+       "They want rule of law",
+       "They possess equal military power",
+       "They are dependent on each other"
+      ],
+      "group": "g4",
+      "answer": 2,
+      "explanation": "Treaties are observed, per the passage, only because there is a balance of power, i.e. comparable military strength."
+     },
+     {
+      "n": 99,
+      "nta_n": 149,
+      "qid": "37674913578",
+      "section": "Political Theory & Thought",
+      "q": "How did Kautilya visualize justice and peace in the subcontinent?",
+      "options": [
+       "Make treaties with the states",
+       "Expand and take states into their protective fold",
+       "Not to attack the weaker states",
+       "Live with established rule of law"
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "Kautilya's vijigishu seeks to conquer and bring states under one protective rule (chakravartin ideal), which he saw as the way to order in the subcontinent."
+     },
+     {
+      "n": 100,
+      "nta_n": 150,
+      "qid": "37674913579",
+      "section": "Political Theory & Thought",
+      "q": "\"Silent warfare\" was used for the first time by Kautilya. What did refer to ?",
+      "options": [
+       "In open having cordiality with the enemy but harassing it by other means.",
+       "Being friends at multilateral forum but pursing enmity in bilateral relations.",
+       "Allowing friendship among commoners but pursing enmity at political level.",
+       "Openly damaging enemy's strength by instigating officers for quarrel and assassination."
+      ],
+      "group": "g4",
+      "answer": 0,
+      "explanation": "Silent warfare means openly praising the enemy as a friend while covertly striking him with calamities, assassinations and instigated quarrels."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "pyq-2024-09-03",
+  "kind": "pyq",
+  "date": "2024-09-03",
+  "label": "PYQ · 3 Sep 2024 (Shift 1)",
+  "level": "Real paper",
+  "blurb": "The exact NTA paper held on 3 September 2024, Shift 1. Answers from NTA's official final answer key.",
+  "exam": {
+   "exam": "UGC-NET June 2024 cycle (re-exam)",
+   "date": "2024-09-03",
+   "dateText": "3 September 2024",
+   "shift": "Shift 1",
+   "sourcePdf": "ugc-net-2024-politics-question-paper-pdf-sep-03-2024-shift-1-1778142357.pdf",
+   "keyUrl": "https://ugcnet.nta.ac.in/images/91183668c5ad0679b66b542ceacd97f0893231eac9c21287ecd5b3b10512dd70.pdf",
+   "keyHeader": "Shift: SHIFT | Exam Date: 03.09.2024"
+  },
+  "papers": {
+   "paper1": {
+    "id": "paper1",
+    "title": "Paper I",
+    "subtitle": "General Paper on Teaching & Research Aptitude",
+    "minutes": 60,
+    "marksPerQ": 2,
+    "groups": {
+     "g1": {
+      "title": "City-wise Number of People",
+      "text": "The following table shows the number of people (in lakhs) living in five different cities A-E along with the ratio of number of people in three different age groups I, II and III among them. People are classified in three age groups as Group-I: 0 to less than 21 years; Group- II: 21 to less than 41 years nd Group-III: 41 years and above. Based on the data in the table, answer the questions that follow.",
+      "table": {
+       "headers": [
+        "City",
+        "Number of people (in lakhs)",
+        "Ratio of Number of people in Age-groups I : II : III"
+       ],
+       "rows": [
+        [
+         "A",
+         "14.4",
+         "1 : 3 : 2"
+        ],
+        [
+         "B",
+         "16",
+         "2 : 3 : 3"
+        ],
+        [
+         "C",
+         "19.2",
+         "1 : 1 : 2"
+        ],
+        [
+         "D",
+         "12.8",
+         "3 : 1 : 4"
+        ],
+        [
+         "E",
+         "12",
+         "1 : 3 : 1"
+        ]
+       ]
+      }
+     },
+     "g2": {
+      "title": "Ethical living",
+      "text": "Ethical living is concerned primarily with the interpersonal dimension of our behavior. How do we treat one another individually and in groups---and increasingly, other species and the environment? The key here is that morality brings us into contact with others and asks us to consider the quality of that contact. We start asking ourselves: 'Is that the way I should treat someone else?' 'Is that the way someone else should treat me?' Because we have the ability to be critical of our interpersonal behavior and our interaction with animals, we have the ability to develop codes and norms to guide that behavior and interaction. Those moral norms and codes, in addition to a set of virtuous character traits, are what we mean when we talk about ethics.\n\nEthics poses questions about how we ought to act in relationships and how we should live with one another. Ethics asks us to consider whether our actions are right or wrong. It also asks us how those character traits that help humans flourish (such as integrity, honest, faithfulness and compassion) play out in everyday living. Ethical norms and principles have developed over time and across cultures, as rational people of goodwill consider human relationships and how human beings act when they are at their best.\n\nThis everyday ethical reflection must occur before we can effectively confront the larger moral questions. A person who wants to take moral leadership in global issues must take special responsibility for what is going on inside his or her own self—inside his or her own consciousness—lest the act of leadership create more harm than good. All of us can be leaders for good; the choice is ours."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 1,
+      "qid": "3421238884",
+      "section": "Data Interpretation",
+      "q": "What is the ratio of the number of people of age group-I of city A and D together to the number of people of age group-I of city C and E together?",
+      "options": [
+       "1:2",
+       "1:1",
+       "2:1",
+       "3:2"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Group-I: A = 14.4 x 1/6 = 2.4, D = 12.8 x 3/8 = 4.8, total 7.2 lakh; C = 19.2 x 1/4 = 4.8, E = 12 x 1/5 = 2.4, total 7.2 lakh. Ratio 7.2 : 7.2 = 1 : 1."
+     },
+     {
+      "n": 2,
+      "nta_n": 2,
+      "qid": "3421238885",
+      "section": "Data Interpretation",
+      "q": "Number of people in age group III of city D is _______% more than that of age group II of city B.",
+      "options": [
+       "7%",
+       "6 1/4%",
+       "6 2/3%",
+       "6%"
+      ],
+      "group": "g1",
+      "answer": 2,
+      "explanation": "Group III of D = 12.8 x 4/8 = 6.4 lakh; Group II of B = 16 x 3/8 = 6 lakh. (6.4 - 6)/6 x 100 = 6 2/3%."
+     },
+     {
+      "n": 3,
+      "nta_n": 3,
+      "qid": "3421238886",
+      "section": "Data Interpretation",
+      "q": "The difference between the total number of people in age group II of city A and B together and age group III of city C and E together is",
+      "options": [
+       "2 lakhs",
+       "1.2 lakhs",
+       "2.4 lakhs",
+       "0.8 lakhs"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Group II: A = 14.4 x 3/6 = 7.2, B = 6, total 13.2 lakh. Group III: C = 19.2 x 2/4 = 9.6, E = 12 x 1/5 = 2.4, total 12 lakh. Difference = 1.2 lakhs."
+     },
+     {
+      "n": 4,
+      "nta_n": 4,
+      "qid": "3421238887",
+      "section": "Data Interpretation",
+      "q": "Number of people of age group I is more than 4 lakhs in exactly _______ city/cities.",
+      "options": [
+       "one",
+       "two",
+       "three",
+       "four"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Group I: A 2.4, B 4.0, C 4.8, D 4.8, E 2.4 lakh. Only C and D exceed 4 lakh (B is exactly 4), so two cities."
+     },
+     {
+      "n": 5,
+      "nta_n": 5,
+      "qid": "3421238888",
+      "section": "Data Interpretation",
+      "q": "For city C, if the number of people who will turn 21 years of age next year is 16000; the number of new born will be 32000, and the number of people in age group III will remain the same, then what will be the new ratio of people in different age groups?",
+      "options": [
+       "31 : 31 : 60",
+       "31 : 32 : 60",
+       "31 : 32 : 56",
+       "21 : 23 : 35"
+      ],
+      "group": "g1",
+      "answer": 0,
+      "explanation": "City C now: I = 480000, II = 480000, III = 960000. New I = 480000 - 16000 + 32000 = 496000; new II = 480000 + 16000 = 496000; III = 960000. 496 : 496 : 960 = 31 : 31 : 60."
+     },
+     {
+      "n": 6,
+      "nta_n": 6,
+      "qid": "3421238889",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following tool is used to create pre and post-session polls to gauge students learning from each session?",
+      "options": [
+       "Mentimeter",
+       "Github",
+       "Plotagon",
+       "Labster"
+      ],
+      "answer": 0,
+      "explanation": "Mentimeter is an interactive presentation and polling tool used to run live polls and quizzes before and after a session; Github is code hosting, Plotagon makes animations and Labster offers virtual labs."
+     },
+     {
+      "n": 7,
+      "nta_n": 7,
+      "qid": "3421238890",
+      "section": "Teaching Aptitude",
+      "q": "The style that involves a student's tendency to take more time to respond on the accuracy of answers is known as:",
+      "options": [
+       "Impulsive style",
+       "Surface style",
+       "Reflective style",
+       "Manipulative style"
+      ],
+      "answer": 2,
+      "explanation": "In Kagan's reflectivity-impulsivity dimension, reflective learners take more time to respond and focus on accuracy, whereas impulsive learners respond quickly with more errors."
+     },
+     {
+      "n": 8,
+      "nta_n": 8,
+      "qid": "3421238891",
+      "section": "Teaching Aptitude",
+      "q": "\"If a student gets a part time job in an architect's office and applies what was learnt in geometry class to help the architect analyze a spatial problem that is quite different from any problem the student encountered in geometry class\" is an example of _______ learning?",
+      "options": [
+       "Near transfer",
+       "Forward-reaching transfer",
+       "Low- road transfer",
+       "Far transfer"
+      ],
+      "answer": 3,
+      "explanation": "Far transfer is the application of learning to a context very different from the one in which it was learnt, as when classroom geometry is applied to a dissimilar real-world architectural problem."
+     },
+     {
+      "n": 9,
+      "nta_n": 9,
+      "qid": "3421238892",
+      "section": "ICT",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-IV, B-I, C-II, D-III",
+       "A-I, B-III, C-IV, D-II",
+       "A-II, B-IV, C-I, D-III",
+       "A-III, B-II, C-I, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (ICT Tools)",
+        "List-II (Example)"
+       ],
+       "left": [
+        "Learning Management System (LMS)",
+        "Virtual Reality",
+        "Video Conferencing",
+        "Podcast"
+       ],
+       "right": [
+        "Zoom",
+        "Canvas",
+        "Audacity",
+        "Virbela"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Canvas is a Learning Management System, Virbela is a virtual reality/virtual world platform, Zoom is a video conferencing tool and Audacity is used to record and edit podcasts: A-II, B-IV, C-I, D-III."
+     },
+     {
+      "n": 10,
+      "nta_n": 10,
+      "qid": "3421238893",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following is an example of positive-transfer of learning?",
+      "options": [
+       "Mastering algebra helps in understanding calculus.",
+       "Learning to play piano makes it more difficult to learn the violin.",
+       "Knowing how to drive a car makes it harder to learn how to ride a bicycle.",
+       "Learning to speak French hinders learning Spanish."
+      ],
+      "answer": 0,
+      "explanation": "Positive transfer occurs when earlier learning facilitates new learning, as algebra does for calculus; the other three options describe interference, i.e. negative transfer."
+     },
+     {
+      "n": 11,
+      "nta_n": 11,
+      "qid": "3421238894",
+      "section": "Research Aptitude",
+      "q": "A quantitative research would be mainly concerned with\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "A, B and D Only",
+       "B, C and D Only",
+       "A, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "measurement"
+       ],
+       [
+        "B",
+        "causality"
+       ],
+       [
+        "C",
+        "context"
+       ],
+       [
+        "D",
+        "replication"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Quantitative research is preoccupied with measurement, causality, generalisation and replication (Bryman); attention to context is a hallmark of qualitative research. Hence A, B and D."
+     },
+     {
+      "n": 12,
+      "nta_n": 12,
+      "qid": "3421238895",
+      "section": "Research Aptitude",
+      "q": "The criterion of 'credibility' in qualitative research is equivalent to which of the following criteria in quantitative research?",
+      "options": [
+       "external validity",
+       "internal validity",
+       "objectivity",
+       "reliability"
+      ],
+      "answer": 1,
+      "explanation": "In Lincoln and Guba's trustworthiness criteria, credibility parallels internal validity, transferability parallels external validity, dependability parallels reliability and confirmability parallels objectivity."
+     },
+     {
+      "n": 13,
+      "nta_n": 13,
+      "qid": "3421238896",
+      "section": "Research Aptitude",
+      "q": "Identify correct statements about content analysis.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, C and D Only",
+       "A, B and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "The main use of content analysis has been in the examination of printed texts and documents."
+       ],
+       [
+        "B",
+        "Content analysis lacks transparency."
+       ],
+       [
+        "C",
+        "Coding is crucial in content analysis."
+       ],
+       [
+        "D",
+        "It is almost impossible to devise coding manuals that do not entail some interpretation on the part of coders."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Content analysis has mainly been applied to printed texts and documents, coding is central to it, and coding manuals almost always involve some interpretation by coders. It is regarded as a highly transparent method, so B is wrong: A, C and D."
+     },
+     {
+      "n": 14,
+      "nta_n": 14,
+      "qid": "3421238897",
+      "section": "Research Aptitude",
+      "q": "The numerator and denominator degrees of freedom are used in which of the following test-statistic in hypothesis testing?",
+      "options": [
+       "t",
+       "F",
+       "Z",
+       "χ² (chi square)"
+      ],
+      "answer": 1,
+      "explanation": "The F statistic is a ratio of two variance estimates, so its distribution is defined by two parameters: numerator and denominator degrees of freedom."
+     },
+     {
+      "n": 15,
+      "nta_n": 15,
+      "qid": "3421238898",
+      "section": "Research Aptitude",
+      "q": "Sharpness of the peak of a statistical distribution is represented by",
+      "options": [
+       "Kurtosis",
+       "Skewness",
+       "Mean",
+       "Median"
+      ],
+      "answer": 0,
+      "explanation": "Kurtosis measures the peakedness (and tail weight) of a distribution; skewness measures its asymmetry."
+     },
+     {
+      "n": 16,
+      "nta_n": 16,
+      "qid": "3421238899",
+      "section": "Communication",
+      "q": "A symbol that represents an idea or thought in non-verbal communication is referrred to as",
+      "options": [
+       "Hidden symbol",
+       "Effective symbol",
+       "Abstract symbol",
+       "Ideational symbol"
+      ],
+      "answer": 2,
+      "explanation": "A symbol that stands for an idea or thought rather than a concrete object is an abstract symbol; the official key gives option 3."
+     },
+     {
+      "n": 17,
+      "nta_n": 17,
+      "qid": "3421238900",
+      "section": "Communication",
+      "q": "In any conventional media, the point of content production and the point of consumption involve",
+      "options": [
+       "Temporal separation",
+       "Imaginary hurdles",
+       "Free marketing",
+       "Technological over- dependence"
+      ],
+      "answer": 0,
+      "explanation": "In conventional (print and broadcast) media, content is produced at one time and consumed later, so production and consumption are separated in time."
+     },
+     {
+      "n": 18,
+      "nta_n": 18,
+      "qid": "3421238901",
+      "section": "Communication",
+      "q": "What do people basically want to extract from the communicated message?",
+      "options": [
+       "Compulsions",
+       "Meaning",
+       "Synergy",
+       "Behavioural pattern"
+      ],
+      "answer": 1,
+      "explanation": "Communication is the process of sharing meaning; the receiver decodes the message essentially to extract its meaning."
+     },
+     {
+      "n": 19,
+      "nta_n": 19,
+      "qid": "3421238902",
+      "section": "Communication",
+      "q": "Making way for technologies of automation is _______ transformation of modern society",
+      "options": [
+       "Cyber-nation",
+       "Mechanical",
+       "Political",
+       "Artificial"
+      ],
+      "answer": 0,
+      "explanation": "'Cybernation' refers to the transformation of society through automation controlled by computers, making way for automated technologies."
+     },
+     {
+      "n": 20,
+      "nta_n": 20,
+      "qid": "3421238903",
+      "section": "Communication",
+      "q": "In the early stages of development, broadcast media were marked by",
+      "options": [
+       "Positive communication",
+       "Negative communication",
+       "One-way communication",
+       "Two-way communication"
+      ],
+      "answer": 2,
+      "explanation": "Early radio and television broadcasting transmitted messages from a sender to a mass audience with no feedback channel, i.e. one-way communication."
+     },
+     {
+      "n": 21,
+      "nta_n": 21,
+      "qid": "3421238904",
+      "section": "Mathematical Reasoning",
+      "q": "If a person travels in a car at a sped of 36 km/hour, then he will reach his destination on time. He covers half the journey in (4/5)th time. What should be his speed for the remaining part of the journey so that he reaches his destination on time?",
+      "options": [
+       "80 km/hour",
+       "75 km/hour",
+       "90 km/hour",
+       "85 km/hour"
+      ],
+      "answer": 2,
+      "explanation": "Let total distance D and scheduled time T = D/36. The remaining half (D/2) must be covered in T/5, so speed = (D/2)/(T/5) = 2.5 x D/T = 2.5 x 36 = 90 km/hour."
+     },
+     {
+      "n": 22,
+      "nta_n": 22,
+      "qid": "3421238905",
+      "section": "Mathematical Reasoning",
+      "q": "Let L and M be the sum and average of four consecutive odd numbers (a, b, c and d) respectively, and, P and Q be the sum and average of three consecutive even numbers (x, y and z) respectively. If M = Q - 6 and P = L - 16, then M =",
+      "options": [
+       "32",
+       "34",
+       "36",
+       "30"
+      ],
+      "answer": 1,
+      "explanation": "Odd numbers a..a+6: L = 4a + 12, M = a + 3. Even numbers x..x+4: P = 3x + 6, Q = x + 2. M = Q - 6 gives x = a + 7; P = L - 16 gives 3a + 27 = 4a - 4, so a = 31 and M = 34."
+     },
+     {
+      "n": 23,
+      "nta_n": 23,
+      "qid": "3421238906",
+      "section": "Mathematical Reasoning",
+      "q": "Three positive numbers are in the ratio 2 : 3 : 4. If the sum of their squares is 2349, then the numbers respectively are",
+      "options": [
+       "14, 21 and 28",
+       "18, 27 and 36",
+       "16, 24 and 32",
+       "12, 18 and 24"
+      ],
+      "answer": 1,
+      "explanation": "(2k)^2 + (3k)^2 + (4k)^2 = 29k^2 = 2349, so k^2 = 81 and k = 9; the numbers are 18, 27 and 36."
+     },
+     {
+      "n": 24,
+      "nta_n": 24,
+      "qid": "3421238907",
+      "section": "Logical Reasoning",
+      "q": "In a certain coding scheme the word 'SCHOLAR' is coded as 'TEKSQGY'. In the same coding scheme, the word 'GREEN' will be coded as",
+      "options": [
+       "ITGGP",
+       "HTHIS",
+       "EPCGP",
+       "JUHHQ"
+      ],
+      "answer": 1,
+      "explanation": "Letters are shifted forward by +1, +2, +3, +4, ... (S+1=T, C+2=E, H+3=K ...). GREEN: G+1=H, R+2=T, E+3=H, E+4=I, N+5=S, giving HTHIS."
+     },
+     {
+      "n": 25,
+      "nta_n": 25,
+      "qid": "3421238908",
+      "section": "Mathematical Reasoning",
+      "q": "In what time will a sum of money double itself at the rate of 12.5% per annum simple interest?",
+      "options": [
+       "10 years",
+       "8 years",
+       "6 years",
+       "12 years"
+      ],
+      "answer": 1,
+      "explanation": "To double, simple interest must equal the principal: P = P x 12.5 x t/100, so t = 100/12.5 = 8 years."
+     },
+     {
+      "n": 26,
+      "nta_n": 26,
+      "qid": "3421238909",
+      "section": "Logical Reasoning",
+      "q": "\"Abhay's mind is a cave, deep, dark and full of bats.\" Which of the following is correct about the above statement?",
+      "options": [
+       "It contains analogical argument.",
+       "It is a valid and sound argument.",
+       "It contains analogy.",
+       "It is a valid but not a sound argument."
+      ],
+      "answer": 2,
+      "explanation": "The sentence is a figurative comparison (an analogy used descriptively), not an argument: there are no premises and conclusion, so it cannot be valid, sound or an analogical argument."
+     },
+     {
+      "n": 27,
+      "nta_n": 27,
+      "qid": "3421238910",
+      "section": "Logical Reasoning",
+      "q": "Arrange the following terms in order of decreasing in intension?\nChoose the correct answer from the options given below:",
+      "options": [
+       "C, D, A, B",
+       "B, A, D, C",
+       "C, A, D, B",
+       "B, D, A, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Baseball player"
+       ],
+       [
+        "B",
+        "Athlete"
+       ],
+       [
+        "C",
+        "Fielder"
+       ],
+       [
+        "D",
+        "Ball player"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Intension (connotation) grows as terms become more specific. Fielder is the most specific, then baseball player, then ball player, then athlete: C, A, D, B."
+     },
+     {
+      "n": 28,
+      "nta_n": 28,
+      "qid": "3421238911",
+      "section": "Logical Reasoning",
+      "q": "I have read that one aspirin taken everyday reduces the risk of heart attack. Why not take two a day and double the protection.\" Which informal fallacy is committed in the above statement?",
+      "options": [
+       "Fallacy of composition",
+       "Begging the question",
+       "Hasty generalisation",
+       "Slippery slope"
+      ],
+      "answer": 0,
+      "explanation": "The reasoning assumes that what holds for one unit (one aspirin) holds for the aggregate (two aspirins doubling protection), which is the textbook illustration of the fallacy of composition."
+     },
+     {
+      "n": 29,
+      "nta_n": 29,
+      "qid": "3421238912",
+      "section": "Logical Reasoning",
+      "q": "Which of the following statements are logically equivalent?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A and B Only",
+       "B, C and D Only",
+       "B and C Only",
+       "A, C and D Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Some beverages are not liquids."
+       ],
+       [
+        "B",
+        "Some beverages are liquids."
+       ],
+       [
+        "C",
+        "Some non-liquids are not non-beverages."
+       ],
+       [
+        "D",
+        "Some beverages are non-liquids."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "D is the obverse of A (some S are not P = some S are non-P), and C is the contrapositive of A (some non-P are not non-S). B is a different I proposition. So A, C and D are equivalent."
+     },
+     {
+      "n": 30,
+      "nta_n": 30,
+      "qid": "3421238913",
+      "section": "Logical Reasoning",
+      "q": "According to classical Indian School of Logic (Nyāya) the statement \"fire is cold because it is a substance\" is fallacious because:",
+      "options": [
+       "It has a non-inferentially contradicted middle term.",
+       "The middle term has an impossible locus.",
+       "The middle term instead of proving its presence in major term proves its absence.",
+       "The major term proves its presence"
+      ],
+      "answer": 0,
+      "explanation": "This is the Nyaya fallacy of badhita (sublated/contradicted middle): the conclusion 'fire is cold' is contradicted by perception, a non-inferential source of knowledge."
+     },
+     {
+      "n": 31,
+      "nta_n": 31,
+      "qid": "3421238914",
+      "section": "ICT",
+      "q": "In computer Networking, MAC addresses are unique to each device. Which of the following is the meaning of the term MAC?",
+      "options": [
+       "Medium Access Card",
+       "Media Address Command",
+       "Modem Addressing Card",
+       "Media Access Control"
+      ],
+      "answer": 3,
+      "explanation": "MAC stands for Media Access Control; the MAC address is the hardware address of a network interface."
+     },
+     {
+      "n": 32,
+      "nta_n": 32,
+      "qid": "3421238915",
+      "section": "ICT",
+      "q": "Which of the following \"Digital India\" themes is incorrectly matched with its purpose?",
+      "options": [
+       "Spoken Tutorial- Learn various free and open-source software all by oneself",
+       "FOSSEE- Reduce dependency on proprietary software in Educational Institutions",
+       "e-Kalpa- Create Digital-learning environment for design",
+       "e-ShodhSindhi- Spread education in Embedded systems and Robotics"
+      ],
+      "answer": 3,
+      "explanation": "e-ShodhSindhu provides access to e-journals and e-resources for higher education; spreading education in embedded systems and robotics is the purpose of e-Yantra. So option 4 is mismatched."
+     },
+     {
+      "n": 33,
+      "nta_n": 33,
+      "qid": "3421238916",
+      "section": "ICT",
+      "q": "With reference to ICT, which of the following statements is true?",
+      "options": [
+       "Global Positioning Systems (GPSs) in cars send signals to satellite which then work out where they are and send this data back to the car.",
+       "HTTP stands for HyperText Transfer policy.",
+       "RAM stands for Rapid Access Menory.",
+       "Geographic Information System (GIS) is a computer based tool for mapping and analysing things that exist and events that happen on earth."
+      ],
+      "answer": 3,
+      "explanation": "GPS receivers only receive satellite signals and compute position themselves; HTTP is HyperText Transfer Protocol; RAM is Random Access Memory. Only the GIS statement is true."
+     },
+     {
+      "n": 34,
+      "nta_n": 34,
+      "qid": "3421238917",
+      "section": "ICT",
+      "q": "Based on the following, which of the following statements is true.\nA CD contains 12 music tracks which are of lengths (in minute): 3, 7, 4, 3, 5, 6, 4, 5, 4, 7, 8, 8 and each minute of music requires 12 MB of storage.",
+      "options": [
+       "512 MB of memory is used for the 12 music tracks.",
+       "1 GB of memory is used for the 12 music tracks.",
+       "768 MB of memory is used for the 12 music tracks.",
+       "If the tracks are to be stored in MP3 format, then each music track will be reduced in size by 90%. The storage that the 12 tracks would require is 69.12 MB."
+      ],
+      "answer": 2,
+      "explanation": "Total length = 64 minutes; 64 x 12 MB = 768 MB. A 90% reduction would leave 76.8 MB, not 69.12 MB."
+     },
+     {
+      "n": 35,
+      "nta_n": 35,
+      "qid": "3421238918",
+      "section": "ICT",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-II, B-III, C-IV, D-I",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-III, C-IV, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Computer Components)",
+        "List-II (Description)"
+       ],
+       "left": [
+        "ALU",
+        "Control Unit",
+        "Pen Drive",
+        "Main Memory"
+       ],
+       "right": [
+        "Immediate access storage",
+        "Carries out arithmetical and logical calculations",
+        "Directs the input and output flow in the CPU",
+        "Secondary/ offline storage"
+       ]
+      },
+      "answer": 0,
+      "explanation": "The ALU carries out arithmetic and logic, the Control Unit directs input/output flow in the CPU, a pen drive is secondary/offline storage, and main memory is immediate access storage: A-II, B-III, C-IV, D-I."
+     },
+     {
+      "n": 36,
+      "nta_n": 36,
+      "qid": "3421238919",
+      "section": "People, Development & Environment",
+      "q": "International Solar Alliance (ISA) is the alliance of countries, most of which lie.",
+      "options": [
+       "Between North Pole ad Tropic of cancer",
+       "Between Tropic of Capricorn and South Pole",
+       "At equator",
+       "Between Tropic of cancer and Tropic of capricorn"
+      ],
+      "answer": 3,
+      "explanation": "The ISA, launched by India and France in 2015, was conceived as an alliance of solar-resource-rich countries lying fully or partly between the Tropic of Cancer and the Tropic of Capricorn."
+     },
+     {
+      "n": 37,
+      "nta_n": 37,
+      "qid": "3421238920",
+      "section": "People, Development & Environment",
+      "q": "Biomass\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "A, C and D Only",
+       "B, D and E Only",
+       "A, B and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "is a carbon cycle neutral fuel"
+       ],
+       [
+        "B",
+        "has significantly higher calorific value then coal"
+       ],
+       [
+        "C",
+        "can be converted in solid, liquid and gaseous fuels"
+       ],
+       [
+        "D",
+        "can be converted into Producer Gas"
+       ],
+       [
+        "E",
+        "can not be obtained from energy crops"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Biomass is considered carbon-neutral, can be converted into solid, liquid and gaseous fuels, and can be gasified into producer gas. Its calorific value is lower than coal, and energy crops are a major source of it. So A, C and D."
+     },
+     {
+      "n": 38,
+      "nta_n": 38,
+      "qid": "3421238921",
+      "section": "People, Development & Environment",
+      "q": "Hydrochlorofluorocarbons (HCFCs), replacement for chlorofluorocarbons (CFCs), have to be phased out completely by the year",
+      "options": [
+       "2025",
+       "2030",
+       "2035",
+       "2040"
+      ],
+      "answer": 1,
+      "explanation": "Under the accelerated HCFC phase-out schedule of the Montreal Protocol (2007), HCFCs are to be phased out by 2030 (with only a small servicing tail allowed for developing countries until 2040); the key takes 2030."
+     },
+     {
+      "n": 39,
+      "nta_n": 39,
+      "qid": "3421238922",
+      "section": "People, Development & Environment",
+      "q": "Softening of hard water is done by\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "B, C and E Only",
+       "B, C and D Only",
+       "C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Aeration"
+       ],
+       [
+        "B",
+        "Boiling"
+       ],
+       [
+        "C",
+        "Lime soda"
+       ],
+       [
+        "D",
+        "Ozonation"
+       ],
+       [
+        "E",
+        "Ion exchange"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Hardness is removed by boiling (temporary hardness), the lime-soda process and ion exchange. Aeration and ozonation are used for removing gases/odour and for disinfection, not softening."
+     },
+     {
+      "n": 40,
+      "nta_n": 40,
+      "qid": "3421238923",
+      "section": "People, Development & Environment",
+      "q": "Due to over fertilization of lakes, quality of fish produced",
+      "options": [
+       "does not change",
+       "impaires",
+       "impoves",
+       "first improves then impaires"
+      ],
+      "answer": 1,
+      "explanation": "Over-fertilisation causes eutrophication: algal blooms deplete dissolved oxygen, so fish quality and diversity deteriorate."
+     },
+     {
+      "n": 41,
+      "nta_n": 41,
+      "qid": "3421238924",
+      "section": "Higher Education System",
+      "q": "The National Knowledge Commission suggested that the proposed national universities should not have",
+      "options": [
+       "Affiliated colleges",
+       "Public funding",
+       "Linkage with industries",
+       "Teaching departments"
+      ],
+      "answer": 0,
+      "explanation": "The NKC (2006-09) proposed 50 National Universities as unitary teaching and research universities, without the burden of affiliated colleges."
+     },
+     {
+      "n": 42,
+      "nta_n": 42,
+      "qid": "3421238925",
+      "section": "Higher Education System",
+      "q": "Who among the following was the principal of Bengal National College, established in 1906?",
+      "options": [
+       "Motilal Ghosh",
+       "Aurobindo Ghosh",
+       "Satish Chandra Mukharjee",
+       "Bipin Chandra Paul"
+      ],
+      "answer": 1,
+      "explanation": "Sri Aurobindo Ghose was the first principal of the Bengal National College founded in 1906 under the National Council of Education during the Swadeshi movement."
+     },
+     {
+      "n": 43,
+      "nta_n": 43,
+      "qid": "3421238926",
+      "section": "Higher Education System",
+      "q": "Most recommendations of the Calcutta University Commission were influened by",
+      "options": [
+       "The Hunter Commission",
+       "Wood's Dispatch",
+       "The Haldane Commission",
+       "The Indian Universities Commission"
+      ],
+      "answer": 2,
+      "explanation": "The Calcutta University (Sadler) Commission of 1917-19 drew heavily on the Haldane Commission on the University of London, e.g. separating intermediate classes and creating unitary teaching universities."
+     },
+     {
+      "n": 44,
+      "nta_n": 44,
+      "qid": "3421238927",
+      "section": "Higher Education System",
+      "q": "Which of the following institutions were to play a role in shaping the National System of Education at higher level under the National Education Policy (1986)?\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B and C Only",
+       "B, C and D Only",
+       "A, C and D Only",
+       "C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "UNESCO"
+       ],
+       [
+        "B",
+        "UNDP"
+       ],
+       [
+        "C",
+        "UGC"
+       ],
+       [
+        "D",
+        "AICTE"
+       ],
+       [
+        "E",
+        "ICAR"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "NPE 1986 assigned national bodies such as UGC, AICTE and ICAR (along with ICMR etc.) a role in shaping the national system of higher education; UNESCO and UNDP are international agencies."
+     },
+     {
+      "n": 45,
+      "nta_n": 45,
+      "qid": "3421238928",
+      "section": "Higher Education System",
+      "q": "The education imparted at Nalanda University was both religious and",
+      "options": [
+       "Irreligious",
+       "Entertaining",
+       "Secular",
+       "Business- oriented"
+      ],
+      "answer": 2,
+      "explanation": "Nalanda taught Buddhist philosophy alongside secular subjects such as logic, grammar, medicine and mathematics."
+     },
+     {
+      "n": 46,
+      "nta_n": 46,
+      "qid": "3421238930",
+      "section": "Comprehension",
+      "q": "Ethical living is based on\nChoose the correct answer from the options given below:",
+      "options": [
+       "B and C Only",
+       "A and B Only",
+       "A, B and C Only",
+       "A, B, C and D"
+      ],
+      "items": [
+       [
+        "A",
+        "our own virtuous attributes"
+       ],
+       [
+        "B",
+        "our behaviour towards other species"
+       ],
+       [
+        "C",
+        "our behaviour towards environment"
+       ],
+       [
+        "D",
+        "material satisfaction"
+       ]
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage defines ethics as moral norms and virtuous character traits concerning how we treat others, other species and the environment; material satisfaction is not mentioned. So A, B and C."
+     },
+     {
+      "n": 47,
+      "nta_n": 47,
+      "qid": "3421238931",
+      "section": "Comprehension",
+      "q": "Identify the virtuous character traits which help an individual to flourish in life.\nChoose the correct answer from the options given below:",
+      "options": [
+       "A, B, C and D Only",
+       "A, C and D Only",
+       "A, B, C,D and E",
+       "A, C, D and E Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Integrity"
+       ],
+       [
+        "B",
+        "Psychophancy"
+       ],
+       [
+        "C",
+        "Honesty"
+       ],
+       [
+        "D",
+        "Compassion"
+       ],
+       [
+        "E",
+        "Faithfulness"
+       ]
+      ],
+      "group": "g2",
+      "answer": 3,
+      "explanation": "The passage lists integrity, honesty, faithfulness and compassion as traits that help humans flourish; sycophancy is not a virtue. So A, C, D and E."
+     },
+     {
+      "n": 48,
+      "nta_n": 48,
+      "qid": "3421238932",
+      "section": "Comprehension",
+      "q": "Which of the following statement is incorrect?",
+      "options": [
+       "Culture is static",
+       "All cultures have developed their ethical norms and principles over time",
+       "Rational people of goodwill exist in all cultures",
+       "Culture is dynamic"
+      ],
+      "group": "g2",
+      "answer": 0,
+      "explanation": "The passage says ethical norms have developed over time and across cultures, implying culture is dynamic; 'culture is static' is incorrect."
+     },
+     {
+      "n": 49,
+      "nta_n": 49,
+      "qid": "3421238933",
+      "section": "Comprehension",
+      "q": "For a good leader it is imperative to have",
+      "options": [
+       "resources",
+       "daily reflections on his conduct",
+       "higher educational background",
+       "belief in spirituality"
+      ],
+      "group": "g2",
+      "answer": 1,
+      "explanation": "The passage says everyday ethical reflection must come first and a moral leader must take responsibility for what goes on inside his or her own consciousness, i.e. reflect daily on conduct."
+     },
+     {
+      "n": 50,
+      "nta_n": 50,
+      "qid": "3421238934",
+      "section": "Comprehension",
+      "q": "Quality of our interactions in human relationships is gauged by",
+      "options": [
+       "economic status",
+       "social status",
+       "interpersonal behaviour",
+       "educational background"
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage says ethical living concerns the interpersonal dimension of behaviour and asks us to consider the quality of our contact with others."
+     }
+    ]
+   },
+   "paper2": {
+    "id": "paper2",
+    "title": "Paper II",
+    "subtitle": "Code 90 — Politics including International Relations",
+    "minutes": 120,
+    "marksPerQ": 2,
+    "groups": {
+     "g3": {
+      "title": "Read the paragraph given below and answer the questions based on it:",
+      "text": "The state of India can be said to have come into existence in the period between granting of independence in 1947 and adoption of its federal constitution in 1949. During this time, a UK appointed Governor General continued to exercise supervision. In the same way, the American Declaration of Independence in 1776 initiated the process through which the USA achieved statehood, but this was not completed until the US constitution was ratified in 1789. The need of empowerment also applies to subnational and super national bodies. In federal system, for example, constituent provinces or states have their own constitutions in order to guarantee their sphere of authority relative to that of central government. Although the idea of a formal EU constitution was abondoned in 2005, following rejection by the Netherlands and France, a collection of treaties including; the Treaty of Rome (1957), Single European Act (1986), Treaty on European Union (1993) and the Treaty of Lisbon (2009) have constitutional effect"
+     },
+     "g4": {
+      "title": "Read the paragraph given below and answer the questions based on it:",
+      "text": "Ancient teachers have laid down that the king shall allot duties to ministers appropriate to their integrity as determined by four tests based on Dharma, Artha, Kama and Fear. He shall appoint those proved pure by the test of Dharma to judicial and law and order posts. Those proved pure by Artha test shall be appointed as chancellor or the treasurer. Those proved pure by the test of Kama as controller of recreation inside and outside the palace. Those proved pure by test of fear to duties near the king. Those who succeed in every test shall be appointed to the highest office of councilor. Those who fail in every test shall be sent off to posts such as mines, forests, elephant forests or factories.\n\nThe King under no circumstances shall make himself or queen the target of ascertaining the probity of a minister. Further more, he shall not corrupt the uncorrupted; that would be like adding poison to water, for, it may well happen that a case may not be found for one so corrupted"
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 51,
+      "qid": "3421238935",
+      "section": "International History & Chronology",
+      "q": "_______ is used to denote a phase in the Cold War which implied relaxation of tensions between two superpowers:",
+      "options": [
+       "Berlin Blockade",
+       "Marshall Plan",
+       "Truman Doctrine",
+       "De'tente"
+      ],
+      "answer": 3,
+      "explanation": "Detente (French for relaxation) denotes the late-1960s and 1970s easing of US-Soviet tensions, marked by SALT I, the ABM Treaty and the Helsinki Final Act."
+     },
+     {
+      "n": 2,
+      "nta_n": 52,
+      "qid": "3421238936",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "When was 'The Treaty of Amsterdam' signed which paved the way for the eastward expansion of the European Union (EU)?",
+      "options": [
+       "2009",
+       "1993",
+       "1986",
+       "1997"
+      ],
+      "answer": 3,
+      "explanation": "The Treaty of Amsterdam was signed on 2 October 1997 (in force 1999); it reformed EU institutions in preparation for eastward enlargement."
+     },
+     {
+      "n": 3,
+      "nta_n": 53,
+      "qid": "3421238937",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who wrote the book \"The Big Push: Exposing and Challenging the Persistence of Patriarchy\"?",
+      "options": [
+       "Cynthia Enloe",
+       "Joseph Love",
+       "J. Ann. Tickner",
+       "Christine Sylvester"
+      ],
+      "answer": 0,
+      "explanation": "'The Big Push: Exposing and Challenging the Persistence of Patriarchy' (2017) is by feminist IR scholar Cynthia Enloe."
+     },
+     {
+      "n": 4,
+      "nta_n": 54,
+      "qid": "3421238938",
+      "section": "Thinkers, Books & Authors",
+      "q": "'The Tragedy of the Commons' is name of book by:",
+      "options": [
+       "Murray Bookchin",
+       "Robert Cox",
+       "Arne Naess",
+       "Garrett Hardin"
+      ],
+      "answer": 3,
+      "explanation": "'The Tragedy of the Commons' (1968) is by ecologist Garrett Hardin; it argues that open-access resources get overused by self-interested individuals."
+     },
+     {
+      "n": 5,
+      "nta_n": 55,
+      "qid": "3421238939",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which Indian Prime Minister visited China first time after 1962 war?",
+      "options": [
+       "Indira Gandhi",
+       "Rajiv Gandhi",
+       "Jawaharlal Nehru",
+       "Morarji Desai"
+      ],
+      "answer": 1,
+      "explanation": "Rajiv Gandhi's December 1988 visit was the first by an Indian Prime Minister to China since the 1962 war (Vajpayee had visited in 1979 as External Affairs Minister)."
+     },
+     {
+      "n": 6,
+      "nta_n": 56,
+      "qid": "3421238940",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "The Ministry of Overseas Indian Affairs was created in:-",
+      "options": [
+       "1997",
+       "1999",
+       "2001",
+       "2004"
+      ],
+      "answer": 3,
+      "explanation": "The Ministry of Non-Resident Indians' Affairs was set up in May 2004 and renamed the Ministry of Overseas Indian Affairs in September 2004; it merged with MEA in 2016."
+     },
+     {
+      "n": 7,
+      "nta_n": 57,
+      "qid": "3421238941",
+      "section": "Americas",
+      "q": "Which US Secretary of State held that \"neutrality is an immoral conception\"?",
+      "options": [
+       "John Foster Dulles",
+       "Hillary Clinton",
+       "Nancy Pelosi",
+       "Henry Kissinger"
+      ],
+      "answer": 0,
+      "explanation": "John Foster Dulles, Eisenhower's Secretary of State, called neutrality 'an immoral and shortsighted conception' (1956), criticising nonaligned states such as India."
+     },
+     {
+      "n": 8,
+      "nta_n": 58,
+      "qid": "3421238942",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "The India-Brazil-South Africa (IBSA) Dialogue Forum was formed in_-",
+      "options": [
+       "April 2004",
+       "June 2003",
+       "June 2006",
+       "July 2007"
+      ],
+      "answer": 1,
+      "explanation": "IBSA was formalised by the Brasilia Declaration of 6 June 2003, signed by the foreign ministers of India, Brazil and South Africa."
+     },
+     {
+      "n": 9,
+      "nta_n": 59,
+      "qid": "3421238943",
+      "section": "South Asia",
+      "q": "Who was the first Indian King who conquered Kabul?",
+      "options": [
+       "Maharaja Ranjit Singh",
+       "Maharana Pratap",
+       "Chatrapati Shivaji Maharaj",
+       "Raja Man Singh"
+      ],
+      "answer": 0,
+      "explanation": "The official key gives Maharaja Ranjit Singh, whose Sikh Empire pushed Afghan power back beyond the Khyber and is popularly credited with the conquest of Kabul."
+     },
+     {
+      "n": 10,
+      "nta_n": 60,
+      "qid": "3421238944",
+      "section": "International History & Chronology",
+      "q": "Treaty of Versailles was signed in the year:-",
+      "options": [
+       "1929",
+       "1939",
+       "1919",
+       "1909"
+      ],
+      "answer": 2,
+      "explanation": "The Treaty of Versailles, the main peace treaty with Germany after the First World War, was signed on 28 June 1919."
+     },
+     {
+      "n": 11,
+      "nta_n": 61,
+      "qid": "3421238945",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Maastricht Treaty 1993 is associated with:-",
+      "options": [
+       "South Asia",
+       "African Union",
+       "Latin America",
+       "European Union"
+      ],
+      "answer": 3,
+      "explanation": "The Maastricht Treaty (Treaty on European Union), signed in 1992 and in force from November 1993, created the European Union."
+     },
+     {
+      "n": 12,
+      "nta_n": 62,
+      "qid": "3421238946",
+      "section": "International History & Chronology",
+      "q": "Bandung Afro- Asian Summit took place in :-",
+      "options": [
+       "1953",
+       "1955",
+       "1956",
+       "1959"
+      ],
+      "answer": 1,
+      "explanation": "The Asian-African Conference at Bandung, Indonesia, was held in April 1955 and is seen as a forerunner of the Non-Aligned Movement."
+     },
+     {
+      "n": 13,
+      "nta_n": 63,
+      "qid": "3421238947",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which American President stated about India that,\n\"You spent the last fifteen years preaching morality to us, and then you go and act the way any normal country would behave. People are saying, the preacher has been caught coming out of the brothel\"?",
+      "options": [
+       "Donald Trump",
+       "John. F Kennedy",
+       "Richard Nixon",
+       "George .W. Bush"
+      ],
+      "answer": 1,
+      "explanation": "John F. Kennedy made this remark to Indian Ambassador B.K. Nehru after India's December 1961 military action to liberate Goa."
+     },
+     {
+      "n": 14,
+      "nta_n": 64,
+      "qid": "3421238948",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which Indian Prime Minister launched \"Act East Policy\"?",
+      "options": [
+       "Atal Bihari Vajpayee",
+       "V. P. Singh",
+       "Rajiv Gandhi",
+       "Narendra Modi"
+      ],
+      "answer": 3,
+      "explanation": "Narendra Modi upgraded the 1991 Look East Policy into the Act East Policy, announced at the East Asia Summit in November 2014."
+     },
+     {
+      "n": 15,
+      "nta_n": 65,
+      "qid": "3421238949",
+      "section": "Thinkers, Books & Authors",
+      "q": "\"Social Theory of International Politics\" (1999) is name of a book by",
+      "options": [
+       "Alexander Wendt",
+       "Robert Owen",
+       "Kenneth Waltz",
+       "John Rawls"
+      ],
+      "answer": 0,
+      "explanation": "Alexander Wendt's 'Social Theory of International Politics' (1999) is the foundational text of systemic constructivism."
+     },
+     {
+      "n": 16,
+      "nta_n": 66,
+      "qid": "3421238950",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Under which American Presidency, 2+2 Strategic Dialogues status has been accorded to India?",
+      "options": [
+       "Donald Trump",
+       "Joe Biden",
+       "George. W. Bush",
+       "Ronald Reagan"
+      ],
+      "answer": 0,
+      "explanation": "The India-US 2+2 ministerial dialogue was agreed in 2017 and first held in September 2018 during the Trump administration."
+     },
+     {
+      "n": 17,
+      "nta_n": 67,
+      "qid": "3421238951",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who wrote the book \"Tragedy of the Great Power Politics\"?",
+      "options": [
+       "Meghnad Desai",
+       "John Mearsheimer",
+       "Fareed Zakaria",
+       "Sunil Khilnani"
+      ],
+      "answer": 1,
+      "explanation": "'The Tragedy of Great Power Politics' (2001) is John Mearsheimer's statement of offensive realism."
+     },
+     {
+      "n": 18,
+      "nta_n": 68,
+      "qid": "3421238952",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "First time as Prime Minister, Jawaharlal Nehru visited China in:",
+      "options": [
+       "1954",
+       "1956",
+       "1957",
+       "1958"
+      ],
+      "answer": 0,
+      "explanation": "Nehru made his first prime-ministerial visit to China in October 1954, a few months after the Panchsheel Agreement."
+     },
+     {
+      "n": 19,
+      "nta_n": 69,
+      "qid": "3421238953",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "In Which year, the United States killed Osama Bin Laden in Pakistan?",
+      "options": [
+       "2011",
+       "2009",
+       "2013",
+       "2015"
+      ],
+      "answer": 0,
+      "explanation": "US Navy SEALs killed Osama bin Laden in Abbottabad, Pakistan, on 2 May 2011 (Operation Neptune Spear)."
+     },
+     {
+      "n": 20,
+      "nta_n": 70,
+      "qid": "3421238954",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Who stated:\n\"The West has an interest in maintaining peace in Europe. It therefore has an interest in maintaining the Cold War Order and hence an interest in the continuation of the Cold War conforntation, developments that threaten to end it, are dangerous\"",
+      "options": [
+       "John Mearsheimer",
+       "Woodrow Wilson",
+       "Joseph H. Nye",
+       "C. Raja Mohan"
+      ],
+      "answer": 0,
+      "explanation": "This is from John Mearsheimer's 'Back to the Future: Instability in Europe after the Cold War' (1990), which argued that bipolar Cold War stability had kept Europe at peace."
+     },
+     {
+      "n": 21,
+      "nta_n": 71,
+      "qid": "3421238955",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "In which year ANZUS alliance was formed between Australia, New Zeland, and the United States as a Treaty for Pacific Security ?",
+      "options": [
+       "1957",
+       "1955",
+       "1953",
+       "1951"
+      ],
+      "answer": 3,
+      "explanation": "The ANZUS Treaty (Australia, New Zealand, United States Security Treaty) was signed in San Francisco on 1 September 1951."
+     },
+     {
+      "n": 22,
+      "nta_n": 72,
+      "qid": "3421238956",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who wrote the book\n\"Engaging India: Diplomacy, Democracy and the Bomb\"?",
+      "options": [
+       "C. Raja Mohan",
+       "Jaswant Singh",
+       "Strobe Talbott",
+       "Fareed Zakaria"
+      ],
+      "answer": 2,
+      "explanation": "Strobe Talbott's 'Engaging India: Diplomacy, Democracy, and the Bomb' (2004) recounts his post-Pokhran-II dialogue with Jaswant Singh."
+     },
+     {
+      "n": 23,
+      "nta_n": 73,
+      "qid": "3421238957",
+      "section": "International History & Chronology",
+      "q": "Treaty of Westphalia was inked in :-",
+      "options": [
+       "1648",
+       "1649",
+       "1643",
+       "1641"
+      ],
+      "answer": 0,
+      "explanation": "The Peace of Westphalia (treaties of Osnabruck and Munster), signed in 1648, ended the Thirty Years' War and is linked with the modern sovereign-state system."
+     },
+     {
+      "n": 24,
+      "nta_n": 74,
+      "qid": "3421238958",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "In which year, the United Kingdom became the first country to leave the European Union?",
+      "options": [
+       "2013",
+       "2015",
+       "2016",
+       "2017"
+      ],
+      "answer": 2,
+      "explanation": "The UK voted to leave the EU in the referendum of 23 June 2016 (formal exit on 31 January 2020); among the options the key takes 2016."
+     },
+     {
+      "n": 25,
+      "nta_n": 75,
+      "qid": "3421238959",
+      "section": "Americas",
+      "q": "The notion of \"Containment of Communism\" was propounded by:",
+      "options": [
+       "Susan Sirk",
+       "Keneeth Waltz",
+       "George F. Kenon",
+       "Henri Kissinger"
+      ],
+      "answer": 2,
+      "explanation": "George F. Kennan set out containment in the 1946 'Long Telegram' and the 1947 'X Article' ('The Sources of Soviet Conduct')."
+     },
+     {
+      "n": 26,
+      "nta_n": 76,
+      "qid": "3421238960",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who coined the term \"Femonationalism\"?",
+      "options": [
+       "Ernest Gellner",
+       "Sara Farris",
+       "Ana Ballesteros Peiro",
+       "John Austin"
+      ],
+      "answer": 1,
+      "explanation": "Sara R. Farris coined 'femonationalism' (In the Name of Women's Rights, 2017) for the use of feminist themes by nationalist and anti-Islam campaigns."
+     },
+     {
+      "n": 27,
+      "nta_n": 77,
+      "qid": "3421238961",
+      "section": "Contemporary International Developments",
+      "q": "Which of the following countries pulled out of its plan to join BRICS?",
+      "options": [
+       "Argentina",
+       "Iran",
+       "Saudi Arabia",
+       "Ethiopia"
+      ],
+      "answer": 0,
+      "explanation": "Argentina was invited to join BRICS in 2023, but President Javier Milei formally declined membership in December 2023."
+     },
+     {
+      "n": 28,
+      "nta_n": 78,
+      "qid": "3421238962",
+      "section": "Americas",
+      "q": "Which of the following country is not a member of Pacific Alliance?",
+      "options": [
+       "Chile",
+       "Colombia",
+       "Mexico",
+       "Brazil"
+      ],
+      "answer": 3,
+      "explanation": "The Pacific Alliance (2011) consists of Chile, Colombia, Mexico and Peru; Brazil is not a member."
+     },
+     {
+      "n": 29,
+      "nta_n": 79,
+      "qid": "3421238963",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Critical theory developed out of the works of:-",
+      "options": [
+       "Chinese School",
+       "Frankfurt School",
+       "British School",
+       "Austrian School"
+      ],
+      "answer": 1,
+      "explanation": "Critical theory originated in the Frankfurt School (Horkheimer, Adorno, Marcuse, later Habermas) and entered IR through Cox and Linklater."
+     },
+     {
+      "n": 30,
+      "nta_n": 80,
+      "qid": "3421238964",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Mekong- Ganga Cooperation was launched in 2000 through which declaration?",
+      "options": [
+       "Vientiane Declaration",
+       "Bangkok Declaration",
+       "Hanoi Declaration",
+       "Phnom Penh Declaration"
+      ],
+      "answer": 0,
+      "explanation": "Mekong-Ganga Cooperation (India, Thailand, Myanmar, Cambodia, Laos, Vietnam) was launched by the Vientiane Declaration of November 2000."
+     },
+     {
+      "n": 31,
+      "nta_n": 81,
+      "qid": "3421238965",
+      "section": "Africa",
+      "q": "In 1975, Mozambique became independent from:",
+      "options": [
+       "Britain",
+       "France",
+       "Germany",
+       "Portugal"
+      ],
+      "answer": 3,
+      "explanation": "Mozambique won independence from Portugal on 25 June 1975, after the Carnation Revolution in Lisbon."
+     },
+     {
+      "n": 32,
+      "nta_n": 82,
+      "qid": "3421238966",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Who is associated with UNDP's 1993 Human Development Report?",
+      "options": [
+       "Mahbub ul Haq",
+       "Nelson Mandela",
+       "Andrew Linklater",
+       "Joseph Stiglitz"
+      ],
+      "answer": 0,
+      "explanation": "Mahbub ul Haq founded the UNDP Human Development Report series in 1990 and directed the early reports, including that of 1993."
+     },
+     {
+      "n": 33,
+      "nta_n": 83,
+      "qid": "3421238967",
+      "section": "International History & Chronology",
+      "q": "Which of the following countries defeated Russia in 1905?",
+      "options": [
+       "China",
+       "Turkey",
+       "France",
+       "Japan"
+      ],
+      "answer": 3,
+      "explanation": "Japan defeated Russia in the Russo-Japanese War of 1904-05, which ended with the Treaty of Portsmouth in 1905."
+     },
+     {
+      "n": 34,
+      "nta_n": 84,
+      "qid": "3421238968",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Partial Test Ban Treaty was signed in the year:",
+      "options": [
+       "1961",
+       "1963",
+       "1968",
+       "1970"
+      ],
+      "answer": 1,
+      "explanation": "The Partial Test Ban Treaty, banning nuclear tests in the atmosphere, outer space and under water, was signed in Moscow in August 1963."
+     },
+     {
+      "n": 35,
+      "nta_n": 85,
+      "qid": "3421238969",
+      "section": "Thinkers, Books & Authors",
+      "q": "Who wrote the book, \"Scientific Man vs Power Politics\"?",
+      "options": [
+       "Michael Oakeshott",
+       "Henry Kissinger",
+       "Hans Margenthau",
+       "A. T. Mahan"
+      ],
+      "answer": 2,
+      "explanation": "'Scientific Man vs. Power Politics' (1946) is Hans J. Morgenthau's critique of liberal rationalism."
+     },
+     {
+      "n": 36,
+      "nta_n": 86,
+      "qid": "3421238970",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "'That approach to theorizing that derives from philosophy, history and law, and that is characterized by explicit reliance upon the exercise of judgement'.\nThe above statement is associated with:",
+      "options": [
+       "Anthony Giddins",
+       "Kenneth Waltz",
+       "Thomas Hobbes",
+       "Headley Bull"
+      ],
+      "answer": 3,
+      "explanation": "Hedley Bull defined the classical approach in these terms in 'International Theory: The Case for a Classical Approach' (1966), during the second great debate."
+     },
+     {
+      "n": 37,
+      "nta_n": 87,
+      "qid": "3421238971",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Who withdrew from the Non- Proliferation Treaty (NPT) in 2003?",
+      "options": [
+       "North Korea",
+       "Iran",
+       "India",
+       "Pakistan"
+      ],
+      "answer": 0,
+      "explanation": "North Korea announced its withdrawal from the NPT in January 2003, the only state to have done so."
+     },
+     {
+      "n": 38,
+      "nta_n": 88,
+      "qid": "3421238972",
+      "section": "Thinkers, Books & Authors",
+      "q": "\"If population grows unchecked, it will increase at a geometric rate, where as food resources will increase at an arithmatic rate\".\nwho said this?",
+      "options": [
+       "Thomas Hobbes",
+       "Adam Smith",
+       "Charles Darwin",
+       "Thomas Malthus"
+      ],
+      "answer": 3,
+      "explanation": "Thomas Malthus advanced this proposition in 'An Essay on the Principle of Population' (1798)."
+     },
+     {
+      "n": 39,
+      "nta_n": 89,
+      "qid": "3421238973",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which article authorizes the UN Secretary General to bring to the attention of the Security Council any matter which in his opinion may threaten the maintenance of international peace and security?",
+      "options": [
+       "Article 99",
+       "Article 51",
+       "Article 1",
+       "Article 42"
+      ],
+      "answer": 0,
+      "explanation": "Article 99 of the UN Charter gives the Secretary-General this power; Article 51 is self-defence and Article 42 is military enforcement."
+     },
+     {
+      "n": 40,
+      "nta_n": 90,
+      "qid": "3421238974",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "2005 UN World Summit endorsed the idea of'-",
+      "options": [
+       "Fight against Child Labour",
+       "Responsibility to Protect",
+       "Protect Rights of Displaced Persons",
+       "Strengthen Rights of Refugees"
+      ],
+      "answer": 1,
+      "explanation": "Paragraphs 138-139 of the 2005 World Summit Outcome Document endorsed the Responsibility to Protect against genocide, war crimes, ethnic cleansing and crimes against humanity."
+     },
+     {
+      "n": 41,
+      "nta_n": 91,
+      "qid": "3421238975",
+      "section": "International History & Chronology",
+      "q": "Arrange the following in chronological order :\nChoose the most appropriate answers from the options given below:",
+      "options": [
+       "E, B, A, C, D",
+       "A, B, E, D, C",
+       "E, C, D, B, A",
+       "B, C, E, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Dumbarton Oaks Conference."
+       ],
+       [
+        "B",
+        "Soviet Union expelled from the League of Nations."
+       ],
+       [
+        "C",
+        "UN Charter signed in San Francisco."
+       ],
+       [
+        "D",
+        "Soviet Union invasion of Czchoslovakia"
+       ],
+       [
+        "E",
+        "Paris Peace Conference."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Paris Peace Conference 1919 (E), USSR expelled from the League 1939 (B), Dumbarton Oaks 1944 (A), UN Charter signed 1945 (C), Soviet invasion of Czechoslovakia 1968 (D)."
+     },
+     {
+      "n": 42,
+      "nta_n": 92,
+      "qid": "3421238976",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Arrange the countries in the order of distance (near to far) from Russia:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "A, C, B, D, E",
+       "A, E, C, B, D",
+       "A, C, E, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Ukraine"
+       ],
+       [
+        "B",
+        "Italy"
+       ],
+       [
+        "C",
+        "Romania"
+       ],
+       [
+        "D",
+        "Spain"
+       ],
+       [
+        "E",
+        "Serbia"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Moving westwards and southwards from Russia: Ukraine (bordering), Romania, Serbia, Italy, then Spain: A, C, E, B, D."
+     },
+     {
+      "n": 43,
+      "nta_n": 93,
+      "qid": "3421238977",
+      "section": "International History & Chronology",
+      "q": "Arrange following events in chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "B, C, A, D, E",
+       "D, B, A, E, C",
+       "A, D, B, E, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Korean war"
+       ],
+       [
+        "B",
+        "Soviets tests atomic bomb ending US Nuclear monopoly."
+       ],
+       [
+        "C",
+        "Germany reunified"
+       ],
+       [
+        "D",
+        "Announcement of Truman Doctrine"
+       ],
+       [
+        "E",
+        "Soviet Union invasion of Afghanistan."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Truman Doctrine 1947 (D), first Soviet atomic test 1949 (B), Korean War 1950 (A), Soviet invasion of Afghanistan 1979 (E), German reunification 1990 (C)."
+     },
+     {
+      "n": 44,
+      "nta_n": 94,
+      "qid": "3421238978",
+      "section": "West Asia",
+      "q": "Arrange following in chronological orders:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "B, E, D, C, A",
+       "B, D, E, C, A",
+       "B, D, E, A, C",
+       "B, E, C, D, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Operation Protective Edge"
+       ],
+       [
+        "B",
+        "Six Day War"
+       ],
+       [
+        "C",
+        "Hamas attack Israel, kills 1200, takes 240 people as hostage."
+       ],
+       [
+        "D",
+        "Yom Kippur War"
+       ],
+       [
+        "E",
+        "Madrid Peace Conference"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Six Day War 1967 (B), Yom Kippur War 1973 (D), Madrid Peace Conference 1991 (E), Operation Protective Edge 2014 (A), Hamas attack on Israel October 2023 (C)."
+     },
+     {
+      "n": 45,
+      "nta_n": 95,
+      "qid": "3421238979",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following in chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, D, C, E",
+       "B, A, E, D, C",
+       "E, A, B, C, D",
+       "D, A, B, E, C"
+      ],
+      "items": [
+       [
+        "A",
+        "Creation of Asia Pacific Economic Co-operation (APEC)"
+       ],
+       [
+        "B",
+        "Treaty of Rome"
+       ],
+       [
+        "C",
+        "Brexit"
+       ],
+       [
+        "D",
+        "Free Trade Area of the Americas (FTAA)"
+       ],
+       [
+        "E",
+        "Mercosur Agreement."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Treaty of Rome 1957 (B), APEC 1989 (A), Mercosur 1991 (E), FTAA process launched 1994 (D), Brexit 2016-20 (C)."
+     },
+     {
+      "n": 46,
+      "nta_n": 96,
+      "qid": "3421238980",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Arrange the incidents of conflicts between China and the Philippines in chronological order :\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, E, B, C, D",
+       "A, C, B, E, D",
+       "A, B, C, E, D",
+       "A, B, E, C, D"
+      ],
+      "items": [
+       [
+        "A",
+        "China passed law on Territorial Sea."
+       ],
+       [
+        "B",
+        "Philippines renamed South China Sea as West Philippines Sea."
+       ],
+       [
+        "C",
+        "US- Philippines sign a New 10 year Defence Pact"
+       ],
+       [
+        "D",
+        "Philippines President Ferdinand Marcos Junior visited Washington D.C."
+       ],
+       [
+        "E",
+        "Philippines files UN arbitration over China's sovereignty claims to Spratly Island."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "China's Law on the Territorial Sea 1992 (A), Philippines renames the area West Philippine Sea 2012 (B), arbitration filed January 2013 (E), 10-year Enhanced Defense Cooperation Agreement 2014 (C), Marcos Jr. in Washington May 2023 (D)."
+     },
+     {
+      "n": 47,
+      "nta_n": 97,
+      "qid": "3421238981",
+      "section": "Contemporary International Developments",
+      "q": "Arrange sequence of events of war between Russia and Ukraine in reverse chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "A, C, B, D, E",
+       "A, B, C, E, D",
+       "A, D, C, B, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Russia invaded Ukraine."
+       ],
+       [
+        "B",
+        "US Congress passes Ukraine Democracy Defense Land Lease Act of 2022, signed by Joe Biden."
+       ],
+       [
+        "C",
+        "US Department of Defence announced $ 3 Billion in additional security assistance for Ukraine under USAI."
+       ],
+       [
+        "D",
+        "Department of Defence of US announced $ 2 billion aid to Ukraine on one year anniversary of the war."
+       ],
+       [
+        "E",
+        "Secretary of Defense Lloyd J. Austin III addressed 23rd Ukraine Defense contact group."
+       ]
+      ],
+      "answer": 3,
+      "dropped": true,
+      "explanation": "NTA dropped this question; the true reverse order is E, D, C, B, A (A, the February 2022 invasion, is the earliest event), but every option begins with A."
+     },
+     {
+      "n": 48,
+      "nta_n": 98,
+      "qid": "3421238982",
+      "section": "International History & Chronology",
+      "q": "Arrange following in chronological order:-\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, E, B, C, D",
+       "A, B, C, D, E",
+       "A, C, B, D, E",
+       "E, D, B, C, A"
+      ],
+      "items": [
+       [
+        "A",
+        "Zulfikar Ali Bhutto hanged to death."
+       ],
+       [
+        "B",
+        "Shinzo Abe became PM of Japan for the first time."
+       ],
+       [
+        "C",
+        "Hamid Karzai became President of Afghanistan."
+       ],
+       [
+        "D",
+        "Donald Trump became President of America."
+       ],
+       [
+        "E",
+        "Taliban-2 came into power in Afghanistan"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Bhutto hanged 1979 (A), Karzai becomes President 2001-02 (C), Abe's first term 2006 (B), Trump President 2017 (D), Taliban return to power 2021 (E)."
+     },
+     {
+      "n": 49,
+      "nta_n": 99,
+      "qid": "3421238983",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the refugees and stateless persons related Organisation/ Convention by UN in reverse chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "B, A, C, D, E",
+       "A, C, E, D, B",
+       "A, C, D, B, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Protocol relating to Status of Refugees."
+       ],
+       [
+        "B",
+        "Constitution of International Refugees Organisation."
+       ],
+       [
+        "C",
+        "Convention on Reduction of Statelessness."
+       ],
+       [
+        "D",
+        "Convention relating to Status of Refugees."
+       ],
+       [
+        "E",
+        "Convention relating to Status of Stateless Persons."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Reverse order: 1967 Protocol (A), 1961 Statelessness Reduction Convention (C), 1954 Stateless Persons Convention (E), 1951 Refugee Convention (D), 1946 IRO Constitution (B)."
+     },
+     {
+      "n": 50,
+      "nta_n": 100,
+      "qid": "3421238984",
+      "section": "Political Theory & Thought",
+      "q": "Arrange the friend or enemy in the rear side of a conquerer as a given in Arthashastra in (near to far) distance order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "E, D, C, B, A",
+       "A, C, B, D, E",
+       "A, C, B, E, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Parsh nigraha"
+       ],
+       [
+        "B",
+        "Aakranda"
+       ],
+       [
+        "C",
+        "Parsh nigrah-asara"
+       ],
+       [
+        "D",
+        "Akranda asara"
+       ],
+       [
+        "E",
+        "Udasina"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "In Kautilya's mandala, the conqueror's rear has, in order, the rear enemy (Parshnigraha), the rear friend (Aakranda), the enemy's ally (Parshnigrahasara) and the friend's ally (Aakrandasara), with the neutral (Udasina) beyond: A, B, C, D, E."
+     },
+     {
+      "n": 51,
+      "nta_n": 101,
+      "qid": "3421238985",
+      "section": "Americas",
+      "q": "Arrange the USA Presidents in chronological order of their tenure:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "A, D, B, C, E",
+       "A, C, B, D, E",
+       "A, E, B, D, C"
+      ],
+      "items": [
+       [
+        "A",
+        "John.F. Kennedy"
+       ],
+       [
+        "B",
+        "Ronald Reagan"
+       ],
+       [
+        "C",
+        "Barack Obama"
+       ],
+       [
+        "D",
+        "Richard.M. Nixon"
+       ],
+       [
+        "E",
+        "Joe Biden"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Kennedy 1961-63 (A), Nixon 1969-74 (D), Reagan 1981-89 (B), Obama 2009-17 (C), Biden 2021-25 (E)."
+     },
+     {
+      "n": 52,
+      "nta_n": 102,
+      "qid": "3421238986",
+      "section": "Political Theory & Thought",
+      "q": "Arrange political thinkers in reverse chronological order as per their life span:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "B, E, A, C, D",
+       "B, A, E, C, D",
+       "B, E, C, A, D",
+       "B, C, A, E, D"
+      ],
+      "items": [
+       [
+        "A",
+        "John Locke"
+       ],
+       [
+        "B",
+        "John Stuart Mill"
+       ],
+       [
+        "C",
+        "Niccolo Machiavelli"
+       ],
+       [
+        "D",
+        "Thomas Acquinas"
+       ],
+       [
+        "E",
+        "Edmond Burke"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "J.S. Mill 1806-73 (B), Burke 1729-97 (E), Locke 1632-1704 (A), Machiavelli 1469-1527 (C), Aquinas 1225-74 (D)."
+     },
+     {
+      "n": 53,
+      "nta_n": 103,
+      "qid": "3421238987",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Organise the events related to North Korea in chronological order:-\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, D, C, E, B",
+       "A, C, D, E, B",
+       "A, B, C, D, E",
+       "A, E, C, D, B"
+      ],
+      "items": [
+       [
+        "A",
+        "North Korean leader Kim Jong- Il died and was succeeded by his son, Kim Jong- Un."
+       ],
+       [
+        "B",
+        "Chinese President Xi's first visit to North Korea as Chinese leader for fifth Xi- Kim Summit, Pyongyang."
+       ],
+       [
+        "C",
+        "UNSC adopts resolution 2014 condemning North Korean nuclear test and expands sanction."
+       ],
+       [
+        "D",
+        "Leap Day Agreement begins to unravel as North Korea launches Earth Observation Satellite."
+       ],
+       [
+        "E",
+        "US and South Korea militaries hold combined Ulchi freedom Guardian Excercise."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Kim Jong-il dies December 2011 (A), Leap Day deal unravels with the April 2012 satellite launch (D), UNSC sanctions resolution after the 2013 test (C), Ulchi Freedom Guardian 2013 (E), Xi's first visit June 2019 (B)."
+     },
+     {
+      "n": 54,
+      "nta_n": 104,
+      "qid": "3421238988",
+      "section": "International History & Chronology",
+      "q": "Arrange the wars in reverse chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "E, A, B, C, D",
+       "E, B, C, A, D",
+       "E, A, C, B, D",
+       "E, C, A, B, D"
+      ],
+      "items": [
+       [
+        "A",
+        "Algerian war"
+       ],
+       [
+        "B",
+        "Korean war"
+       ],
+       [
+        "C",
+        "Dirty war"
+       ],
+       [
+        "D",
+        "Russo- Japanese war"
+       ],
+       [
+        "E",
+        "Persian Gulf War"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Persian Gulf War 1990-91 (E), Argentina's Dirty War 1976-83 (C), Algerian War 1954-62 (A), Korean War 1950-53 (B), Russo-Japanese War 1904-05 (D)."
+     },
+     {
+      "n": 55,
+      "nta_n": 105,
+      "qid": "3421238989",
+      "section": "Contemporary International Developments",
+      "q": "Arrange the events related to environment in reverse chronological order:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "E, D, C, B, A",
+       "A, B, D, C, E",
+       "A, B, C, D, E",
+       "A, C, B, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Greta Thunberg ushers into a new generation of activism."
+       ],
+       [
+        "B",
+        "Paris Agreement to combat climate change goes into effect."
+       ],
+       [
+        "C",
+        "The great Pacific garbage is mapped."
+       ],
+       [
+        "D",
+        "Antarctic ozone hole is discovered."
+       ],
+       [
+        "E",
+        "First Earth Day celebrated"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Greta Thunberg's school strike 2018 (A), Paris Agreement in force 2016 (B), Great Pacific Garbage Patch identified and mapped from 1997 (C), Antarctic ozone hole discovered 1985 (D), first Earth Day 1970 (E)."
+     },
+     {
+      "n": 56,
+      "nta_n": 106,
+      "qid": "3421238990",
+      "section": "Thinkers, Books & Authors",
+      "q": "Identify correct statements:-\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "B, C, D, E only",
+       "A, B, D, E only",
+       "A, B, C, D only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "J. Ann Tickner is the feminist international relations theorist."
+       ],
+       [
+        "B",
+        "'Edward Said' advocated the notion of 'orientalism'"
+       ],
+       [
+        "C",
+        "Immanuel Wallerstein is the pioneer of World System Theory."
+       ],
+       [
+        "D",
+        "Ulrich Beck examined the perils of globalisation in the book 'The Risk Society'."
+       ],
+       [
+        "E",
+        "Benedict Anderson's book is 'Pakistan: A Nation without Nationalism'"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Tickner is a feminist IR theorist, Said wrote Orientalism, Wallerstein pioneered world-systems theory and Beck wrote Risk Society. 'Pakistan: Nationalism without a Nation' was edited by Christophe Jaffrelot, not Benedict Anderson. So A, B, C, D."
+     },
+     {
+      "n": 57,
+      "nta_n": 107,
+      "qid": "3421238991",
+      "section": "International History & Chronology",
+      "q": "Find out the correct statements from the following:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, D, E only",
+       "A, D, E only",
+       "A, C, B only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Russian revolution created world's first communist state."
+       ],
+       [
+        "B",
+        "Mao Zedong forced collectivization in 1920."
+       ],
+       [
+        "C",
+        "Lenin began the Long March in 1934."
+       ],
+       [
+        "D",
+        "Nuremberg trials began in 1946."
+       ],
+       [
+        "E",
+        "USSR exploded the nuclear bomb in 1949."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The 1917 Russian Revolution created the first communist state and the USSR tested its bomb in 1949. Mao's collectivisation was in the 1950s and Mao (not Lenin) led the 1934 Long March. The key accepts the Nuremberg trials as 1946 (they opened in November 1945 and gave judgment in 1946), so A, D, E."
+     },
+     {
+      "n": 58,
+      "nta_n": 108,
+      "qid": "3421238992",
+      "section": "Thinkers, Books & Authors",
+      "q": "Find out the correct statements from the following:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "B, C, D, E only",
+       "A, C, D, E only",
+       "A, B, C, D only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Sun Tzu is the author of the book 'The Art of War'"
+       ],
+       [
+        "B",
+        "N. Machiavelli believed that human nature is characterized by selfishness and greed."
+       ],
+       [
+        "C",
+        "J. Hobbes discussed the grounds of political obligation in Leviathan."
+       ],
+       [
+        "D",
+        "I Kant's theory was based on morality."
+       ],
+       [
+        "E",
+        "H.J. Morgenthau wrote the book 'The Twenty Year's Crisis, 1919-1939'"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Sun Tzu wrote The Art of War, Machiavelli saw human nature as selfish, Hobbes grounds obligation in Leviathan and Kant's theory is moral. 'The Twenty Years' Crisis' is by E.H. Carr, not Morgenthau. So A, B, C, D."
+     },
+     {
+      "n": 59,
+      "nta_n": 109,
+      "qid": "3421238993",
+      "section": "West Asia",
+      "q": "Consider the following statements and choose the correct answer:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C only",
+       "B, D, E only",
+       "B, C, E only",
+       "A, B, C, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "Declaration of the State of Israel in 1958."
+       ],
+       [
+        "B",
+        "The Camp David Accords of 1978-79 led to the 1979 Israel- Egypt Peace Treaty."
+       ],
+       [
+        "C",
+        "The Suez Crises of 1956 led to Israeli invasion of the Sinai peninsula."
+       ],
+       [
+        "D",
+        "Al Jazeera was founded by Osama-bin-Laden in Afghanistan."
+       ],
+       [
+        "E",
+        "Noam Chomsky was the radical critique of mass media and US Foreign Policy"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Israel was declared in 1948, not 1958, and Al Jazeera was founded in Qatar in 1996, not by bin Laden. The Camp David Accords led to the 1979 peace treaty, the 1956 Suez Crisis saw Israel invade Sinai, and Chomsky criticises mass media and US foreign policy. So B, C, E."
+     },
+     {
+      "n": 60,
+      "nta_n": 110,
+      "qid": "3421238994",
+      "section": "Thinkers, Books & Authors",
+      "q": "Identify the correct statements :-\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D, E",
+       "B, C, D, E only",
+       "A, C, D only",
+       "A, B, D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Samuel Huntington wrote the book 'The End of History and the Last Man'."
+       ],
+       [
+        "B",
+        "Huntington has also written the book 'Political Order in Changing Society.'"
+       ],
+       [
+        "C",
+        "Joseph S. Nye supported the idea of soft power and smart power."
+       ],
+       [
+        "D",
+        "Susan Strange examined the instability and volatility of market- based economies in 'Casino Capitalism' and 'Mad Money'"
+       ],
+       [
+        "E",
+        "Ayatollah Khomeini became Iran's supreme leader in 1979."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "'The End of History and the Last Man' is by Francis Fukuyama, so A is wrong. Huntington wrote 'Political Order in Changing Societies', Nye coined soft and smart power, Strange wrote Casino Capitalism and Mad Money, and Khomeini became Supreme Leader in 1979: B, C, D, E."
+     },
+     {
+      "n": 61,
+      "nta_n": 111,
+      "qid": "3421238995",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Choose the correct statements regarding NATO:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, C only",
+       "A, B, C only",
+       "A, B, C, D only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "NATO was formed in 1949."
+       ],
+       [
+        "B",
+        "All NATO decesions are taken on the basis of majority."
+       ],
+       [
+        "C",
+        "NATO aims to safeguard the freedom and security of its member countries by political or military means."
+       ],
+       [
+        "D",
+        "NATO is world's premier military and economic organisation."
+       ],
+       [
+        "E",
+        "Russia became the member of NATO in 2022."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "NATO was formed in 1949 and aims to safeguard members' freedom and security by political and military means. Its decisions are taken by consensus, it is not an economic organisation, and Russia has never been a member: A, C."
+     },
+     {
+      "n": 62,
+      "nta_n": 112,
+      "qid": "3421238996",
+      "section": "Thinkers, Books & Authors",
+      "q": "Find out the correct statements:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, D only",
+       "B, C, D, E only",
+       "A, B, C, E only",
+       "C, D, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "Michael Walzer developed a 'Just War' theory and defended humanitarian intervention."
+       ],
+       [
+        "B",
+        "Mahatma Gandhi organised protests against discrimination in South Africa and India."
+       ],
+       [
+        "C",
+        "J. Robert Oppenheimer is often called the Father of the Atomic Bomb."
+       ],
+       [
+        "D",
+        "Hugo Grotius wrote the book 'The Republic'"
+       ],
+       [
+        "E",
+        "Jeffery Sachs is the advocate of sustainable development."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Walzer wrote on just war and defended humanitarian intervention, Gandhi protested discrimination in South Africa and India, Oppenheimer is called father of the atomic bomb, and Sachs advocates sustainable development. 'The Republic' is Plato's, not Grotius's. So A, B, C, E."
+     },
+     {
+      "n": 63,
+      "nta_n": 113,
+      "qid": "3421238997",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Find out the correct statements regarding European Integration:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, C, D, E only",
+       "B, C, D only",
+       "A, B, D only",
+       "C, D, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "European Council is located in Brussels."
+       ],
+       [
+        "B",
+        "EU Court of Justice is situated in Luxembourg."
+       ],
+       [
+        "C",
+        "European Parliament is situated in Paris."
+       ],
+       [
+        "D",
+        "European Central Bank is situated in Frankfurt."
+       ],
+       [
+        "E",
+        "British electorate voted to leave European Union in 2010."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The European Council sits in Brussels, the Court of Justice in Luxembourg and the ECB in Frankfurt. Parliament's seat is Strasbourg, not Paris, and the Brexit vote was in 2016, not 2010: A, B, D."
+     },
+     {
+      "n": 64,
+      "nta_n": 114,
+      "qid": "3421238998",
+      "section": "Contemporary International Developments",
+      "q": "Consider the following statements regarding Environment:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, D, E only",
+       "B, C, D, E only",
+       "A, B, C, E only",
+       "A, C, D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Bhopal chemical plant disaster-1984"
+       ],
+       [
+        "B",
+        "Torrey canyon oil tanker disaster- 1997."
+       ],
+       [
+        "C",
+        "MARPOL Convention on oil pollution from ships- 1973."
+       ],
+       [
+        "D",
+        "UN Law of the Sea Convention- 1982."
+       ],
+       [
+        "E",
+        "Chernobyl nuclear disaster- 1996."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Bhopal was 1984, MARPOL 1973 and UNCLOS 1982. The Torrey Canyon spill was in 1967 and Chernobyl in 1986: A, C, D."
+     },
+     {
+      "n": 65,
+      "nta_n": 115,
+      "qid": "3421238999",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Identify the correct answers from the following statements on Human Rights:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, D only",
+       "A, C, D, E only",
+       "A, B, E only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "The Charter of United Nations was adopted on June 26, 1945."
+       ],
+       [
+        "B",
+        "Universal Declaration of Human Rights was adopted by UN General Assembly on 10 December 1958."
+       ],
+       [
+        "C",
+        "International Convenant on Economic, Social and Cultural Rights entered into force in 1976."
+       ],
+       [
+        "D",
+        "Human Rights Council was established in 2006."
+       ],
+       [
+        "E",
+        "Truth and Reconciliation Commission in South Africa was made to deal with the gross violation of Human Rights."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The Charter was signed on 26 June 1945, ICESCR entered into force in January 1976, the Human Rights Council was created in 2006 and South Africa's TRC dealt with gross violations. The UDHR was adopted on 10 December 1948, not 1958: A, C, D, E."
+     },
+     {
+      "n": 66,
+      "nta_n": 116,
+      "qid": "3421239000",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Identify the correct answers from the following Conventions/Covenants:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D only",
+       "A, B, C only",
+       "A, D, B only",
+       "A, D, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "International Covenant on Civil and Political Rights was adopted on 16 December 1966."
+       ],
+       [
+        "B",
+        "International Convention on the Elimination of All Forms of Racial Discrimination was adopted in 1945."
+       ],
+       [
+        "C",
+        "Convention on the Elimination of All Forms of Descrimination against Women was adopted in 1879."
+       ],
+       [
+        "D",
+        "Conventions on the Rights of the Child was adopted in 1989."
+       ],
+       [
+        "E",
+        "Convention on the Rights of Persons with Disabilities was adopted in 2006."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "ICCPR was adopted on 16 December 1966, the CRC in 1989 and the CRPD in 2006. CERD was adopted in 1965 and CEDAW in 1979: A, D, E."
+     },
+     {
+      "n": 67,
+      "nta_n": 117,
+      "qid": "3421239001",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Choose the correct answers from the following statements:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C only",
+       "A, B, C, D only",
+       "A, B, D, E only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Montevideo Convention on Political Asylum and Refugee was adopted in 1939."
+       ],
+       [
+        "B",
+        "Convention related to the Status of Refugees was adopted in 1951."
+       ],
+       [
+        "C",
+        "UN adopted guiding principles on internal displacement in 1998."
+       ],
+       [
+        "D",
+        "UN General Assembly adopted Sustainable Development Goals in 2005."
+       ],
+       [
+        "E",
+        "Millennium Development Goals were set out in 1990."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The Montevideo Treaty on Political Asylum and Refuge dates from 1939, the Refugee Convention from 1951 and the Guiding Principles on Internal Displacement from 1998. The SDGs were adopted in 2015 and the MDGs set out in 2000: A, B, C."
+     },
+     {
+      "n": 68,
+      "nta_n": 118,
+      "qid": "3421239002",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Choose the correct answers from the following on global finance:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, D, E only",
+       "A, B, E only",
+       "A, B, C only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "The Most Favoured Nation (MFN) principle is formally laid down in GATT Article 1."
+       ],
+       [
+        "B",
+        "India gave MFN status to Pakistan in 1996."
+       ],
+       [
+        "C",
+        "Bretton Woods Conference was organised in 1944."
+       ],
+       [
+        "D",
+        "In place of GATT, WTO was established in 2005."
+       ],
+       [
+        "E",
+        "Karl Marx and John M Keynes jointly wrote the \"Communist Manifesto.\""
+       ]
+      ],
+      "answer": 2,
+      "explanation": "MFN is in GATT Article I, India granted Pakistan MFN in 1996 and Bretton Woods met in 1944. The WTO replaced GATT in 1995, and the Communist Manifesto is by Marx and Engels: A, B, C."
+     },
+     {
+      "n": 69,
+      "nta_n": 119,
+      "qid": "3421239003",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Consider the following statements about regionalism in international affairs and choose the correct answers:\nChoose the most appropriate answers from the options given below:",
+      "options": [
+       "B, C, D, E only",
+       "C, D, E only",
+       "A, B, C, D only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Commonwealth of Independent States (CIS) was created in 1981."
+       ],
+       [
+        "B",
+        "Estonia, Latvia and Lithuania joined CIS in 1991."
+       ],
+       [
+        "C",
+        "Georgia withdrew from CIS in 2008 following conflict with Russia."
+       ],
+       [
+        "D",
+        "India and Pakistan became full members of Shanghai Cooperation Organisation in 2017."
+       ],
+       [
+        "E",
+        "In 2013, China unveiled its Belt and Road Initiative."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The CIS was created in 1991 and the Baltic states never joined it. Georgia announced its withdrawal in 2008 after the war with Russia, India and Pakistan became full SCO members in 2017 and the BRI was unveiled in 2013: C, D, E."
+     },
+     {
+      "n": 70,
+      "nta_n": 120,
+      "qid": "3421239004",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Consider the following facts about formation of Regional Organisations and choose the correct answers:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C only",
+       "B, C, D, E only",
+       "B, D, E only",
+       "A, C, D, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "ASEAN was formed in 1967."
+       ],
+       [
+        "B",
+        "APEC was formed in 1979"
+       ],
+       [
+        "C",
+        "SAARC was formed in 1985."
+       ],
+       [
+        "D",
+        "Arab Maghreb Union came into being in 1989."
+       ],
+       [
+        "E",
+        "Organisation of Africa Unity created in 1963."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "ASEAN 1967, SAARC 1985, Arab Maghreb Union 1989 and OAU 1963 are correct; APEC was formed in 1989, not 1979: A, C, D, E."
+     },
+     {
+      "n": 71,
+      "nta_n": 121,
+      "qid": "3421239005",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Consider the following statements regarding United Nations Security Council:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C, D only",
+       "A, C, E only",
+       "C, D, E only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "UN General Assembly is the main executive body of the United Nations."
+       ],
+       [
+        "B",
+        "UN Security Council was enlarged from 11 to 15 in 1975."
+       ],
+       [
+        "C",
+        "India claims for permanent membership of the Security Council."
+       ],
+       [
+        "D",
+        "General Assembly resolution 2758 of October 1971 is related to China."
+       ],
+       [
+        "E",
+        "There are two permanent non- member observer states at the UN: The Holy See and Palestine."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The General Assembly is the deliberative, not executive, organ, and the Council went from 11 to 15 members in 1965. India seeks permanent membership, Resolution 2758 (1971) seated the PRC, and the Holy See and Palestine are the two non-member observer states: C, D, E."
+     },
+     {
+      "n": 72,
+      "nta_n": 122,
+      "qid": "3421239006",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Choose the correct statements:\nChoose the most appropriate answers from the options given below:",
+      "options": [
+       "A, B, C only",
+       "A, D, E only",
+       "C, D, E only",
+       "B, C, D, E only"
+      ],
+      "items": [
+       [
+        "A",
+        "Asian Infrastructure Investment Bank (AIIB) was established in 2016."
+       ],
+       [
+        "B",
+        "AIIB was established by USA but opposed by China."
+       ],
+       [
+        "C",
+        "International Labour Organisation was established in 1929."
+       ],
+       [
+        "D",
+        "South Sudan became 193rd UN member in 2011."
+       ],
+       [
+        "E",
+        "ECOWAS is the Economic Community of West African States."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The AIIB began operations in January 2016, South Sudan became the 193rd UN member in 2011, and ECOWAS is the Economic Community of West African States. China (not the USA) founded the AIIB, and the ILO dates from 1919: A, D, E."
+     },
+     {
+      "n": 73,
+      "nta_n": 123,
+      "qid": "3421239007",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Consider the following contributions of the strategic thinkers and find out the correct answers.\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, C, D, E only",
+       "A, D, E only",
+       "A, C, E only",
+       "A, B, C, D only"
+      ],
+      "items": [
+       [
+        "A",
+        "Carl Von Clausewitz wrote the book 'On War'."
+       ],
+       [
+        "B",
+        "Kautilya wrote the book 'The Prince'."
+       ],
+       [
+        "C",
+        "Antonio Jomini has written the book 'The Influence of Sea Power Upon History'."
+       ],
+       [
+        "D",
+        "Halford Mackinder wrote the book 'Geographical Pivot of History'."
+       ],
+       [
+        "E",
+        "H. Kissinger wrote the book 'Ending the Vietnam War'."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Clausewitz wrote On War, Mackinder wrote 'The Geographical Pivot of History' (1904) and Kissinger wrote 'Ending the Vietnam War' (2003). The Prince is Machiavelli's, and The Influence of Sea Power upon History is Mahan's: A, D, E."
+     },
+     {
+      "n": 74,
+      "nta_n": 124,
+      "qid": "3421239008",
+      "section": "South Asia",
+      "q": "Choose the incorect statements from the below:-\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C only",
+       "A, B only",
+       "B, C, D, E only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Benazir Bhutto was assassinated in July 2009."
+       ],
+       [
+        "B",
+        "Asif Ali Zardari became Prime Minister of Pakistan in 2008."
+       ],
+       [
+        "C",
+        "Bilawal Bhutto Zardari is the Chairman of Pakistan Peoples Party."
+       ],
+       [
+        "D",
+        "Yusuf Reza Gillani is the Chairman of Pakistani Senate."
+       ],
+       [
+        "E",
+        "Hina Rabbani Khar is the member of Pakistan's National Assembly."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Benazir Bhutto was assassinated in December 2007, and Zardari became President, not Prime Minister, in 2008, so A and B are incorrect. Bilawal chairs the PPP, Gilani became Senate Chairman in 2024 and Hina Rabbani Khar is an MNA."
+     },
+     {
+      "n": 75,
+      "nta_n": 125,
+      "qid": "3421239009",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Choose the incorrect statements related to strategic doctrines:\nChoose the most appropriate answer from the options given below:",
+      "options": [
+       "A, B, C only",
+       "A, D, E only",
+       "B, C, D, E only",
+       "A, B, C, D, E"
+      ],
+      "items": [
+       [
+        "A",
+        "Eisenhower Administration developed the Concept of Massive Retaliation."
+       ],
+       [
+        "B",
+        "Japan used the mutual assured destruction policy."
+       ],
+       [
+        "C",
+        "Strategic Defence Initiative was first proposed by President George Bush in 1983."
+       ],
+       [
+        "D",
+        "Concept of Deterrence is used in Sustainable Development"
+       ],
+       [
+        "E",
+        "Japan defeated Russia in 1910"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Massive retaliation was indeed Eisenhower/Dulles policy, so A is correct. Japan never had a MAD policy, SDI was Reagan's 1983 proposal, deterrence is not a sustainable-development concept and Japan beat Russia in 1905: B, C, D, E are incorrect."
+     },
+     {
+      "n": 76,
+      "nta_n": 126,
+      "qid": "3421239010",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-IV, C-I, D-II",
+       "A-II, B-I, C-IV, D-III",
+       "A-IV, B-II, C-I, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Book)"
+       ],
+       "left": [
+        "Samuel P Huntington",
+        "Andrew Heywood",
+        "Mahbubul Haq",
+        "Ramesh Thakur"
+       ],
+       "right": [
+        "Politics",
+        "Third Wave Democratisation in the Late Twentieth Century",
+        "The United Nations, Peace and Security for Collective Security to the Responsibility to Protect",
+        "The Poverty Curtain"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Huntington wrote The Third Wave, Heywood wrote Politics, Mahbub ul Haq wrote The Poverty Curtain and Ramesh Thakur wrote the UN, peace and security book: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 77,
+      "nta_n": 127,
+      "qid": "3421239011",
+      "section": "International History & Chronology",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-III, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (World history events)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "F. D. Roosevelt elected U.S President",
+        "Stalin begun forced collectivization in Soviet Union",
+        "Boxer Rebellion in China",
+        "Japanese attack on Pearl Harbour"
+       ],
+       "right": [
+        "1929",
+        "1932",
+        "1941",
+        "1900-1901"
+       ]
+      },
+      "answer": 1,
+      "explanation": "FDR was elected in 1932, Stalin began forced collectivisation in 1929, the Boxer Rebellion was 1900-01 and Pearl Harbor was attacked in 1941: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 78,
+      "nta_n": 128,
+      "qid": "3421239012",
+      "section": "International History & Chronology",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-IV, D-III",
+       "A-III, B-I, C-II, D-IV",
+       "A-IV, B-II, C-I, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Cold War Events)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Yuri Gagrin first man in Space",
+        "Collapse of the Soviet Union",
+        "Soviet invasion of Czechslovakia",
+        "Communist China joined the United Nations"
+       ],
+       "right": [
+        "1991",
+        "1961",
+        "1971",
+        "1968"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Gagarin flew in 1961, the USSR collapsed in 1991, the Soviets invaded Czechoslovakia in 1968 and the PRC took China's UN seat in 1971: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 79,
+      "nta_n": 129,
+      "qid": "3421239013",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-II, C-IV, D-III",
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Humanitarian Intervention)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Somalia",
+        "Rwanda",
+        "East Timor",
+        "Sierra Leone"
+       ],
+       "right": [
+        "1994",
+        "1992",
+        "2000",
+        "1999"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Somalia 1992 (UNITAF), Rwanda 1994 (Operation Turquoise), East Timor 1999 (INTERFET) and Sierra Leone 2000 (British intervention): A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 80,
+      "nta_n": 130,
+      "qid": "3421239014",
+      "section": "International History & Chronology",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-IV, D-II",
+       "A-IV, B-I, C-II, D-III",
+       "A-II, B-III, C-I, D-IV",
+       "A-II, B-III, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Events)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Treaty of Versailles",
+        "Mussolini seized power in Italy",
+        "Italy invaded Abyssinia",
+        "Germany reoccupied the Rhineland"
+       ],
+       "right": [
+        "1922",
+        "1935",
+        "1936",
+        "1919"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Versailles was 1919, Mussolini's March on Rome 1922, the invasion of Abyssinia 1935 and the remilitarisation of the Rhineland 1936: A-IV, B-I, C-II, D-III."
+     },
+     {
+      "n": 81,
+      "nta_n": 131,
+      "qid": "3421239015",
+      "section": "Contemporary International Developments",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-II, B-IV, C-I, D-III",
+       "A-I, B-II, C-III, D-IV",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Events)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Libyan Civil War",
+        "Kosovo war",
+        "Recent military Revolt in Myanmar",
+        "Russia invaded Georgia"
+       ],
+       "right": [
+        "2021",
+        "2011",
+        "2008",
+        "1999"
+       ]
+      },
+      "answer": 0,
+      "explanation": "The Libyan civil war began in 2011, the Kosovo war was 1999, Myanmar's military coup was in 2021 and Russia invaded Georgia in 2008: A-II, B-IV, C-I, D-III."
+     },
+     {
+      "n": 82,
+      "nta_n": 132,
+      "qid": "3421239016",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-IV, D-II",
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-II, C-III, D-I",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Book)"
+       ],
+       "left": [
+        "Herold Lasswell",
+        "Michael Mann",
+        "Stokely Carmichel and Charles V. Hamilton",
+        "Joseph. S. Nye"
+       ],
+       "right": [
+        "The Sources of Social Power",
+        "Politics Who Gets What, When, How",
+        "Understanding International Conflict",
+        "Black Power, The Politics of Liberation in America"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Lasswell wrote Politics: Who Gets What, When, How, Mann wrote The Sources of Social Power, Carmichael and Hamilton wrote Black Power, and Nye wrote Understanding International Conflicts: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 83,
+      "nta_n": 133,
+      "qid": "3421239017",
+      "section": "South Asia",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-IV, C-II, D-I",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Designated SAARC Agenda)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "SAARC year of Girl Child",
+        "SAARC year of Shelter",
+        "SAARC year of Disabled Persons",
+        "SAARC year of Poverty Eradication"
+       ],
+       "right": [
+        "1991",
+        "1990",
+        "1995",
+        "1993"
+       ]
+      },
+      "answer": 0,
+      "explanation": "SAARC years: 1990 Girl Child, 1991 Shelter, 1993 Disabled Persons, 1995 Poverty Eradication: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 84,
+      "nta_n": 134,
+      "qid": "3421239018",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-III, B-I, C-II, D-IV",
+       "A-IV, B-I, C-III, D-II",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Border)",
+        "List-II (Countries)"
+       ],
+       "left": [
+        "Durand Line",
+        "Redcliffe Line",
+        "38th Parallel",
+        "31st Parallel"
+       ],
+       "right": [
+        "India- Pakistan",
+        "Pakistan- Afghanistan",
+        "Iran and Iraq",
+        "North Korea -South Korea"
+       ]
+      },
+      "answer": 3,
+      "explanation": "The Durand Line is the Pakistan-Afghanistan border, the Radcliffe Line India-Pakistan, the 38th parallel divides the Koreas, and the key pairs the 31st parallel with Iran-Iraq: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 85,
+      "nta_n": 135,
+      "qid": "3421239019",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-III, B-I, C-II, D-IV",
+       "A-II, B-I, C-III, D-IV",
+       "A-I, B-IV, C-II, D-III",
+       "A-IV, B-I, C-III, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Terror Attacks)",
+        "List-II (Location / Target)"
+       ],
+       "left": [
+        "Madrid Attack",
+        "Bali Attack",
+        "Indian Parliament Attack",
+        "Army School attack in Peshawar"
+       ],
+       "right": [
+        "2002",
+        "2004",
+        "2001",
+        "2014"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Madrid train bombings 2004, Bali bombings 2002, Indian Parliament attack 2001 and Peshawar Army Public School attack 2014: A-II, B-I, C-III, D-IV."
+     },
+     {
+      "n": 86,
+      "nta_n": 136,
+      "qid": "3421239020",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-III, B-I, C-II, D-IV",
+       "A-I, B-II, C-IV, D-III",
+       "A-II, B-III, C-IV, D-I",
+       "A-IV, B-III, C-I, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Global Human Rights Convention)",
+        "List-II (Year of Enactment)"
+       ],
+       "left": [
+        "Genocide Convention",
+        "Declaration on Torture",
+        "Vienna Convention on Human Rights",
+        "Convention Relating to the Status of Refugees"
+       ],
+       "right": [
+        "1975",
+        "1993",
+        "1951",
+        "1954"
+       ]
+      },
+      "answer": 0,
+      "explanation": "The Genocide Convention entered into force in 1951, the Declaration on Torture was adopted in 1975, the Vienna human rights conference was in 1993, and the Refugee Convention entered into force in 1954: A-III, B-I, C-II, D-IV."
+     },
+     {
+      "n": 87,
+      "nta_n": 137,
+      "qid": "3421239021",
+      "section": "Contemporary International Developments",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-II, B-I, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (President / Prime Minister)",
+        "List-II (Country)"
+       ],
+       "left": [
+        "Asif Ali Zardari",
+        "Immanuel Macron",
+        "Georgia Meloni",
+        "Pedro Sanchez"
+       ],
+       "right": [
+        "France",
+        "Pakistan",
+        "Spain",
+        "Italy"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Zardari is President of Pakistan, Macron President of France, Meloni Prime Minister of Italy and Sanchez Prime Minister of Spain: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 88,
+      "nta_n": 138,
+      "qid": "3421239022",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-IV, C-II, D-III",
+       "A-II, B-I, C-IV, D-III",
+       "A-II, B-I, C-III, D-IV",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (War)",
+        "List-II (Years)"
+       ],
+       "left": [
+        "India- China War",
+        "Vietnam- China War",
+        "Soviet Union- China war",
+        "Argentina-United Kingdom War"
+       ],
+       "right": [
+        "1979",
+        "1962",
+        "1969",
+        "1982"
+       ]
+      },
+      "answer": 2,
+      "explanation": "India-China war 1962, Sino-Vietnamese war 1979, Sino-Soviet border clashes 1969 and the Falklands War 1982: A-II, B-I, C-III, D-IV."
+     },
+     {
+      "n": 89,
+      "nta_n": 139,
+      "qid": "3421239023",
+      "section": "International History & Chronology",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-I, C-IV, D-II",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-III, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Cold war events)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Cuban Missile Crisis",
+        "Greek Civil War",
+        "Paraguayan Civil War",
+        "Costa Rican Civil War"
+       ],
+       "right": [
+        "1946-1949",
+        "1962",
+        "1948",
+        "1947"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Cuban Missile Crisis 1962, Greek Civil War 1946-49, Paraguayan Civil War 1947 and Costa Rican Civil War 1948: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 90,
+      "nta_n": 140,
+      "qid": "3421239024",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match the List-I with List-II\nChoose the correct answer from the options given below:",
+      "options": [
+       "A-I, B-III, C-IV, D-II",
+       "A-III, B-IV, C-II, D-I",
+       "A-IV, B-I, C-III, D-II",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Regional Organisation)",
+        "List-II (Founded)"
+       ],
+       "left": [
+        "African Union",
+        "North American Free Trade Agreement",
+        "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+        "Asia- Pacific Economic Cooperation"
+       ],
+       "right": [
+        "1994",
+        "2002",
+        "1989",
+        "1997"
+       ]
+      },
+      "answer": 3,
+      "explanation": "African Union 2002, NAFTA 1994, BIMSTEC 1997 and APEC 1989: A-II, B-I, C-IV, D-III."
+     },
+     {
+      "n": 91,
+      "nta_n": 141,
+      "qid": "3421239026",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "The state of India came into existence between:-",
+      "options": [
+       "Granting of Independence and first Lok Sabha election",
+       "Identifying Independence Day and Republic day",
+       "Adoption of federal constitution and first Lok Sabha election",
+       "Granting of independence and adoption of its federal constitution"
+      ],
+      "group": "g3",
+      "answer": 3,
+      "explanation": "The passage says the state of India came into existence between the granting of independence in 1947 and the adoption of its federal constitution in 1949."
+     },
+     {
+      "n": 92,
+      "nta_n": 142,
+      "qid": "3421239027",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "Who was appointed by UK between 1947 and 1950 to exercise supervision?",
+      "options": [
+       "Prime Minister",
+       "Governor General",
+       "Defence Minister",
+       "President"
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "The passage says a UK-appointed Governor General continued to exercise supervision during this period."
+     },
+     {
+      "n": 93,
+      "nta_n": 143,
+      "qid": "3421239028",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "The American Declaration of Independence in 1776 intiated a process through which:-",
+      "options": [
+       "USA achieved statehood",
+       "USA achieved guaranteed security",
+       "USA achieved world dominanace",
+       "USA achieved welfare status of the Americans"
+      ],
+      "group": "g3",
+      "answer": 0,
+      "explanation": "The passage says the 1776 Declaration began the process through which the USA achieved statehood, completed with ratification of the constitution in 1789."
+     },
+     {
+      "n": 94,
+      "nta_n": 144,
+      "qid": "3421239029",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "The need of empowerment also applies to:",
+      "options": [
+       "Sub national and super national bodies",
+       "Supra national bodies and Super national bodies.",
+       "Sub national and super national bodies",
+       "Sub national and superior national bodies"
+      ],
+      "group": "g3",
+      "answer": 0,
+      "accept": [
+       2
+      ],
+      "explanation": "The passage says empowerment also applies to subnational and super national bodies. Options 1 and 3 are printed identically, so the key accepts both."
+     },
+     {
+      "n": 95,
+      "nta_n": 145,
+      "qid": "3421239030",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "Which Treaty does not have constitutional effect?",
+      "options": [
+       "Treaty of Lisbon",
+       "Treaty of Paris",
+       "Treaty of Rome",
+       "Treaty of European Union"
+      ],
+      "group": "g3",
+      "answer": 1,
+      "explanation": "The passage lists the Treaty of Rome, the Single European Act, the Treaty on European Union and the Treaty of Lisbon as having constitutional effect; the Treaty of Paris is not among them."
+     },
+     {
+      "n": 96,
+      "nta_n": 146,
+      "qid": "3421239032",
+      "section": "Political Theory & Thought",
+      "q": "The King shall conduct integrity test based on:-",
+      "options": [
+       "Dharma, Artha, Kama, Moksha",
+       "Dharma, Rajya, Kama, Fear",
+       "Dharma, Artha, Kama, Fear",
+       "Dharma, Heenrajya, Kama, Artha"
+      ],
+      "group": "g4",
+      "answer": 2,
+      "explanation": "The passage (from Kautilya's Arthashastra) names four tests of integrity: Dharma, Artha, Kama and Fear."
+     },
+     {
+      "n": 97,
+      "nta_n": 147,
+      "qid": "3421239033",
+      "section": "Political Theory & Thought",
+      "q": "Minister who proves pure by Kama shall be appointed as:-",
+      "options": [
+       "Controller of recreation inside and outside the Palace",
+       "Recreation for Queen and Princes",
+       "Chancellor",
+       "Judicial and law and order posts"
+      ],
+      "group": "g4",
+      "answer": 0,
+      "explanation": "Ministers proved pure by the Kama test are made controllers of recreation inside and outside the palace."
+     },
+     {
+      "n": 98,
+      "nta_n": 148,
+      "qid": "3421239034",
+      "section": "Political Theory & Thought",
+      "q": "Minister who proves pure by Dharma test, shall be apointed as:-",
+      "options": [
+       "Treasurer",
+       "Judicial and Law and order posts",
+       "Recreation",
+       "Forests"
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "Those proved pure by the Dharma test are appointed to judicial and law-and-order posts."
+     },
+     {
+      "n": 99,
+      "nta_n": 149,
+      "qid": "3421239035",
+      "section": "Political Theory & Thought",
+      "q": "Minister who succeeds in all tests shall be appointed as:-",
+      "options": [
+       "Chancellor",
+       "Councillor",
+       "Forests",
+       "Treasurer"
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "Those who succeed in every test are appointed to the highest office of councillor."
+     },
+     {
+      "n": 100,
+      "nta_n": 150,
+      "qid": "3421239036",
+      "section": "Political Theory & Thought",
+      "q": "Under what circumstances the king shall make himself or his Queen the target of ascertaining the probity of a minister?",
+      "options": [
+       "Under special circumstances",
+       "Under no circumstances",
+       "Only at time at selection of Councillor",
+       "At the time of appointment of Treasurer."
+      ],
+      "group": "g4",
+      "answer": 1,
+      "explanation": "The passage states that the King under no circumstances shall make himself or the queen the target of ascertaining a minister's probity."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "pyq-2023-12-19",
+  "kind": "pyq",
+  "date": "2023-12-19",
+  "label": "PYQ · 19 Dec 2023 (Shift 2)",
+  "level": "Real paper",
+  "blurb": "The exact NTA paper held on 19 December 2023, Shift 2. Answers from NTA's official final answer key.",
+  "exam": {
+   "exam": "UGC-NET December 2023",
+   "date": "2023-12-19",
+   "dateText": "19 December 2023",
+   "shift": "Shift 2",
+   "sourcePdf": "ugc_net_90_politics_ir_19-dec_2023_qp.pdf",
+   "keyUrl": "https://ugcnet.nta.ac.in/images/final-answer-key.pdf",
+   "keyHeader": "Exam Date : 19.12.2023 | Shift : 2"
+  },
+  "papers": {
+   "paper1": {
+    "id": "paper1",
+    "title": "Paper I",
+    "subtitle": "General Paper on Teaching & Research Aptitude",
+    "minutes": 60,
+    "marksPerQ": 2,
+    "groups": {
+     "g1": {
+      "title": "The following table shows the number of employees working in five different colleges A-E, alongwith the ratio of Males to Females [M : F] among them. Based on the data in the table, answer the questions that follow.",
+      "text": "College-wise Details of Employees",
+      "table": {
+       "headers": [
+        "College",
+        "Number of Employees",
+        "Ratio M : F"
+       ],
+       "rows": [
+        [
+         "A",
+         "3040",
+         "13 : 6"
+        ],
+        [
+         "B",
+         "3360",
+         "4 : 3"
+        ],
+        [
+         "C",
+         "2920",
+         "9 : 11"
+        ],
+        [
+         "D",
+         "2760",
+         "10 : 13"
+        ],
+        [
+         "E",
+         "2840",
+         "13 : 7"
+        ]
+       ]
+      }
+     },
+     "g32": {
+      "title": "MS-EXCEL screenshot (Question 32)",
+      "table": {
+       "headers": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "1",
+         "Product Code",
+         "State",
+         "Quality",
+         ""
+        ],
+        [
+         "2",
+         "A1",
+         "HP",
+         "A",
+         ""
+        ],
+        [
+         "3",
+         "A2",
+         "MP",
+         "A",
+         ""
+        ],
+        [
+         "4",
+         "A3",
+         "UP",
+         "A",
+         ""
+        ],
+        [
+         "5",
+         "A4",
+         "UP",
+         "B",
+         ""
+        ],
+        [
+         "6",
+         "A5",
+         "UP",
+         "B",
+         ""
+        ],
+        [
+         "7",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     "g2": {
+      "title": "Read the passage and answer the questions that follow :",
+      "text": "Science and the techniques to which it has given rise have changed human life during the last hundred and fifty years more than it had been changed since men took to agriculture, and the changes that are being wrought by science continue at an increasing speed. There is no sign of any new stability to be attained on some scientific plateau. On the contrary, there is every reason to think that the revolutionary possibilities of science extend immeasurably beyond what has so far been realised. Can the human race adjust itself quickly enough to these vertiginous transformations, or will it, as innumerable former species have done, perish from lack of adaptability? The dinosaurs were, in their day, the lords of creation, and if there had been philosophers among them, not one would have foreseen that the whole race might perish. But they became extinct because they could not adapt themselves to a world without swamps. In the case of man and science there is a wholly new factor, namely that man himself is creating the changes of environment to which he will have to adjust himself with unprecedented rapidity. But, although man through his scientific skill is the cause of the changes of environment, most of these changes are not willed by human beings. Although they come about through human agencies, they have, or at any rate have had so far, something of the inexorable inevitability of natural forces. Whether Nature dried up the swamps or men deliberately drained them, makes little difference as regards the ultimate result. Whether men will be able to survive the changes of environment that their own skill has brought about is an open question. If the answer is in the affirmative, it will be known some day; if not, not. If the answer is to be in the affirmative, men will have to apply scientific ways of thinking to themselves and their institutions."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 1,
+      "qid": "87827041980",
+      "section": "Data Interpretation",
+      "q": "What is the total number of male employees taking all the Colleges together ?",
+      "options": [
+       "8120",
+       "8240",
+       "8360",
+       "8560"
+      ],
+      "group": "g1",
+      "answer": 2,
+      "explanation": "Males: A 3040x13/19 = 2080, B 3360x4/7 = 1920, C 2920x9/20 = 1314, D 2760x10/23 = 1200, E 2840x13/20 = 1846; total = 8360."
+     },
+     {
+      "n": 2,
+      "nta_n": 2,
+      "qid": "87827041981",
+      "section": "Data Interpretation",
+      "q": "What is the average number of female employees taking all the colleges together ?",
+      "options": [
+       "1312",
+       "1372",
+       "1336",
+       "1292"
+      ],
+      "group": "g1",
+      "answer": 0,
+      "explanation": "Females: A 960, B 1440, C 1606, D 1560, E 994; total 6560, average = 6560/5 = 1312."
+     },
+     {
+      "n": 3,
+      "nta_n": 3,
+      "qid": "87827041982",
+      "section": "Data Interpretation",
+      "q": "The number of male employees working in Colleges A and C together is approximately _______ % more than the number of female employees working in colleges B and D together.",
+      "options": [
+       "9",
+       "15",
+       "11",
+       "13"
+      ],
+      "group": "g1",
+      "answer": 3,
+      "explanation": "Males A + C = 2080 + 1314 = 3394; females B + D = 1440 + 1560 = 3000; (3394 - 3000)/3000 = 13.1%, i.e. about 13%."
+     },
+     {
+      "n": 4,
+      "nta_n": 4,
+      "qid": "87827041983",
+      "section": "Data Interpretation",
+      "q": "What is the ratio of female employees working in College D to that in College E?",
+      "options": [
+       "7:4",
+       "780 : 497",
+       "390 : 491",
+       "9:5"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "Females in D = 2760x13/23 = 1560 and in E = 2840x7/20 = 994; 1560 : 994 = 780 : 497."
+     },
+     {
+      "n": 5,
+      "nta_n": 5,
+      "qid": "87827041984",
+      "section": "Data Interpretation",
+      "q": "The number of employees working in College C is approximately _______ % more than that in College D.",
+      "options": [
+       "8",
+       "6",
+       "4",
+       "10"
+      ],
+      "group": "g1",
+      "answer": 1,
+      "explanation": "(2920 - 2760)/2760 = 160/2760 = 5.8%, approximately 6%."
+     },
+     {
+      "n": 6,
+      "nta_n": 6,
+      "qid": "87827041985",
+      "section": "Teaching Aptitude",
+      "q": "An economics teacher wants to create an infographics to explain supply and demand to her students. Which of the following tools would be most suitable ?",
+      "options": [
+       "Edpuzzle",
+       "Canva",
+       "Quizlet",
+       "Mindmeister"
+      ],
+      "answer": 1,
+      "explanation": "Canva is a graphic-design tool with ready infographic templates; Edpuzzle is for interactive video, Quizlet for flashcards and Mindmeister for mind maps."
+     },
+     {
+      "n": 7,
+      "nta_n": 7,
+      "qid": "87827041986",
+      "section": "Teaching Aptitude",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are correct",
+       "Both Statement I and Statement II are incorrect",
+       "Statement I is correct but Statement II is incorrect",
+       "Statement I is incorrect but Statement II is correct"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Norm referencing is used to interpret a score of an individual by comparing it with those of other individuals."
+       ],
+       [
+        "Statement II",
+        "Criterion referencing is used to interpret a person's performance by comparing it to some specified behavioural domain."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Norm-referenced interpretation compares a score with those of other examinees; criterion-referenced interpretation compares performance with a defined behavioural domain or standard. Both statements are correct."
+     },
+     {
+      "n": 8,
+      "nta_n": 8,
+      "qid": "87827041987",
+      "section": "Teaching Aptitude",
+      "q": "Which of the following are the elements of observational learning ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B), (C) and (D) Only",
+       "(A) and (E) Only",
+       "(A), (B), (D) and (E) Only",
+       "(C) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Production"
+       ],
+       [
+        "B",
+        "Attention"
+       ],
+       [
+        "C",
+        "Identification"
+       ],
+       [
+        "D",
+        "Retention"
+       ],
+       [
+        "E",
+        "Motivation"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Bandura's observational learning involves attention, retention, (motor) production/reproduction and motivation; identification is not one of the four processes."
+     },
+     {
+      "n": 9,
+      "nta_n": 9,
+      "qid": "87827041988",
+      "section": "Teaching Aptitude",
+      "q": "In 'VARK' model of learning styles, 'A' stands for",
+      "options": [
+       "Auspicious",
+       "Augmentary",
+       "Authentic",
+       "Aural"
+      ],
+      "answer": 3,
+      "explanation": "Fleming's VARK stands for Visual, Aural (auditory), Read/write and Kinesthetic."
+     },
+     {
+      "n": 10,
+      "nta_n": 10,
+      "qid": "87827041989",
+      "section": "Teaching Aptitude",
+      "q": "When a very bright light is incident on our eyes, we immediately close our eyelids. This is an example of",
+      "options": [
+       "Biological instincts",
+       "Reflex actions",
+       "Desired instincts",
+       "Intrapersonal instincts"
+      ],
+      "answer": 1,
+      "explanation": "Blinking at a sudden bright light is an involuntary, automatic response to a stimulus, i.e. a reflex action."
+     },
+     {
+      "n": 11,
+      "nta_n": 11,
+      "qid": "87827041990",
+      "section": "Research Aptitude",
+      "q": "Identify the disadvantages of open ended questions in survey research.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A) and (B) Only",
+       "(B) and (C) Only",
+       "(A) and (C) Only",
+       "(A), (B) and (C)"
+      ],
+      "items": [
+       [
+        "A",
+        "The questions do not suggest certain kinds of answer to respondents."
+       ],
+       [
+        "B",
+        "They are time consuming for interviewers to administer."
+       ],
+       [
+        "C",
+        "They require greater effort from respondents."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Not suggesting answers to respondents is an advantage of open-ended questions; their disadvantages are that they take interviewers longer to administer and demand more effort from respondents."
+     },
+     {
+      "n": 12,
+      "nta_n": 12,
+      "qid": "87827041991",
+      "section": "Research Aptitude",
+      "q": "In a reference written in APA style, arrange the information pertaining to the reference in correct order.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D)",
+       "(B), (A), (C), (D)",
+       "(D), (C), (B), (A)",
+       "(C), (D), (B), (A)"
+      ],
+      "items": [
+       [
+        "A",
+        "DOI number"
+       ],
+       [
+        "B",
+        "Volume number"
+       ],
+       [
+        "C",
+        "Name of author"
+       ],
+       [
+        "D",
+        "Title of the article"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "An APA journal reference runs Author (year). Title of the article. Journal, Volume(issue), pages. DOI, so the order is C, D, B, A."
+     },
+     {
+      "n": 13,
+      "nta_n": 13,
+      "qid": "87827041992",
+      "section": "Research Aptitude",
+      "q": "A research study is said to have heuristic value if :",
+      "options": [
+       "It leads to no further research",
+       "It generates more research",
+       "Its results lack consistency",
+       "Its results lack validity"
+      ],
+      "answer": 1,
+      "explanation": "A study has heuristic value when it stimulates new questions and generates further research."
+     },
+     {
+      "n": 14,
+      "nta_n": 14,
+      "qid": "87827041993",
+      "section": "Research Aptitude",
+      "q": "An entrance examination with objective type questions is conducted. For each correct answer, 1 mark is awarded and for each incorrect answer 0.25 marks are deducted. The number of marks scored by candidates who appeared in the examination, is an example of:",
+      "options": [
+       "nominal variable",
+       "discrete variable",
+       "ordinal variable",
+       "continuous variable"
+      ],
+      "answer": 1,
+      "explanation": "Marks can take only separate countable values in steps of 0.25 (no values in between), so the score is a discrete variable."
+     },
+     {
+      "n": 15,
+      "nta_n": 15,
+      "qid": "87827041994",
+      "section": "Research Aptitude",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are correct",
+       "Both Statement I and Statement II are incorrect",
+       "Statement I is correct but Statement II is incorrect",
+       "Statement I is incorrect but Statement II is correct"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Medical research usually involves pain or distress in animals."
+       ],
+       [
+        "Statement II",
+        "Psychological research is usually benign and may involve little, if any, discomfort for the animals."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Animal-research ethics literature notes that medical research usually involves pain or distress for animals, whereas psychological research is usually benign with little, if any, discomfort. Both statements are correct."
+     },
+     {
+      "n": 16,
+      "nta_n": 16,
+      "qid": "87827041995",
+      "section": "Communication",
+      "q": "A photograph constitutes a/an :",
+      "options": [
+       "Protective text",
+       "Refined text",
+       "Closed text",
+       "Open text"
+      ],
+      "answer": 3,
+      "explanation": "A photograph is polysemic and open to many readings by different viewers, so in semiotic terms it is an open text."
+     },
+     {
+      "n": 17,
+      "nta_n": 17,
+      "qid": "87827041996",
+      "section": "Communication",
+      "q": "The Buddhist concept of communication is marked by :",
+      "options": [
+       "Mono-causality",
+       "Dyadic causality",
+       "Multi-causality",
+       "Skewed causality"
+      ],
+      "answer": 2,
+      "explanation": "Based on dependent co-origination (paticca samuppada), the Buddhist view sees communication as arising from many interdependent causes and conditions, i.e. multi-causality."
+     },
+     {
+      "n": 18,
+      "nta_n": 18,
+      "qid": "87827041997",
+      "section": "Communication",
+      "q": "At present, cyber communication is a :",
+      "options": [
+       "Fictitious reality",
+       "Palpable reality",
+       "Futuristic reality",
+       "Conventional reality"
+      ],
+      "answer": 1,
+      "explanation": "Cyber communication is now an everyday, tangible part of life, a palpable reality rather than a futuristic or fictitious one."
+     },
+     {
+      "n": 19,
+      "nta_n": 19,
+      "qid": "87827041998",
+      "section": "Communication",
+      "q": "The main objectives of public policy sphere communication is to involve citizens in :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B) and (C) Only",
+       "(B), (C) and (D) Only",
+       "(C), (D) and (E) Only",
+       "(A), (D) and (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Idea generation"
+       ],
+       [
+        "B",
+        "Policy critique"
+       ],
+       [
+        "C",
+        "Innovative policy practices"
+       ],
+       [
+        "D",
+        "Ignoring oppositional views"
+       ],
+       [
+        "E",
+        "Promotion of stereotypes"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Public-sphere policy communication seeks citizens' participation in generating ideas, critiquing policy and innovative practices; ignoring opposition and promoting stereotypes are its antithesis."
+     },
+     {
+      "n": 20,
+      "nta_n": 20,
+      "qid": "87827041999",
+      "section": "Communication",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are true",
+       "Both Statement I and Statement II are false",
+       "Statement I is true but Statement II is false",
+       "Statement I is false but Statement II is true"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Western communication models examined the relationship among communicative elements on an individual basis."
+       ],
+       [
+        "Statement II",
+        "The Buddhist concept of communication emphasises the contextualisation of each of the communicative elements."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Western linear models analysed communicative elements (sender, message, receiver) individually, while the Buddhist approach stresses that each element is contextual and interdependent. Both statements are true."
+     },
+     {
+      "n": 21,
+      "nta_n": 21,
+      "qid": "87827042000",
+      "section": "Mathematical Reasoning",
+      "q": "A man, a woman and a boy can do a piece of work in 6, 9 and 18 days, respectively. How many boys should assist one man and one woman to do the work in one day ?",
+      "options": [
+       "13",
+       "15",
+       "11",
+       "10"
+      ],
+      "answer": 0,
+      "explanation": "Man + woman do 1/6 + 1/9 = 5/18 of the work per day; the remaining 13/18 needs 13 boys at 1/18 each."
+     },
+     {
+      "n": 22,
+      "nta_n": 22,
+      "qid": "87827042001",
+      "section": "Mathematical Reasoning",
+      "q": "A family consists of 6 members namely A, B, C, D, E and F. B is the brother-in-law of C's mother. C is the father of F. D is the father of A and F is the grandson of D. There are two female members in the family. Which of the following pairs represent the female members in the family ?",
+      "options": [
+       "A and D",
+       "D and E",
+       "A and E",
+       "B and C"
+      ],
+      "answer": 2,
+      "explanation": "D is grandfather of F through his son C, so C's mother (D's wife) is E and B is D's brother; D, B, C, F are male, leaving A (D's daughter) and E as the two females."
+     },
+     {
+      "n": 23,
+      "nta_n": 23,
+      "qid": "87827042002",
+      "section": "Mathematical Reasoning",
+      "q": "Find the number that can replace question mark (?) in the series given below.\n1.5, 5, 10.5, 18, 27.5, 39, ?, ...",
+      "options": [
+       "48.5",
+       "52.5",
+       "62.5",
+       "72.5"
+      ],
+      "answer": 1,
+      "explanation": "Differences are 3.5, 5.5, 7.5, 9.5, 11.5, so the next difference is 13.5: 39 + 13.5 = 52.5."
+     },
+     {
+      "n": 24,
+      "nta_n": 24,
+      "qid": "87827042003",
+      "section": "Mathematical Reasoning",
+      "q": "A child is looking for his father. He goes 100 meter towards east and then turns to his right and goes 30 meters. From there the child again turns to his right and goes for 40 meters. Where he finds his father at his uncle's place. How far is his uncle's place from the starting point of the child ?",
+      "options": [
+       "30√5 meter",
+       "40 meter",
+       "40√5 meter",
+       "30√10 meter"
+      ],
+      "answer": 0,
+      "explanation": "Net displacement: 100 - 40 = 60 m east and 30 m south; distance = √(60² + 30²) = √4500 = 30√5 m."
+     },
+     {
+      "n": 25,
+      "nta_n": 25,
+      "qid": "87827042004",
+      "section": "Mathematical Reasoning",
+      "q": "In a certain coding language :\n(a) 1000 i.e. 10³ is coded as 1331\n(b) 125 i.e. 5³ is coded as 216\nHow 729 will be coded in that language ?",
+      "options": [
+       "1000",
+       "1728",
+       "1331",
+       "2197"
+      ],
+      "answer": 0,
+      "explanation": "n³ is coded as (n+1)³: 10³ to 11³ = 1331, 5³ to 6³ = 216; so 729 = 9³ becomes 10³ = 1000."
+     },
+     {
+      "n": 26,
+      "nta_n": 26,
+      "qid": "87827042005",
+      "section": "Logical Reasoning",
+      "q": "Which of the following statements are contradictory to each other ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B) and (D) Only",
+       "(A) and (B) Only",
+       "(C) and (D) Only",
+       "(A) and (D) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "All plants are fungi"
+       ],
+       [
+        "B",
+        "No plants are fungi"
+       ],
+       [
+        "C",
+        "Some plants are not fungi"
+       ],
+       [
+        "D",
+        "Some plants are fungi"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "E (No S is P) and I (Some S is P) are contradictories; A and B are contraries, C and D subcontraries, A and D subalterns."
+     },
+     {
+      "n": 27,
+      "nta_n": 27,
+      "qid": "87827042006",
+      "section": "Logical Reasoning",
+      "q": "If the statement - \"All trucks are polluting vehicles\" is given as false, then which of the following statements can be immediately inferred to be true ?",
+      "options": [
+       "Some trucks are polluting vehicles.",
+       "Some trucks are not polluting vehicles.",
+       "No trucks are polluting vehicles.",
+       "No polluting vehicles are trucks."
+      ],
+      "answer": 1,
+      "explanation": "If the A proposition is false, its contradictory O proposition (Some trucks are not polluting vehicles) must be true; the I and E forms remain undetermined."
+     },
+     {
+      "n": 28,
+      "nta_n": 28,
+      "qid": "87827042007",
+      "section": "Logical Reasoning",
+      "q": "Which of the following statements is equivalent to the statement - \"Some philosophers are not idealists.\"?",
+      "options": [
+       "Some philosophers are not non-idealists.",
+       "No idealists are philosophers.",
+       "Some non-idealists are not philosophers.",
+       "Some non-idealists are not non-philosophers."
+      ],
+      "answer": 3,
+      "explanation": "The contrapositive of an O proposition is valid: Some S are not P is equivalent to Some non-P are not non-S, i.e. Some non-idealists are not non-philosophers."
+     },
+     {
+      "n": 29,
+      "nta_n": 29,
+      "qid": "87827042008",
+      "section": "Logical Reasoning",
+      "q": "Which fallacy is involved in the following statement \"Indian pharmaceutical companies are profitable, therefore, average Indian pharmaceutical company is profitable\"?",
+      "options": [
+       "Fallacy of Division",
+       "Hasty Generalisation",
+       "Slippery Slope",
+       "Fallacy of Accident"
+      ],
+      "answer": 0,
+      "explanation": "It infers that what is true of the whole (the industry collectively) is true of its parts (each average company), which is the fallacy of division."
+     },
+     {
+      "n": 30,
+      "nta_n": 30,
+      "qid": "87827042009",
+      "section": "Logical Reasoning",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are true",
+       "Both Statement I and Statement II are false",
+       "Statement I is true but Statement II is false",
+       "Statement I is false but Statement II is true"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "The Aristotelian syllogism is only inductive and formal."
+       ],
+       [
+        "Statement II",
+        "Nyāya syllogism is deductive - inductive and formal-material."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The Aristotelian syllogism is deductive and formal, not inductive, so Statement I is false; the Nyaya five-membered syllogism is both deductive-inductive and formal-material, so Statement II is true."
+     },
+     {
+      "n": 31,
+      "nta_n": 31,
+      "qid": "87827042010",
+      "section": "ICT",
+      "q": "An advantage to a business that uses Intranet capabilities is that it allows employees to share the business's information with",
+      "options": [
+       "Customers.",
+       "Each other.",
+       "Competitors",
+       "Former employees."
+      ],
+      "answer": 1,
+      "explanation": "An intranet is a private network restricted to an organisation's own members, letting employees share information with each other."
+     },
+     {
+      "n": 32,
+      "nta_n": 32,
+      "qid": "87827042011",
+      "section": "ICT",
+      "q": "Consider the following MS-EXCEL screenshot that shows the product code, name of the state which produced the product and Quality of the product:\nWhich of the following EXCEL formulae can be typed in Cell D1 to answer the question : How many different product codes form UP are of Grade \"A\" quality?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A) and (B) Only",
+       "(A) and (C) Only",
+       "(B) and (C) Only",
+       "(A), (B) and (C)"
+      ],
+      "items": [
+       [
+        "A",
+        "= COUNTIFS (B2:B6, \"=UP\", C2:C6,\"=A\")"
+       ],
+       [
+        "B",
+        "= COUNTIFS (C2:C6, \"=A\", B2:B6,\"=UP\")"
+       ],
+       [
+        "C",
+        "= COUNTIFS (B2:B6, \"UP\", C2:C6, \"A\")"
+       ]
+      ],
+      "group": "g32",
+      "answer": 3,
+      "explanation": "COUNTIFS accepts criteria pairs in any order and treats \"UP\" and \"=UP\" identically, so all three formulae return 1 (only A3)."
+     },
+     {
+      "n": 33,
+      "nta_n": 33,
+      "qid": "87827042012",
+      "section": "ICT",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are true",
+       "Both Statement I and Statement II are false",
+       "Statement I is true but Statement II is false",
+       "Statement I is false but Statement II is true"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "'Disk defragmentation' makes files that are contiguous in a disk as fragmented."
+       ],
+       [
+        "Statement II",
+        "A device controller that controls a device will deal with the operating system through device driver."
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Defragmentation makes fragmented files contiguous (the reverse of Statement I), so I is false; a device controller interacts with the OS through its device driver, so II is true."
+     },
+     {
+      "n": 34,
+      "nta_n": 34,
+      "qid": "87827042013",
+      "section": "ICT",
+      "q": "Which of the following statements regarding Artificial Intelligence (AI) is/ are correct ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A) Only",
+       "(A) and (B) Only",
+       "(A) and (C) Only",
+       "(B) and (C) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "AI systems can be used in email spam filters."
+       ],
+       [
+        "B",
+        "AI systems are capable of analyzing uncertain information."
+       ],
+       [
+        "C",
+        "An AI system is a system for capturing, storing, processing and displaying data related to positions on earth's surface."
+       ]
+      ],
+      "answer": 1,
+      "explanation": "AI powers spam filters and can reason with uncertain information; a system for capturing and displaying data on positions on earth's surface describes GIS, not AI."
+     },
+     {
+      "n": 35,
+      "nta_n": 35,
+      "qid": "87827042014",
+      "section": "ICT",
+      "q": "Which of the following features are available in word processing software such as MS-WORD ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B) and (D) Only",
+       "(A) and (C) Only",
+       "(B) and (C) Only",
+       "(A), (B) and (C) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Spell checker and Thesaurus"
+       ],
+       [
+        "B",
+        "Page Orientation"
+       ],
+       [
+        "C",
+        "Mail Merge"
+       ],
+       [
+        "D",
+        "Slide Transitions"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Word offers spell checker/thesaurus, page orientation and mail merge; slide transitions belong to presentation software like PowerPoint."
+     },
+     {
+      "n": 36,
+      "nta_n": 36,
+      "qid": "87827042015",
+      "section": "People, Development & Environment",
+      "q": "Which one of the following is not caused by polluted water ?",
+      "options": [
+       "Cholera",
+       "Dysentery",
+       "Typhoid",
+       "Tuberculosis"
+      ],
+      "answer": 3,
+      "explanation": "Cholera, dysentery and typhoid are water-borne; tuberculosis is an air-borne bacterial disease."
+     },
+     {
+      "n": 37,
+      "nta_n": 37,
+      "qid": "87827042016",
+      "section": "People, Development & Environment",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are correct",
+       "Both Statement I and Statement II are incorrect",
+       "Statement I is correct but Statement II is incorrect",
+       "Statement I is incorrect but Statement II is correct"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Toxic chemicals often injure human organs and organ systems."
+       ],
+       [
+        "Statement II",
+        "Toxicants that damage kidneys are called as Hepatotoxic."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Toxic chemicals do injure organs and organ systems (I correct); toxicants damaging the kidneys are nephrotoxic, hepatotoxic ones damage the liver (II incorrect)."
+     },
+     {
+      "n": 38,
+      "nta_n": 38,
+      "qid": "87827042017",
+      "section": "People, Development & Environment",
+      "q": "Which of the following are related to 'source reduction' in integrated solid waste management?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B) and (C) Only",
+       "(A), (C) and (E) Only",
+       "(B), (C) and (D) Only",
+       "(C), (D) and (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Reduced Toxicity"
+       ],
+       [
+        "B",
+        "Composting"
+       ],
+       [
+        "C",
+        "Less Packaging"
+       ],
+       [
+        "D",
+        "Landfill"
+       ],
+       [
+        "E",
+        "More durable products"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Source reduction cuts the amount and toxicity of waste generated: reduced toxicity, less packaging and more durable products; composting and landfill handle waste after it is produced."
+     },
+     {
+      "n": 39,
+      "nta_n": 39,
+      "qid": "87827042018",
+      "section": "People, Development & Environment",
+      "q": "Depletion of stratospheric ozone results into\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) and (D) Only",
+       "(A), (C) and (D) Only",
+       "(B), (C), (D) and (E) Only",
+       "(A), (B) and (C) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Increase in the ultraviolet radiation"
+       ],
+       [
+        "B",
+        "Increase in infra-red radiation"
+       ],
+       [
+        "C",
+        "Increase in skin cancer"
+       ],
+       [
+        "D",
+        "Significant impact on terrestrial flora and fauna"
+       ],
+       [
+        "E",
+        "Decrease in cataract cases"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Ozone depletion raises surface UV radiation, causing more skin cancer and significant impacts on terrestrial flora and fauna; it does not raise infra-red radiation and it increases (not decreases) cataracts."
+     },
+     {
+      "n": 40,
+      "nta_n": 40,
+      "qid": "87827042019",
+      "section": "People, Development & Environment",
+      "q": "Nitrous Oxide (N₂O).\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (D) and (E) Only",
+       "(C), (D) and (E) Only",
+       "(B) and (D) Only",
+       "(A) and (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "causes acid rain"
+       ],
+       [
+        "B",
+        "is laughing gas"
+       ],
+       [
+        "C",
+        "is carcinogenic"
+       ],
+       [
+        "D",
+        "is a green house gas"
+       ],
+       [
+        "E",
+        "is a criterion air pollutant"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "N2O is laughing gas and a potent greenhouse gas; it is not a criteria air pollutant (NO2 is), not a main acid-rain agent and not classed as carcinogenic."
+     },
+     {
+      "n": 41,
+      "nta_n": 41,
+      "qid": "87827042020",
+      "section": "Higher Education System",
+      "q": "The Michael Sadler commission was constituted to study the problems of :",
+      "options": [
+       "Bombay University",
+       "Madras University",
+       "Poona University",
+       "Calcutta University"
+      ],
+      "answer": 3,
+      "explanation": "The Sadler Commission (1917-19) was the Calcutta University Commission."
+     },
+     {
+      "n": 42,
+      "nta_n": 42,
+      "qid": "87827042021",
+      "section": "Higher Education System",
+      "q": "The National Education Policy, 1986 recommended the establishment of _______ in the country.",
+      "options": [
+       "Community colleges",
+       "Open universities",
+       "National universities of eminence",
+       "Discipline-wise universities"
+      ],
+      "answer": 1,
+      "explanation": "NPE 1986 promoted the open university system; IGNOU was set up in 1985 and state open universities followed."
+     },
+     {
+      "n": 43,
+      "nta_n": 43,
+      "qid": "87827042022",
+      "section": "Higher Education System",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are true",
+       "Both Statement I and Statement II are false",
+       "Statement I is true but Statement II is false",
+       "Statement I is false but Statement II is true"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Curzon's university reforms reflected the official attitude towards the spread of higher education in India."
+       ],
+       [
+        "Statement II",
+        "There was no resistance to the Indian universities Bill piloted by Curzon from any section of Indians."
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Curzon's reforms reflected the official desire to control and restrict higher education (I true), but the Indian Universities Act 1904 was strongly opposed by Indian nationalists such as Gokhale (II false)."
+     },
+     {
+      "n": 44,
+      "nta_n": 44,
+      "qid": "87827042023",
+      "section": "Higher Education System",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-I, C-III, D-IV",
+       "A-II, B-III, C-I, D-IV",
+       "A-II, B-IV, C-I, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Ancient thinkers)",
+        "List-II (Area of study)"
+       ],
+       "left": [
+        "Panini",
+        "Jivaka",
+        "Bhaskara",
+        "Kanada"
+       ],
+       "right": [
+        "Astronomy",
+        "Grammar",
+        "Medicine",
+        "Physics"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Panini - grammar, Jivaka - medicine, Bhaskara - astronomy, Kanada - physics (atomism)."
+     },
+     {
+      "n": 45,
+      "nta_n": 45,
+      "qid": "87827042024",
+      "section": "Higher Education System",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-IV, B-III, C-II, D-I",
+       "A-III, B-IV, C-II, D-I",
+       "A-IV, B-III, C-I, D-II",
+       "A-III, B-II, C-IV, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Name of University)",
+        "List-II (Year of Establishment)"
+       ],
+       "left": [
+        "Bombay University",
+        "Delhi University",
+        "Utkal University",
+        "S.N.D.T. Women University"
+       ],
+       "right": [
+        "1916",
+        "1943",
+        "1922",
+        "1857"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Bombay 1857, Delhi 1922, Utkal 1943, SNDT Women's University 1916."
+     },
+     {
+      "n": 46,
+      "nta_n": 46,
+      "qid": "87827042026",
+      "section": "Comprehension",
+      "q": "Dinosaurs became extinct because of :",
+      "options": [
+       "A massive earthquake",
+       "Incessant rainfall",
+       "Extreme cold",
+       "Lack of adaptability"
+      ],
+      "group": "g2",
+      "answer": 3,
+      "explanation": "The passage says dinosaurs became extinct because they could not adapt themselves to a world without swamps."
+     },
+     {
+      "n": 47,
+      "nta_n": 47,
+      "qid": "87827042027",
+      "section": "Comprehension",
+      "q": "In the scientific age who is responsible for the changing environment ?",
+      "options": [
+       "Nature",
+       "Man",
+       "Natural Disasters",
+       "Wars"
+      ],
+      "group": "g2",
+      "answer": 1,
+      "explanation": "The passage says man himself, through his scientific skill, is creating the changes of environment."
+     },
+     {
+      "n": 48,
+      "nta_n": 48,
+      "qid": "87827042028",
+      "section": "Comprehension",
+      "q": "The main focus of the passage is on:",
+      "options": [
+       "Extinction of Species",
+       "Extinction of Dinosaurs",
+       "Science and Human life",
+       "Destruction of Forests"
+      ],
+      "group": "g2",
+      "answer": 2,
+      "explanation": "The passage is about how science changes human life and whether humans can adapt; dinosaurs are only an analogy."
+     },
+     {
+      "n": 49,
+      "nta_n": 49,
+      "qid": "87827042029",
+      "section": "Comprehension",
+      "q": "\"If the answer is in the affirmative\" refers to the question related to :",
+      "options": [
+       "Changes in environment",
+       "Human survival",
+       "Human extinction",
+       "Changes in scientific approach"
+      ],
+      "group": "g2",
+      "answer": 1,
+      "explanation": "The preceding sentence asks whether men will be able to survive the changes of environment, i.e. human survival."
+     },
+     {
+      "n": 50,
+      "nta_n": 50,
+      "qid": "87827042030",
+      "section": "Comprehension",
+      "q": "According to the passage the following are true :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (D) and (E) Only",
+       "(A), (B) and (E) Only",
+       "(A) and (E) Only",
+       "(B), (C) and (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Science is bringing about rapid changes."
+       ],
+       [
+        "B",
+        "There is every likelihood that a scientific plateau will be reached."
+       ],
+       [
+        "C",
+        "Man will definitely perish like the Dinosaurs."
+       ],
+       [
+        "D",
+        "There are chances that mankind may become extinct due to lack of adaptability."
+       ],
+       [
+        "E",
+        "Changes in the environment made through human agencies have so far shown almost the same inexorable inevitability as that of natural forces in the past."
+       ]
+      ],
+      "group": "g2",
+      "answer": 0,
+      "explanation": "Science changes life at increasing speed (A), mankind may perish from lack of adaptability (D), and human-made changes have had the inevitability of natural forces (E); the passage denies a plateau (B) and does not say man will definitely perish (C)."
+     }
+    ]
+   },
+   "paper2": {
+    "id": "paper2",
+    "title": "Paper II",
+    "subtitle": "Code 90 — Politics including International Relations",
+    "minutes": 120,
+    "marksPerQ": 2,
+    "groups": {
+     "k1": {
+      "title": "Read the following passage and answer the following questions :",
+      "text": "The Kautilyan Economy\nThe 'Arthashastra' is one of the world's oldest treatises on the economic administration of a state. The aim of the three main types of economic activities - agriculture, cattle rearing and trade, was to generate resources in the form of grains, cattle, gold, forest produce and labours. Using these, the king obtained a treasury and an army which were then used to bring under his control both own people and the people of the enemy. Wealth alone enabled the creation of more wealth. A king with a depleated treasury ate into the very vitality of the country.\nThe wealth of the state was the toality of the surplus stored in the king's treasury, the commodity warehouse, the granary, the store for forest produce and the ordnance depots. Of these, the treasury was the most important; the king was advised to devote his best attention to it, because all the activities of the state depended on it."
+     },
+     "c1": {
+      "title": "Read the following passage and answer the questions :",
+      "text": "SecuringCyber Space\nTransitioning to 'Clouds offers immense benefits, especially, in terms of cost, flexibility, scalability and agility. Cloud technology is a great opportunity for users, service and technology provider organisations. However, there are major challenges - non tarrif barriers in the form of restrictions on the global data flows, jurisdictional issues because of location of servers in the cloud, stringent investigations/ Surveillance regulations in countries that give legal rights to Law Enforcement Agencies for accessing data, concerns over security and privacy of sensitive business and personal information hosted in the cloud and sharing of ownership and accountability between the user and provider organisations. Full potential of the cloud can only be realised if these challenges are addressed through appropriate policy measures, standard contracts, legislation and diplomacy."
+     }
+    },
+    "questions": [
+     {
+      "n": 1,
+      "nta_n": 51,
+      "qid": "87827042031",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The Realist approach to international politics is focused on :",
+      "options": [
+       "State of peace",
+       "Disarmament",
+       "Power politics",
+       "Decolonization"
+      ],
+      "answer": 2,
+      "explanation": "Realism sees international politics as a struggle for power among states, i.e. power politics."
+     },
+     {
+      "n": 2,
+      "nta_n": 52,
+      "qid": "87827042032",
+      "section": "Thinkers, Books & Authors",
+      "q": "According to Michael Foucault, there is link between :",
+      "options": [
+       "Arms and military power",
+       "Animal and environment security",
+       "Power and knowledge",
+       "Arms race and power"
+      ],
+      "answer": 2,
+      "explanation": "Foucault's power/knowledge thesis holds that power and knowledge directly imply one another."
+     },
+     {
+      "n": 3,
+      "nta_n": 53,
+      "qid": "87827042033",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The discipline of International Relations emerged after :",
+      "options": [
+       "The Second World War",
+       "West Phalian Treaty",
+       "The First World War",
+       "Rise of Stalin"
+      ],
+      "answer": 2,
+      "explanation": "IR became an academic discipline after the First World War, with the Woodrow Wilson Chair at Aberystwyth in 1919."
+     },
+     {
+      "n": 4,
+      "nta_n": 54,
+      "qid": "87827042034",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "According to Keohane and Nye International Relations are defined by :",
+      "options": [
+       "Cultural Race",
+       "Intra-state rivalry",
+       "Complex interdependence",
+       "Human security"
+      ],
+      "answer": 2,
+      "explanation": "Keohane and Nye's Power and Interdependence (1977) characterised world politics by complex interdependence."
+     },
+     {
+      "n": 5,
+      "nta_n": 55,
+      "qid": "87827042035",
+      "section": "International History & Chronology",
+      "q": "The Treaty of Westphalia took place in the year :",
+      "options": [
+       "1468",
+       "1660",
+       "1648",
+       "1948"
+      ],
+      "answer": 2,
+      "explanation": "The Peace of Westphalia ending the Thirty Years' War was concluded in 1648."
+     },
+     {
+      "n": 6,
+      "nta_n": 56,
+      "qid": "87827042036",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which port in Iran is of economic and strategic significance for India ?",
+      "options": [
+       "Hambantota port",
+       "Djibouti port",
+       "Chabahar port",
+       "Port of Victoria"
+      ],
+      "answer": 2,
+      "explanation": "India is developing the Shahid Beheshti terminal at Chabahar in Iran as a gateway to Afghanistan and Central Asia."
+     },
+     {
+      "n": 7,
+      "nta_n": 57,
+      "qid": "87827042037",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which Country joined the SCO as the ninth member ?",
+      "options": [
+       "Iraq",
+       "Iran",
+       "Japan",
+       "Nepal"
+      ],
+      "answer": 1,
+      "explanation": "Iran became the ninth full member of the SCO at the July 2023 virtual summit chaired by India."
+     },
+     {
+      "n": 8,
+      "nta_n": 58,
+      "qid": "87827042038",
+      "section": "International History & Chronology",
+      "q": "The Second World War would not have happened without :",
+      "options": [
+       "Rise of China",
+       "Rise of Hitler",
+       "Growing power of Brazil",
+       "Role of India"
+      ],
+      "answer": 1,
+      "explanation": "Hitler's rise and Nazi Germany's expansionism (culminating in the invasion of Poland) are seen as the decisive cause of the Second World War."
+     },
+     {
+      "n": 9,
+      "nta_n": 59,
+      "qid": "87827042039",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Marxist considered the First World War as :",
+      "options": [
+       "Environmental war",
+       "War for peace",
+       "Imperialist war",
+       "War for Democratic balance of power"
+      ],
+      "answer": 2,
+      "explanation": "Lenin and other Marxists described the First World War as an imperialist war among capitalist powers over colonies and markets."
+     },
+     {
+      "n": 10,
+      "nta_n": 60,
+      "qid": "87827042040",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which of the following is known as 'Alliance of East' ?",
+      "options": [
+       "NAFTA",
+       "BRICS",
+       "SCO",
+       "QUAD"
+      ],
+      "answer": 2,
+      "explanation": "The Shanghai Cooperation Organisation is often described as the 'Alliance of the East' (an eastern counterweight to NATO)."
+     },
+     {
+      "n": 11,
+      "nta_n": 61,
+      "qid": "87827042041",
+      "section": "International History & Chronology",
+      "q": "International politics during Cold War period can be characterised as :",
+      "options": [
+       "Unipolar",
+       "Bipolar",
+       "Multipolar",
+       "Polycentric"
+      ],
+      "answer": 1,
+      "explanation": "The Cold War system was dominated by two superpowers, the US and the USSR, i.e. bipolar."
+     },
+     {
+      "n": 12,
+      "nta_n": 62,
+      "qid": "87827042042",
+      "section": "Thinkers, Books & Authors",
+      "q": "Samuel Huntington's 'Clash of Civilization' focused on tension between :",
+      "options": [
+       "East and West",
+       "North and South",
+       "Nations and group from 'different civilisations'",
+       "US and Russia"
+      ],
+      "answer": 2,
+      "explanation": "Huntington argued that the principal conflicts would occur between nations and groups of different civilizations."
+     },
+     {
+      "n": 13,
+      "nta_n": 63,
+      "qid": "87827042043",
+      "section": "International History & Chronology",
+      "q": "The United States of America proposed the Marshall plan for:",
+      "options": [
+       "Rebuilding of Australia",
+       "Rebuilding of Indonesia",
+       "Rebuilding of Europe",
+       "Rebuilding of Africa"
+      ],
+      "answer": 2,
+      "explanation": "The Marshall Plan (European Recovery Program, 1947-48) financed the reconstruction of Western Europe."
+     },
+     {
+      "n": 14,
+      "nta_n": 64,
+      "qid": "87827042044",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Globalization can best be defined as :",
+      "options": [
+       "Challenge to liberalism",
+       "Increasing interdependence among nations",
+       "Increasing rivalries between China and North Korea",
+       "Cold War Status quo"
+      ],
+      "answer": 1,
+      "explanation": "Globalization denotes the growing interconnectedness and interdependence of states, economies and societies."
+     },
+     {
+      "n": 15,
+      "nta_n": 65,
+      "qid": "87827042045",
+      "section": "Thinkers, Books & Authors",
+      "q": "Fukuyama's 'End of History' is linked to :",
+      "options": [
+       "End of Liberalism",
+       "Emergence of critical theories",
+       "Triumph of Liberalism",
+       "Emergence of Myanmar"
+      ],
+      "answer": 2,
+      "explanation": "Fukuyama argued that the end of the Cold War marked the triumph of Western liberal democracy as the end point of ideological evolution."
+     },
+     {
+      "n": 16,
+      "nta_n": 66,
+      "qid": "87827042046",
+      "section": "Contemporary International Developments",
+      "q": "Which country joined the International Solar Alliance (ISA) in 2023 ?",
+      "options": [
+       "Japan",
+       "Brazil",
+       "Algeria",
+       "Bolivia"
+      ],
+      "answer": 3,
+      "explanation": "The official key gives Bolivia, which signed the ISA Framework Agreement in 2023; Japan and Brazil were already signatories."
+     },
+     {
+      "n": 17,
+      "nta_n": 67,
+      "qid": "87827042047",
+      "section": "Americas",
+      "q": "The US Strategic Defense Initiative (SDI) program was associated with which administration?",
+      "options": [
+       "Carter",
+       "Reagan",
+       "Kennedy",
+       "Clinton"
+      ],
+      "answer": 1,
+      "explanation": "President Reagan announced the SDI ('Star Wars') missile-defence programme in 1983."
+     },
+     {
+      "n": 18,
+      "nta_n": 68,
+      "qid": "87827042048",
+      "section": "Thinkers, Books & Authors",
+      "q": "Clausewitz considered war as a :",
+      "options": [
+       "Defense weapon to destroy enemy",
+       "Political weapon continuation of politics by other means",
+       "Weapon of peace during cold war period",
+       "Weapon of culture"
+      ],
+      "answer": 1,
+      "explanation": "Clausewitz's On War famously calls war the continuation of politics (policy) by other means."
+     },
+     {
+      "n": 19,
+      "nta_n": 69,
+      "qid": "87827042049",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "In which year the European Economic Community was established ?",
+      "options": [
+       "1949",
+       "1950",
+       "1957",
+       "1962"
+      ],
+      "answer": 2,
+      "explanation": "The EEC was created by the Treaty of Rome signed in 1957 (in force 1958)."
+     },
+     {
+      "n": 20,
+      "nta_n": 70,
+      "qid": "87827042050",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "In the Permanent Court of Arbitration (PCI, Hague in July 2016) rejected China's claim and sovereign rights over:",
+      "options": [
+       "Antarctica",
+       "Africa",
+       "South China Sea",
+       "Indian Ocean"
+      ],
+      "answer": 2,
+      "explanation": "In Philippines v. China (July 2016) the PCA tribunal rejected China's nine-dash-line historic rights claim in the South China Sea."
+     },
+     {
+      "n": 21,
+      "nta_n": 71,
+      "qid": "87827042051",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which year the UN Peacekeeping Commission was established ?",
+      "options": [
+       "2003",
+       "2005",
+       "2006",
+       "2007"
+      ],
+      "answer": 1,
+      "explanation": "The UN Peacebuilding Commission was established in December 2005 by concurrent GA and SC resolutions."
+     },
+     {
+      "n": 22,
+      "nta_n": 72,
+      "qid": "87827042052",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which UN Organ functions from Peace Palace in The Hague ?",
+      "options": [
+       "UN Security Council (UNSC)",
+       "General Assembly (GA)",
+       "Economic and Social Council",
+       "International Court of Justice"
+      ],
+      "answer": 3,
+      "explanation": "The International Court of Justice sits at the Peace Palace in The Hague."
+     },
+     {
+      "n": 23,
+      "nta_n": 73,
+      "qid": "87827042053",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "India adopted policy of Non-Alignment to keep itself aloof from :",
+      "options": [
+       "Economic powers",
+       "United Nations",
+       "Superpowers Rivalry",
+       "European Union"
+      ],
+      "answer": 2,
+      "explanation": "Non-alignment kept India out of the Cold War blocs and the rivalry between the superpowers."
+     },
+     {
+      "n": 24,
+      "nta_n": 74,
+      "qid": "87827042054",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Security and Growth for All in the Region (SAGAR) refers to :",
+      "options": [
+       "Space security",
+       "Maritime security",
+       "Human welfare",
+       "Feminism"
+      ],
+      "answer": 1,
+      "explanation": "SAGAR, announced by PM Modi in 2015, is India's Indian Ocean maritime security and cooperation vision."
+     },
+     {
+      "n": 25,
+      "nta_n": 75,
+      "qid": "87827042055",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Who was India's Defense Minister during India China war, 1962 ?",
+      "options": [
+       "G.B. Pant",
+       "V.K. Krishna Menon",
+       "Jagjivan Ram",
+       "R.N. Thapar"
+      ],
+      "answer": 1,
+      "explanation": "V.K. Krishna Menon was Defence Minister in 1962 and resigned after the debacle."
+     },
+     {
+      "n": 26,
+      "nta_n": 76,
+      "qid": "87827042056",
+      "section": "South Asia",
+      "q": "The Indus Water Treaty of 1960 was signed in which of the following city ?",
+      "options": [
+       "Lahore",
+       "New Delhi",
+       "Karachi",
+       "Islamabad"
+      ],
+      "answer": 2,
+      "explanation": "Nehru and Ayub Khan signed the Indus Waters Treaty in Karachi on 19 September 1960."
+     },
+     {
+      "n": 27,
+      "nta_n": 77,
+      "qid": "87827042057",
+      "section": "South Asia",
+      "q": "Where is headquarter of BIMSTEC located ?",
+      "options": [
+       "Dhaka",
+       "Colombo",
+       "Bangkok",
+       "Kathmandu"
+      ],
+      "answer": 0,
+      "explanation": "The BIMSTEC permanent secretariat is in Dhaka, Bangladesh (opened 2014)."
+     },
+     {
+      "n": 28,
+      "nta_n": 78,
+      "qid": "87827042058",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Which of the following two countries elevated their strategic partnership with the initiative on Critical and Emerging Technology (iCET) in 2023?",
+      "options": [
+       "India and Russia",
+       "India and United States",
+       "United States and Russia",
+       "India and European Union"
+      ],
+      "answer": 1,
+      "explanation": "The India-US initiative on Critical and Emerging Technology (iCET) was launched by the two NSAs in January 2023."
+     },
+     {
+      "n": 29,
+      "nta_n": 79,
+      "qid": "87827042059",
+      "section": "Political Theory & Thought",
+      "q": "The concept of Vasudhaiva Kutumbkam originated from :",
+      "options": [
+       "Maha Upanishad",
+       "Discovery of India",
+       "My Experiments with Truth",
+       "Geetanjali"
+      ],
+      "answer": 0,
+      "explanation": "'Vasudhaiva Kutumbakam' (the world is one family) comes from the Maha Upanishad."
+     },
+     {
+      "n": 30,
+      "nta_n": 80,
+      "qid": "87827042060",
+      "section": "Contemporary International Developments",
+      "q": "The International Day of Yoga is celebrated every year globally on :",
+      "options": [
+       "June 30",
+       "June 21",
+       "July 30",
+       "July 21"
+      ],
+      "answer": 1,
+      "explanation": "UNGA resolution 69/131 (2014) proclaimed 21 June as the International Day of Yoga."
+     },
+     {
+      "n": 31,
+      "nta_n": 81,
+      "qid": "87827042061",
+      "section": "Contemporary International Developments",
+      "q": "During 2023 New Delhi G-20 Summit, India announced a mega infra-economic project, the India-Middle East-Europe Economic corridor. Which one of the following is not the part of the corridor?",
+      "options": [
+       "UAE",
+       "European Union",
+       "Saudi Arabia",
+       "Russia"
+      ],
+      "answer": 3,
+      "explanation": "The IMEC MoU was signed by India, the US, Saudi Arabia, UAE, France, Germany, Italy and the EU; Russia is not part of it."
+     },
+     {
+      "n": 32,
+      "nta_n": 82,
+      "qid": "87827042062",
+      "section": "Africa",
+      "q": "Azali Assoumani is the :",
+      "options": [
+       "Chairperson of the African Union",
+       "President of WHO",
+       "Chairman of UN Committee on Ukraine Crisis",
+       "New Secretary General of G-20"
+      ],
+      "answer": 0,
+      "explanation": "Comoros President Azali Assoumani was the 2023 Chairperson of the African Union, which joined the G20 at the New Delhi summit."
+     },
+     {
+      "n": 33,
+      "nta_n": 83,
+      "qid": "87827042063",
+      "section": "Indian Government & Politics",
+      "q": "Under the Constitution of India, 'Promotion of international peace and security' is the part of :",
+      "options": [
+       "Fundamental duties",
+       "Preamble",
+       "Directive Principles of State Policy",
+       "Fundamental Rights"
+      ],
+      "answer": 2,
+      "explanation": "Article 51, a Directive Principle, directs the State to promote international peace and security."
+     },
+     {
+      "n": 34,
+      "nta_n": 84,
+      "qid": "87827042064",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Kherson and Luhansk are related to :",
+      "options": [
+       "South-China Sea",
+       "Ukraine and Russia",
+       "Taiwan-China",
+       "Sweden and Finland"
+      ],
+      "answer": 1,
+      "explanation": "Kherson and Luhansk are Ukrainian regions that Russia claimed to annex in September 2022."
+     },
+     {
+      "n": 35,
+      "nta_n": 85,
+      "qid": "87827042065",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "IORA (Indian Ocean Rim Association) secretariat is situated in :",
+      "options": [
+       "Bangladesh",
+       "Maldives",
+       "Seychelles",
+       "Mauritius"
+      ],
+      "answer": 3,
+      "explanation": "The IORA secretariat is at Ebene, Mauritius."
+     },
+     {
+      "n": 36,
+      "nta_n": 86,
+      "qid": "87827042066",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "The special meeting of the UN Security Council Counter-Terrorism Committee on 'Countering the use of New and Emerging Technologies for Terrorist purposes' was held on 22 October, 2022 in :",
+      "options": [
+       "New Delhi",
+       "Mumbai",
+       "Srinagar",
+       "Chennai"
+      ],
+      "answer": 1,
+      "explanation": "The special CTC meeting chaired by India opened in Mumbai (at the Taj hotel, a 26/11 site) and concluded in New Delhi in October 2022; the key takes Mumbai."
+     },
+     {
+      "n": 37,
+      "nta_n": 87,
+      "qid": "87827042067",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Which article of NATO Treaty deals with 'Enlargement of Membership' ?",
+      "options": [
+       "Article 3",
+       "Article 10",
+       "Article 15",
+       "Article 16"
+      ],
+      "answer": 1,
+      "explanation": "Article 10 of the North Atlantic Treaty provides for inviting other European states to accede (the open-door clause)."
+     },
+     {
+      "n": 38,
+      "nta_n": 88,
+      "qid": "87827042068",
+      "section": "South Asia",
+      "q": "'Ramayan Circuit' is associated with :",
+      "options": [
+       "India and Nepal",
+       "India and Indonesia",
+       "India and Srilanka",
+       "India and Thailand"
+      ],
+      "answer": 0,
+      "explanation": "India and Nepal launched the Ramayana Circuit linking Ayodhya and Janakpur (bus service 2018, Bharat Gaurav train 2022)."
+     },
+     {
+      "n": 39,
+      "nta_n": 89,
+      "qid": "87827042069",
+      "section": "Indian Government & Politics",
+      "q": "Which one of the following organisations was established by India to attain the sustainable development goals?",
+      "options": [
+       "Commission for Environment",
+       "Niti Aayog",
+       "Commission for Labour Development",
+       "Press Information Bureau"
+      ],
+      "answer": 1,
+      "explanation": "NITI Aayog is the nodal body overseeing implementation and monitoring of the SDGs in India (SDG India Index)."
+     },
+     {
+      "n": 40,
+      "nta_n": 90,
+      "qid": "87827042070",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "International law identifies four global commons. Which one of the following is not among the four?",
+      "options": [
+       "High seas",
+       "The Atmosphere",
+       "The Antarctica",
+       "Global Pandemic"
+      ],
+      "answer": 3,
+      "explanation": "The four global commons are the high seas, the atmosphere, Antarctica and outer space; a pandemic is not one."
+     },
+     {
+      "n": 41,
+      "nta_n": 91,
+      "qid": "87827042071",
+      "section": "Thinkers, Books & Authors",
+      "q": "Hedley Bull distinguishes three levels of justice in world politics :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(B), (C), (D) Only",
+       "(A), (B), (E) Only",
+       "(B), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "International or interstate justice"
+       ],
+       [
+        "B",
+        "Individual or human justice"
+       ],
+       [
+        "C",
+        "Prohibitive justice"
+       ],
+       [
+        "D",
+        "Imperial justice"
+       ],
+       [
+        "E",
+        "World justice"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "In The Anarchical Society Bull distinguishes international (interstate) justice, individual (human) justice and world (cosmopolitan) justice."
+     },
+     {
+      "n": 42,
+      "nta_n": 92,
+      "qid": "87827042072",
+      "section": "Thinkers, Books & Authors",
+      "q": "Characteristics of 'Group think' approach in foreign policy, according to Irwing Janis, include :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (E) Only",
+       "(A), (B), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Illusion of invulnerability"
+       ],
+       [
+        "B",
+        "Belief in inherent morality of the group"
+       ],
+       [
+        "C",
+        "Self-Censorship"
+       ],
+       [
+        "D",
+        "Reversion to Tribal state"
+       ],
+       [
+        "E",
+        "Direct pressure on dissenters"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Janis's symptoms of groupthink include the illusion of invulnerability, belief in the group's inherent morality, self-censorship and direct pressure on dissenters; 'reversion to tribal state' is not one."
+     },
+     {
+      "n": 43,
+      "nta_n": 93,
+      "qid": "87827042073",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Alexander Wendt suggests three ideal types of anarchy :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (C), (D), (E) Only",
+       "(A), (C), (D) Only",
+       "(B), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Hobbesian"
+       ],
+       [
+        "B",
+        "Applebian"
+       ],
+       [
+        "C",
+        "Lockean"
+       ],
+       [
+        "D",
+        "Kantian"
+       ],
+       [
+        "E",
+        "Freudian"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Wendt's Social Theory of International Politics describes Hobbesian (enmity), Lockean (rivalry) and Kantian (friendship) cultures of anarchy."
+     },
+     {
+      "n": 44,
+      "nta_n": 94,
+      "qid": "87827042074",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Law of Armed Conflict (LOAC) stipulates that countries may resort to armed forces only if following criteria of Jus ad Bellum are met :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (B), (C), (E) Only",
+       "(A), (C), (D), (E) Only",
+       "(A), (B), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Just cause"
+       ],
+       [
+        "B",
+        "Proportionality"
+       ],
+       [
+        "C",
+        "Last resort"
+       ],
+       [
+        "D",
+        "Gandhian ideological confluence"
+       ],
+       [
+        "E",
+        "Public declaration of war"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Jus ad bellum criteria include just cause, proportionality, last resort and public declaration by a legitimate authority; 'Gandhian ideological confluence' is not one."
+     },
+     {
+      "n": 45,
+      "nta_n": 95,
+      "qid": "87827042075",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "The Chinese Communist Party includes following party organs/offices :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (E) Only",
+       "(B), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Politburo"
+       ],
+       [
+        "B",
+        "General Secretary"
+       ],
+       [
+        "C",
+        "National Party Congress"
+       ],
+       [
+        "D",
+        "Tiannenman square security congress"
+       ],
+       [
+        "E",
+        "Central Military Commission"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "CCP organs include the Politburo, the General Secretary, the National Party Congress and the Central Military Commission; there is no 'Tiananmen square security congress'."
+     },
+     {
+      "n": 46,
+      "nta_n": 96,
+      "qid": "87827042076",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Cyber threats can be put into categories of :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (B), (C), (D), (E) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Cyber warfare"
+       ],
+       [
+        "B",
+        "Cyber espionage"
+       ],
+       [
+        "C",
+        "Cyber crime"
+       ],
+       [
+        "D",
+        "Cyber terrorism"
+       ],
+       [
+        "E",
+        "Cyber winter"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Cyber threats are commonly categorised as cyber warfare, cyber espionage, cyber crime and cyber terrorism; 'cyber winter' is not a category."
+     },
+     {
+      "n": 47,
+      "nta_n": 97,
+      "qid": "87827042077",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Underlying assumptions of Mercantilism include the following :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(A), (B), (E) Only",
+       "(B), (D), (E) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Humans are super natural"
+       ],
+       [
+        "B",
+        "Economics is superior to state interest"
+       ],
+       [
+        "C",
+        "International economy is conflictual"
+       ],
+       [
+        "D",
+        "Insecurity of anarchy breeds competition"
+       ],
+       [
+        "E",
+        "Economics is subordinate to state interest"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Mercantilism holds that the international economy is conflictual, that anarchy's insecurity breeds competition and that economics is subordinate to state interest."
+     },
+     {
+      "n": 48,
+      "nta_n": 98,
+      "qid": "87827042078",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Negative sanctions as instruments of economic statecraft against a target state include :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(B), (C), (D) Only",
+       "(C), (D), (E) Only",
+       "(A), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Grant of Most-Favoured Nations (MFN) status"
+       ],
+       [
+        "B",
+        "Freezing of assets"
+       ],
+       [
+        "C",
+        "Arms embargo"
+       ],
+       [
+        "D",
+        "Export/Import limits of selected technology"
+       ],
+       [
+        "E",
+        "Investment guarantees and tax breaks"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Freezing assets, arms embargoes and export/import limits are negative sanctions; MFN status, investment guarantees and tax breaks are positive inducements."
+     },
+     {
+      "n": 49,
+      "nta_n": 99,
+      "qid": "87827042079",
+      "section": "South Asia",
+      "q": "Pakistan Army and Raiders launched offensive in Jammu and Kashmir in October, 1947. These belonged to following tribes :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (C), (D), (E) Only",
+       "(A), (B), (D), (E) Only",
+       "(B), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Afridi"
+       ],
+       [
+        "B",
+        "Wazir"
+       ],
+       [
+        "C",
+        "Mahsud"
+       ],
+       [
+        "D",
+        "Swathi"
+       ],
+       [
+        "E",
+        "Sindhi"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The October 1947 raiders were Pashtun tribesmen from the NWFP, chiefly Afridis, Wazirs, Mahsuds and Swatis; Sindhis were not among them."
+     },
+     {
+      "n": 50,
+      "nta_n": 100,
+      "qid": "87827042080",
+      "section": "International History & Chronology",
+      "q": "The 'Four Power Treaty' on Berlin in 1971 included the following countries :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(B), (C), (D) Only",
+       "(A), (B), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Britain"
+       ],
+       [
+        "B",
+        "France"
+       ],
+       [
+        "C",
+        "China"
+       ],
+       [
+        "D",
+        "United States"
+       ],
+       [
+        "E",
+        "USSR"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "The 1971 Quadripartite Agreement on Berlin was signed by the four occupying powers: Britain, France, the United States and the USSR."
+     },
+     {
+      "n": 51,
+      "nta_n": 101,
+      "qid": "87827042081",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Types of enforcement of International Law include :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (B), (D), (E) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Vertical enforcement"
+       ],
+       [
+        "B",
+        "Horizontal enforcement"
+       ],
+       [
+        "C",
+        "Self interest"
+       ],
+       [
+        "D",
+        "Norms and ethics"
+       ],
+       [
+        "E",
+        "Climate change Mitigation"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "International law is enforced vertically (through institutions), horizontally (reciprocity/self-help), through states' self-interest and through norms and ethics; climate change mitigation is not an enforcement type."
+     },
+     {
+      "n": 52,
+      "nta_n": 102,
+      "qid": "87827042082",
+      "section": "Comparative Politics & Political Analysis",
+      "q": "Absolute monarchy under authoritarian rule exists in following countries.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (C), (E) Only",
+       "(A), (B), (D) Only",
+       "(A), (B), (E) Only",
+       "(B), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Kuwait"
+       ],
+       [
+        "B",
+        "Qatar"
+       ],
+       [
+        "C",
+        "Venezuela"
+       ],
+       [
+        "D",
+        "Denmark"
+       ],
+       [
+        "E",
+        "Saudi Arabia"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Kuwait, Qatar and Saudi Arabia are ruled by monarchs with near-absolute power; Venezuela is a republic and Denmark a constitutional monarchy."
+     },
+     {
+      "n": 53,
+      "nta_n": 103,
+      "qid": "87827042083",
+      "section": "International History & Chronology",
+      "q": "Following factors are associated with the end of the Cold War :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (E) Only",
+       "(A), (B), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Structural weakness of Soviet-style commission"
+       ],
+       [
+        "B",
+        "Impact of Gorbachev's reform process"
+       ],
+       [
+        "C",
+        "American policy and the 'Second' Cold War"
+       ],
+       [
+        "D",
+        "Disintegration of Iran"
+       ],
+       [
+        "E",
+        "Economic and Cultural globalization"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Heywood lists the structural weakness of Soviet-style communism, Gorbachev's reforms, US policy and the 'Second' Cold War, and economic and cultural globalization; Iran did not disintegrate."
+     },
+     {
+      "n": 54,
+      "nta_n": 104,
+      "qid": "87827042084",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Following Republics became independent countries after the disintegration of USSR in 1991.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (C), (D), (E) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Moldova"
+       ],
+       [
+        "B",
+        "Poland"
+       ],
+       [
+        "C",
+        "Belarus"
+       ],
+       [
+        "D",
+        "Lithuania"
+       ],
+       [
+        "E",
+        "Azerbaijan"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Moldova, Belarus, Lithuania and Azerbaijan were Soviet republics; Poland was an independent Warsaw Pact state, not part of the USSR."
+     },
+     {
+      "n": 55,
+      "nta_n": 105,
+      "qid": "87827042085",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "According to Mearsheimer's neorealist stability theory, conditions of stable bipolarity include :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Two Superpowers"
+       ],
+       [
+        "B",
+        "Several great powers"
+       ],
+       [
+        "C",
+        "Nuclear deterrence"
+       ],
+       [
+        "D",
+        "Europe during Cold War"
+       ],
+       [
+        "E",
+        "Conventional military rivalry"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "In 'Back to the Future' Mearsheimer explains Cold War Europe's stability by bipolarity of two superpowers and nuclear deterrence; several great powers would mean multipolarity."
+     },
+     {
+      "n": 56,
+      "nta_n": 106,
+      "qid": "87827042086",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "The policy prescriptions of 'Washington Consensus' include the following :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (D), (E) Only",
+       "(A), (C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Trade Liberalization"
+       ],
+       [
+        "B",
+        "Elimination of barriers to FDI"
+       ],
+       [
+        "C",
+        "Nationalization of state owned enterprises"
+       ],
+       [
+        "D",
+        "Enforcement of property rights"
+       ],
+       [
+        "E",
+        "Deregulation of the economy"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Williamson's Washington Consensus includes trade liberalization, removal of FDI barriers, secure property rights and deregulation; it prescribed privatization, not nationalization."
+     },
+     {
+      "n": 57,
+      "nta_n": 107,
+      "qid": "87827042087",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "'Asian Tigers' which experienced rapid economic growth were :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (E) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Hong Kong"
+       ],
+       [
+        "B",
+        "Taiwan"
+       ],
+       [
+        "C",
+        "Singapore"
+       ],
+       [
+        "D",
+        "The Philippines"
+       ],
+       [
+        "E",
+        "South Korea"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "The four Asian Tigers are Hong Kong, Taiwan, Singapore and South Korea."
+     },
+     {
+      "n": 58,
+      "nta_n": 108,
+      "qid": "87827042088",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Steps taken by India to strengthen cyber defensive capabilities include the following :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(A), (B), (D) Only",
+       "(B), (C), (D) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "National cyber security policy announced and is being implimented"
+       ],
+       [
+        "B",
+        "National cyber security coordinator appointed in 2015"
+       ],
+       [
+        "C",
+        "National criminal center established"
+       ],
+       [
+        "D",
+        "National Critical Information Infrastructure Protection center established"
+       ],
+       [
+        "E",
+        "Indian Social Response Team"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "India announced the National Cyber Security Policy (2013), appointed a National Cyber Security Coordinator (2015) and set up the NCIIPC; there is no 'National criminal center' or 'Indian Social Response Team' (it is CERT-In)."
+     },
+     {
+      "n": 59,
+      "nta_n": 109,
+      "qid": "87827042089",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "As per 2019 Chinese defense white paper, following national defense aims and objective were identified :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(B), (C), (D), (E) Only",
+       "(C), (D), (E) Only",
+       "(A), (B), (C), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "To safeguard national political security, the people security and social stability"
+       ],
+       [
+        "B",
+        "To oppose and contain 'Taiwan independence'"
+       ],
+       [
+        "C",
+        "To safeguard PRC's maritime rights and interests"
+       ],
+       [
+        "D",
+        "To join QUAD as a member"
+       ],
+       [
+        "E",
+        "To support sustainable development of China"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "China's 2019 white paper lists safeguarding political security and social stability, opposing 'Taiwan independence', safeguarding maritime rights and supporting sustainable development; joining QUAD is absurd for China."
+     },
+     {
+      "n": 60,
+      "nta_n": 110,
+      "qid": "87827042090",
+      "section": "IR Theories, Concepts & Approaches",
+      "q": "Which of the following Scholars are regarded as Neoclassical realist ?\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(A), (C), (D), (E) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Norrin M. Ripsman"
+       ],
+       [
+        "B",
+        "Jeffrey W. Taliferro"
+       ],
+       [
+        "C",
+        "Fareed Zakaria"
+       ],
+       [
+        "D",
+        "Steven E. Lobell"
+       ],
+       [
+        "E",
+        "Gideon Rose"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Gideon Rose coined 'neoclassical realism'; Zakaria is one of its exemplars and Ripsman, Taliaferro and Lobell systematised it, so all five are neoclassical realists."
+     },
+     {
+      "n": 61,
+      "nta_n": 111,
+      "qid": "87827042091",
+      "section": "Political Theory & Thought",
+      "q": "According to Kautilya, which principles should govern a country's foreign policy :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D) Only",
+       "(B), (C), (D), (E) Only",
+       "(A), (B), (D), (E) Only",
+       "(A), (B), (C), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "King shall develop his state"
+       ],
+       [
+        "B",
+        "Those who help are friends"
+       ],
+       [
+        "C",
+        "A prudent course shall always be adopted"
+       ],
+       [
+        "D",
+        "Non-violence is to be preferred in all circumstances"
+       ],
+       [
+        "E",
+        "King's behavior, in victory and in defeat, must be just"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Kautilya's realist foreign policy stresses developing one's own state, treating helpers as friends, prudence and just conduct in victory and defeat; he did not prescribe non-violence in all circumstances."
+     },
+     {
+      "n": 62,
+      "nta_n": 112,
+      "qid": "87827042092",
+      "section": "Southeast Asia & Indo-Pacific",
+      "q": "Founding members of the Association of South East Asian Nations (ASEAN) include :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (C), (D) Only",
+       "(A), (D), (E) Only",
+       "(B), (C), (D) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Myanmar"
+       ],
+       [
+        "B",
+        "Cambodia"
+       ],
+       [
+        "C",
+        "Indonesia"
+       ],
+       [
+        "D",
+        "The Philippines"
+       ],
+       [
+        "E",
+        "Singapore"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "ASEAN's 1967 founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand; Myanmar and Cambodia joined in 1997 and 1999."
+     },
+     {
+      "n": 63,
+      "nta_n": 113,
+      "qid": "87827042093",
+      "section": "Contemporary International Developments",
+      "q": "Identify following statements regarding new age technology :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(B), (C), (D) Only",
+       "(C), (D), (E) Only",
+       "(A), (B), (D) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "John McCarthy coined the term \"Artificial Intelligence\""
+       ],
+       [
+        "B",
+        "'Shakey' was first mobile robot which employed artificial intelligence"
+       ],
+       [
+        "C",
+        "Apple launched 'Siri', a speech-recognition and language processing software in 2011"
+       ],
+       [
+        "D",
+        "A super computer defeated chess champion Garry Kasparov in 1989"
+       ],
+       [
+        "E",
+        "Workfusion, a platform which assigns work to humans was launched in 2003"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "McCarthy coined 'Artificial Intelligence' (1955-56), Shakey was the first AI mobile robot and Siri launched in 2011; Deep Blue beat Kasparov in 1997 and WorkFusion dates from 2010-11."
+     },
+     {
+      "n": 64,
+      "nta_n": 114,
+      "qid": "87827042094",
+      "section": "International History & Chronology",
+      "q": "Identify correct agreements made at Potsdam Conference 1945 :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (D) Only",
+       "(A), (B), (C) Only",
+       "(B), (C), (D) Only",
+       "(B), (C), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "Division of Germany into four occupied zones"
+       ],
+       [
+        "B",
+        "To reestablished democracy in Germany"
+       ],
+       [
+        "C",
+        "Banning the Nazi party"
+       ],
+       [
+        "D",
+        "To more Finland frontier eastwards"
+       ],
+       [
+        "E",
+        "Germany to pay zero reparations"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Potsdam agreed on four occupation zones, democratisation of Germany and banning the Nazi party; it moved Poland's (not Finland's) frontier westwards and imposed reparations."
+     },
+     {
+      "n": 65,
+      "nta_n": 115,
+      "qid": "87827042095",
+      "section": "Americas",
+      "q": "Identify correct statements about Woodrow Wilson.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C) Only",
+       "(A), (D), (E) Only",
+       "(B), (C), (D) Only",
+       "(C), (D), (E) Only"
+      ],
+      "items": [
+       [
+        "A",
+        "US President 1913-25"
+       ],
+       [
+        "B",
+        "Served as President of Princeton University"
+       ],
+       [
+        "C",
+        "Worked as Governor of New Jersy"
+       ],
+       [
+        "D",
+        "Stipulated Fourteen Points Principle"
+       ],
+       [
+        "E",
+        "Cherished the idea of containment diplomacy"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Wilson was President of Princeton, Governor of New Jersey and author of the Fourteen Points; he was US President 1913-21 (not 1913-25), and containment was a Cold War (Kennan) idea."
+     },
+     {
+      "n": 66,
+      "nta_n": 116,
+      "qid": "87827042096",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-III, C-II, D-IV",
+       "A-IV, B-II, C-III, D-I",
+       "A-II, B-IV, C-I, D-III",
+       "A-III, B-I, C-IV, D-II"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Book)"
+       ],
+       "left": [
+        "Jack Snyder",
+        "Renu Srivastava",
+        "Ian Taylor",
+        "Denny Roy"
+       ],
+       "right": [
+        "India's Role in Africa",
+        "The Soviet Strategic Culture : Implications for Limited Nuclear Operations",
+        "China's Foreign Relations",
+        "India and the Non aligned Summits : Belgrade to Jakarta"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Jack Snyder - The Soviet Strategic Culture; Renu Srivastava - India and the Non aligned Summits; Ian Taylor - India's Role in Africa; Denny Roy - China's Foreign Relations."
+     },
+     {
+      "n": 67,
+      "nta_n": 117,
+      "qid": "87827042097",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III",
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Policy)",
+        "List-II (Leader)"
+       ],
+       "left": [
+        "Look East Policy",
+        "Act East Policy",
+        "Non Aligned Policy",
+        "SAARC"
+       ],
+       "right": [
+        "Narendra Modi",
+        "P. V. Narshinga Rao",
+        "General Zia-ur Rahman",
+        "Pandit Jawaharlal Nehru"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Look East - P.V. Narasimha Rao (1991); Act East - Narendra Modi (2014); Non-Alignment - Nehru; SAARC - proposed by Bangladesh's General Zia-ur Rahman."
+     },
+     {
+      "n": 68,
+      "nta_n": 118,
+      "qid": "87827042098",
+      "section": "International History & Chronology",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-IV, C-I, D-III",
+       "A-IV, B-II, C-III, D-I",
+       "A-III, B-I, C-IV, D-II",
+       "A-I, B-III, C-II, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Event)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Truman Doctrine announced",
+        "Soviet Invasion of Hungry",
+        "Berlin wall is erected",
+        "Communist China joins the UN"
+       ],
+       "right": [
+        "1956",
+        "1971",
+        "1947",
+        "1961"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Truman Doctrine 1947, Soviet invasion of Hungary 1956, Berlin Wall 1961, Communist China joins the UN 1971."
+     },
+     {
+      "n": 69,
+      "nta_n": 119,
+      "qid": "87827042099",
+      "section": "International History & Chronology",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-II, C-I, D-IV",
+       "A-II, B-III, C-IV, D-I",
+       "A-I, B-IV, C-III, D-II",
+       "A-IV, B-I, C-II, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Event)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Gulf war",
+        "Establishment of European Union",
+        "Rwandan Genocide",
+        "Kosovo war"
+       ],
+       "right": [
+        "1993",
+        "1994",
+        "1999",
+        "1991"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Gulf War 1991, European Union established (Maastricht in force) 1993, Rwandan genocide 1994, Kosovo war 1999."
+     },
+     {
+      "n": 70,
+      "nta_n": 120,
+      "qid": "87827042100",
+      "section": "Thinkers, Books & Authors",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-I, B-III, C-IV, D-II",
+       "A-III, B-I, C-II, D-IV",
+       "A-II, B-IV, C-I, D-III",
+       "A-IV, B-II, C-III, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Author)",
+        "List-II (Book)"
+       ],
+       "left": [
+        "Niccolo Machiavelli",
+        "Hans Morgenthau",
+        "Kenneth Waltz",
+        "Karl Marx"
+       ],
+       "right": [
+        "In Defence of the National Interest",
+        "Man, the state, and war",
+        "The Prince",
+        "Communist Manifesto"
+       ]
+      },
+      "answer": 1,
+      "explanation": "Machiavelli - The Prince; Morgenthau - In Defence of the National Interest; Waltz - Man, the State and War; Marx - Communist Manifesto."
+     },
+     {
+      "n": 71,
+      "nta_n": 121,
+      "qid": "87827042101",
+      "section": "Contemporary International Developments",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I",
+       "A-I, B-II, C-III, D-IV",
+       "A-II, B-I, C-IV, D-III"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Leader)",
+        "List-II (Country)"
+       ],
+       "left": [
+        "Arif Alvi",
+        "Enamuel Macron",
+        "Giorgia Meloni",
+        "Abiy Ahmed"
+       ],
+       "right": [
+        "France",
+        "Pakistan",
+        "Ethopia",
+        "Italy"
+       ]
+      },
+      "answer": 3,
+      "explanation": "Arif Alvi - Pakistan; Emmanuel Macron - France; Giorgia Meloni - Italy; Abiy Ahmed - Ethiopia."
+     },
+     {
+      "n": 72,
+      "nta_n": 122,
+      "qid": "87827042102",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-IV, C-III, D-II",
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Treaty)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Partial Test Ban Treaty",
+        "Outer Space Treaty",
+        "Antarctic Treaty",
+        "Strategic Offensive Reduction Treaty"
+       ],
+       "right": [
+        "1967",
+        "1963",
+        "2002",
+        "1959"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Partial Test Ban Treaty 1963, Outer Space Treaty 1967, Antarctic Treaty 1959, Strategic Offensive Reductions Treaty (Moscow Treaty) 2002."
+     },
+     {
+      "n": 73,
+      "nta_n": 123,
+      "qid": "87827042103",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (International Human Rights Documents)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Convention relating to the status of Refugees",
+        "Declaration on Torture",
+        "Convention on the Rights of the Child",
+        "Charter of Fundamental Rights of the European Union"
+       ],
+       "right": [
+        "1975",
+        "1954",
+        "2000",
+        "1990"
+       ]
+      },
+      "answer": 2,
+      "explanation": "Refugee Convention 1954 (entry into force; adopted 1951), Declaration on Torture 1975, Convention on the Rights of the Child 1990 (in force), EU Charter of Fundamental Rights 2000."
+     },
+     {
+      "n": 74,
+      "nta_n": 124,
+      "qid": "87827042104",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I",
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-III, D-IV"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Regional organisation)",
+        "List-II (Year of Establishment)"
+       ],
+       "left": [
+        "ASEAN",
+        "European Union",
+        "SAARC",
+        "BIMSTEC"
+       ],
+       "right": [
+        "1993",
+        "1967",
+        "1997",
+        "1985"
+       ]
+      },
+      "answer": 2,
+      "explanation": "ASEAN 1967, European Union 1993, SAARC 1985, BIMSTEC 1997."
+     },
+     {
+      "n": 75,
+      "nta_n": 125,
+      "qid": "87827042105",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Match List - I with List - II.\nChoose the correct answer from the options given below :",
+      "options": [
+       "A-II, B-I, C-IV, D-III",
+       "A-I, B-II, C-III, D-IV",
+       "A-III, B-IV, C-I, D-II",
+       "A-IV, B-III, C-II, D-I"
+      ],
+      "lists": {
+       "heads": [
+        "List-I (Humanitarian Intervention)",
+        "List-II (Year)"
+       ],
+       "left": [
+        "Somalia",
+        "Haiti",
+        "East Timor",
+        "Sierra Leone"
+       ],
+       "right": [
+        "1994",
+        "1992",
+        "2000",
+        "1999"
+       ]
+      },
+      "answer": 0,
+      "explanation": "Somalia 1992 (UNITAF), Haiti 1994, East Timor 1999 (INTERFET), Sierra Leone 2000 (British intervention)."
+     },
+     {
+      "n": 76,
+      "nta_n": 126,
+      "qid": "87827042106",
+      "section": "Indian Government & Politics",
+      "q": "Arrange the following Indian Prime Ministers in Chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B), (D), (E), (A), (C)",
+       "(D), (B), (C), (E), (A)",
+       "(B), (E), (D), (C), (A)",
+       "(B), (D), (E), (C), (A)"
+      ],
+      "items": [
+       [
+        "A",
+        "Dr. Manmohan Singh"
+       ],
+       [
+        "B",
+        "Lal Bahadur Shastri"
+       ],
+       [
+        "C",
+        "H. D. Devegowda"
+       ],
+       [
+        "D",
+        "Morarji Desai"
+       ],
+       [
+        "E",
+        "Chandra Shekhar"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Shastri 1964, Morarji Desai 1977, Chandra Shekhar 1990, Deve Gowda 1996, Manmohan Singh 2004."
+     },
+     {
+      "n": 77,
+      "nta_n": 127,
+      "qid": "87827042107",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Arrange the following Defense Ministers of India in chronological order.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B), (A), (D), (E), (C)",
+       "(B), (A), (D), (C), (E)",
+       "(B), (D), (A), (C), (E)",
+       "(D), (B), (E), (C), (A)"
+      ],
+      "items": [
+       [
+        "A",
+        "Jagjivan Ram"
+       ],
+       [
+        "B",
+        "Krishna Menon"
+       ],
+       [
+        "C",
+        "Jaswant Singh"
+       ],
+       [
+        "D",
+        "Mulayam Singh Yadav"
+       ],
+       [
+        "E",
+        "Manohar Parikar"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Krishna Menon 1957, Jagjivan Ram 1970/1977, Mulayam Singh Yadav 1996, Jaswant Singh 2000-01, Manohar Parrikar 2014."
+     },
+     {
+      "n": 78,
+      "nta_n": 128,
+      "qid": "87827042108",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Arrange following Nuclear arms central agreements in chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (C), (B), (D), (E)",
+       "(A), (B), (C), (D), (E)",
+       "(A), (C), (D), (B), (E)",
+       "(A), (D), (B), (E), (C)"
+      ],
+      "items": [
+       [
+        "A",
+        "Nuclear Non-Proliferation Treaty"
+       ],
+       [
+        "B",
+        "Strategic Arms Limitation Treaty"
+       ],
+       [
+        "C",
+        "Intermediate Nuclear Force Treaty"
+       ],
+       [
+        "D",
+        "Strategic Arms Reduction Treaty"
+       ],
+       [
+        "E",
+        "Comprehensive Test Ban Treaty"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "NPT 1968, SALT I 1972, INF Treaty 1987, START I 1991, CTBT 1996."
+     },
+     {
+      "n": 79,
+      "nta_n": 129,
+      "qid": "87827042109",
+      "section": "International History & Chronology",
+      "q": "Arrange the post Cold War events in chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B), (A), (C), (E), (D)",
+       "(A), (B), (E), (C), (D)",
+       "(A), (B), (C), (D), (E)",
+       "(B), (A), (D), (E), (C)"
+      ],
+      "items": [
+       [
+        "A",
+        "Civil war breaks out in Yugoslavia"
+       ],
+       [
+        "B",
+        "Taliban-1 seizes power in Afghanistan"
+       ],
+       [
+        "C",
+        "Kosovo war"
+       ],
+       [
+        "D",
+        "Russia invades Georgia"
+       ],
+       [
+        "E",
+        "Mumbai terror attack"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Yugoslav civil war 1991, Taliban takes Kabul 1996, Kosovo war 1998-99, Russia invades Georgia August 2008, Mumbai attack November 2008."
+     },
+     {
+      "n": 80,
+      "nta_n": 130,
+      "qid": "87827042110",
+      "section": "India's Foreign Policy & Bilateral Relations",
+      "q": "Arrange the following foreign ministers of India in chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (C), (B), (D), (E)",
+       "(A), (C), (B), (E), (D)",
+       "(C), (A), (D), (B), (E)",
+       "(B), (A), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Sardar Swarn Singh"
+       ],
+       [
+        "B",
+        "N.D. Tewari"
+       ],
+       [
+        "C",
+        "Atal Bihari Vajpayee"
+       ],
+       [
+        "D",
+        "Jaswant Singh"
+       ],
+       [
+        "E",
+        "Sushma Swaraj"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Swaran Singh (1964-66, 1970-74), Vajpayee 1977-79, N.D. Tiwari 1986-87/1988-89, Jaswant Singh 1998-2002, Sushma Swaraj 2014-19."
+     },
+     {
+      "n": 81,
+      "nta_n": 131,
+      "qid": "87827042111",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Arrange the national defense budget expenditure in descending order as given in Annual Report on military, security developments on China, 2021 presented to US Congress :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(B), (A), (C), (E), (D)",
+       "(A), (B), (C), (D), (E)",
+       "(A), (B), (D), (C), (E)",
+       "(B), (C), (A), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "United States of America"
+       ],
+       [
+        "B",
+        "China"
+       ],
+       [
+        "C",
+        "Russia"
+       ],
+       [
+        "D",
+        "India"
+       ],
+       [
+        "E",
+        "Japan"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "The key follows the DoD 2021 China report's comparison, which ranks defence budgets as United States, China, Russia, India, Japan."
+     },
+     {
+      "n": 82,
+      "nta_n": 132,
+      "qid": "87827042112",
+      "section": "International History & Chronology",
+      "q": "Arrange the Cold War events in chronological order.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (D), (C), (E)",
+       "(B), (A), (D), (E), (C)",
+       "(B), (A), (E), (D), (C)",
+       "(A), (B), (C), (D), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Marshall plan announced"
+       ],
+       [
+        "B",
+        "Soviet atomic Bomb explosion"
+       ],
+       [
+        "C",
+        "Yuri Gagarin first person in space"
+       ],
+       [
+        "D",
+        "Apollo II lands on the moon"
+       ],
+       [
+        "E",
+        "Gorvachev becomes soviet leader"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Marshall Plan 1947, Soviet atomic bomb 1949, Gagarin 1961, Apollo 11 1969, Gorbachev becomes leader 1985."
+     },
+     {
+      "n": 83,
+      "nta_n": 133,
+      "qid": "87827042113",
+      "section": "International History & Chronology",
+      "q": "Arrange the following events in chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D), (E)",
+       "(A), (B), (D), (C), (E)",
+       "(B), (A), (D), (E), (C)",
+       "(B), (D), (A), (C), (E)"
+      ],
+      "items": [
+       [
+        "A",
+        "Russia-Japan war"
+       ],
+       [
+        "B",
+        "Treaty of Versailles"
+       ],
+       [
+        "C",
+        "Mussolini seizes power in Italy"
+       ],
+       [
+        "D",
+        "Munich Agreement"
+       ],
+       [
+        "E",
+        "Battle of Stalingrad"
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Russo-Japanese war 1904-05, Treaty of Versailles 1919, Mussolini 1922, Munich Agreement 1938, Stalingrad 1942-43."
+     },
+     {
+      "n": 84,
+      "nta_n": 134,
+      "qid": "87827042114",
+      "section": "Europe, Russia & Former Soviet Region",
+      "q": "Arrange the following historical facts about the European Union in chronological order :\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (C), (D), (E)",
+       "(A), (C), (B), (E), (D)",
+       "(B), (D), (C), (E), (A)",
+       "(B), (C), (D), (E), (A)"
+      ],
+      "items": [
+       [
+        "A",
+        "10 new states join the EU, bringing its membership to 25 countries"
+       ],
+       [
+        "B",
+        "Denmark, Ireland and the UK join the EC"
+       ],
+       [
+        "C",
+        "Greece joins the EC"
+       ],
+       [
+        "D",
+        "Portugal and Spain join the EC"
+       ],
+       [
+        "E",
+        "Austria, Finland and Sweden join the EU"
+       ]
+      ],
+      "answer": 3,
+      "explanation": "Denmark, Ireland, UK 1973; Greece 1981; Portugal and Spain 1986; Austria, Finland, Sweden 1995; ten new states 2004."
+     },
+     {
+      "n": 85,
+      "nta_n": 135,
+      "qid": "87827042115",
+      "section": "UN, International Organisations & Global Governance",
+      "q": "Arrange the following Secretary Generals of the United Nations in chronological order.\nChoose the correct answer from the options given below :",
+      "options": [
+       "(A), (B), (E), (C), (D)",
+       "(A), (B), (C), (E), (D)",
+       "(B), (A), (D), (E), (C)",
+       "(B), (D), (A), (E), (C)"
+      ],
+      "items": [
+       [
+        "A",
+        "Dag Hammarskjold"
+       ],
+       [
+        "B",
+        "U Thant"
+       ],
+       [
+        "C",
+        "Kurt Waldheim"
+       ],
+       [
+        "D",
+        "Kofi Annan"
+       ],
+       [
+        "E",
+        "Boutros Boutros Ghali"
+       ]
+      ],
+      "answer": 1,
+      "explanation": "Hammarskjold 1953, U Thant 1961, Waldheim 1972, Boutros-Ghali 1992, Kofi Annan 1997."
+     },
+     {
+      "n": 86,
+      "nta_n": 136,
+      "qid": "87827042116",
+      "section": "International History & Chronology",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "The first Opium War (1839-1842) marked a momentous bench mark event in reshaping of East Asian International relations in the nineteenth century. It marked the beginning of the end of the tribute system in China."
+       ],
+       [
+        "Reason (R)",
+        "The crushing defeat of China (opium war) in its first military confrontation with the West failed to modify the Sinocentric image of out landish barbarians. But in addition, the British resorted to use of force. Contradictory policy of China led to western powers using gunboats and which led to rise of gunboat diplomacy during 1842-1856. It ended tribute system in China."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The First Opium War began the dismantling of China's tribute system, and the Reason describes how defeat, British force and gunboat diplomacy ended that system, so R explains A."
+     },
+     {
+      "n": 87,
+      "nta_n": 137,
+      "qid": "87827042117",
+      "section": "Political Theory & Thought",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "Saptang theory propounded by Kautilya relates to seven elements or constituents of a state."
+       ],
+       [
+        "Reason (R)",
+        "Seven Elements that constitute a state are the king (Raja), minister (Amatya), territory of the state along with population (Janipada), fortified towns and cities (Durg) treasury (Kosha), the forces (Sena) and the allies(Friends). This is called Saptang theory."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Kautilya's Saptanga theory names seven limbs of the state, and the Reason lists them (Swami, Amatya, Janapada, Durga, Kosha, Danda/Sena, Mitra), explaining the Assertion."
+     },
+     {
+      "n": 88,
+      "nta_n": 138,
+      "qid": "87827042118",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+       "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+       "(A) is correct but (R) is not correct",
+       "(A) is not correct but (R) is correct"
+      ],
+      "items": [
+       [
+        "Assertion (A)",
+        "People trafficking involves movement of persons based on deception and coercion, with the purpose of exploiting them, usually through their sale into sexual or other forms of slavery"
+       ],
+       [
+        "Reason (R)",
+        "People trafficking involves movement of only woman based on willing cooperation to enable them develop additional sources of income"
+       ]
+      ],
+      "answer": 2,
+      "explanation": "Trafficking is the movement of persons through deception or coercion for exploitation (A correct); it is neither limited to women nor based on willing cooperation (R incorrect)."
+     },
+     {
+      "n": 89,
+      "nta_n": 139,
+      "qid": "87827042119",
+      "section": "Indian Government & Politics",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are correct",
+       "Both Statement I and Statement II are incorrect",
+       "Statement I is correct but Statement II is incorrect",
+       "Statement I is incorrect but Statement II is correct"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Indian Foreign Secretary, KPS Menon wrote, \"when the British left India, the unity even of divided India was in danger. There were 560 princely states in India. It was open to them to accede to India, to accede to Pakistan, or to remain independent. This looked as if India was going to be Balkanised. This danger was averted by firm handling by a man of iron, Sardar Vallabh Bhai Patel\"."
+       ],
+       [
+        "Statement II",
+        "In a meeting with Mountbatten on 01 April 1946, Gandhi appealed to dismiss the existing cabinet and call on Jinnah to appoint an all-muslim administration. In May 1946, Jinnah stated \"India stands on the Brink of Civil war\"."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "The official key treats both as correct: Menon credited Patel with averting Balkanisation of the princely states, and Gandhi did propose to Mountbatten that Jinnah be invited to form the government amid warnings of civil war."
+     },
+     {
+      "n": 90,
+      "nta_n": 140,
+      "qid": "87827042120",
+      "section": "Political Theory & Thought",
+      "q": "Given below are two statements :\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+       "Both Statement I and Statement II are correct",
+       "Both Statement I and Statement II are incorrect",
+       "Statement I is correct but Statement II is incorrect",
+       "Statement I is incorrect but Statement II is correct"
+      ],
+      "items": [
+       [
+        "Statement I",
+        "Chhatrapati Shivaji Maharaj captured Torna, Jawali, and Jinji forts."
+       ],
+       [
+        "Statement II",
+        "Early Mavals who joined Chhatrapati Shivaji Maharaj were Yesaji Kank, Baji Pasalkar and Tanaji Malsure."
+       ]
+      ],
+      "answer": 0,
+      "explanation": "Shivaji captured Torna (1646), Javali (1656) and Jinji (1677), and his early Maval companions included Yesaji Kank, Baji Pasalkar and Tanaji Malusare; both statements are correct."
+     },
+     {
+      "n": 91,
+      "nta_n": 141,
+      "qid": "87827042122",
+      "section": "Political Theory & Thought",
+      "q": "Which one of the following is the world's oldest treaties on the economic administration of the state?",
+      "options": [
+       "The moral and political thought of Mahatma Gandhi by Raghvan Iyer",
+       "Arthashastra by Kautilya",
+       "War and political Theory by Brian Orend",
+       "The Art of war by Sun Tzu"
+      ],
+      "group": "k1",
+      "answer": 1,
+      "explanation": "The passage calls the Arthashastra one of the world's oldest treatises on the economic administration of a state."
+     },
+     {
+      "n": 92,
+      "nta_n": 142,
+      "qid": "87827042123",
+      "section": "Political Theory & Thought",
+      "q": "Which one of the following is not an economic activity ?",
+      "options": [
+       "Agriculture",
+       "Cattle Rearing",
+       "Trade",
+       "Waging war"
+      ],
+      "group": "k1",
+      "answer": 3,
+      "explanation": "The passage names agriculture, cattle rearing and trade as the three economic activities; waging war is not one."
+     },
+     {
+      "n": 93,
+      "nta_n": 143,
+      "qid": "87827042124",
+      "section": "Political Theory & Thought",
+      "q": "Economic activity was used to generate resources. Which of the following was not part of the resources mentioned in the Kautilyan Economy?",
+      "options": [
+       "Grains",
+       "Cattle",
+       "Rivers",
+       "Gold"
+      ],
+      "group": "k1",
+      "answer": 2,
+      "explanation": "Resources listed are grains, cattle, gold, forest produce and labour; rivers are not mentioned."
+     },
+     {
+      "n": 94,
+      "nta_n": 144,
+      "qid": "87827042125",
+      "section": "Political Theory & Thought",
+      "q": "Which one of the following was not the wealth of the state ?",
+      "options": [
+       "The treasury",
+       "The commodity warehouse",
+       "The Granary",
+       "Villager's Produce"
+      ],
+      "group": "k1",
+      "answer": 3,
+      "explanation": "State wealth was the surplus in the treasury, commodity warehouse, granary, forest-produce store and ordnance depots, not villagers' produce."
+     },
+     {
+      "n": 95,
+      "nta_n": 145,
+      "qid": "87827042126",
+      "section": "Political Theory & Thought",
+      "q": "Wealth alone enabled creation of :",
+      "options": [
+       "Less wealth",
+       "More wealth",
+       "Unknown treasury",
+       "Known treasury"
+      ],
+      "group": "k1",
+      "answer": 1,
+      "explanation": "The passage states: 'Wealth alone enabled the creation of more wealth.'"
+     },
+     {
+      "n": 96,
+      "nta_n": 146,
+      "qid": "87827042128",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which of the following is not a benefit of transitioning to 'Cloud' ?",
+      "options": [
+       "Cost",
+       "Flexibility",
+       "Scalability",
+       "Technical disability"
+      ],
+      "group": "c1",
+      "answer": 3,
+      "explanation": "The passage lists cost, flexibility, scalability and agility as benefits; technical disability is not a benefit."
+     },
+     {
+      "n": 97,
+      "nta_n": 147,
+      "qid": "87827042129",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Cloud technology is not a great opportunity for :",
+      "options": [
+       "Users",
+       "Passive population",
+       "Service providers organisation",
+       "Technology provider organisation"
+      ],
+      "group": "c1",
+      "answer": 1,
+      "explanation": "The passage calls cloud an opportunity for users, service and technology provider organisations, not for a passive population."
+     },
+     {
+      "n": 98,
+      "nta_n": 148,
+      "qid": "87827042130",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Which one of the following is not a major challenge to cloud technology ?",
+      "options": [
+       "Restriction on the global data flows",
+       "Jurisdictional issues",
+       "Stringent investigation regulation",
+       "Power play between the weak powers"
+      ],
+      "group": "c1",
+      "answer": 3,
+      "explanation": "Data-flow restrictions, jurisdiction and stringent investigation/surveillance regulations are named challenges; power play between weak powers is not."
+     },
+     {
+      "n": 99,
+      "nta_n": 149,
+      "qid": "87827042131",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Countries that gave legal rights to Law Enforcement Agencies could :",
+      "options": [
+       "Access data",
+       "Misuse personal information",
+       "Express concerns over security",
+       "Privacy of sensitive business information"
+      ],
+      "group": "c1",
+      "answer": 1,
+      "explanation": "The official key gives 'Misuse personal information', reading the passage's link between law-enforcement access rights and concerns over the security and privacy of personal information; the passage literally says these rights are for accessing data."
+     },
+     {
+      "n": 100,
+      "nta_n": 150,
+      "qid": "87827042132",
+      "section": "Strategic Studies, Conflict & Security",
+      "q": "Full potential of Cloud Technology can only be realised if :",
+      "options": [
+       "The challenges are addressed",
+       "Policy measures followed",
+       "Policy measures are violated",
+       "Legislation is followed"
+      ],
+      "group": "c1",
+      "answer": 2,
+      "explanation": "The official key gives option 3, although the passage says the full potential is realised only if the challenges are addressed through policy measures, contracts, legislation and diplomacy (option 1); the key appears to be an NTA error."
+     }
+    ]
+   }
+  }
  }
 ];

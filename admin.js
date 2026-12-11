@@ -7,7 +7,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const pct = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
   const MODE = { full: "Full test", paper1: "Paper I", paper2: "Paper II" };
-  const dayLabel = id => (id || "").replace(/^day(\d+)$/, "Day $1");
+  const dayLabel = id => (id || "").replace(/^day(\d+)$/, "Day $1").replace(/^pyq-(\d{4})-(\d{2})-(\d{2})$/, (m, y, mo, d) => `PYQ ${+d} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+mo - 1]} ${y}`);
   let key = sessionStorage.getItem("netprep.admin") || "", rows = [], filt = { q: "", day: "all" };
 
   async function api(params, opts = {}) {

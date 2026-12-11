@@ -36,7 +36,7 @@ module.exports = async (req, res) => {
   const m = b && b.meta, html = b && b.html;
   if (!m || typeof html !== "string") return res.status(400).json({ error: "Missing report." });
   if (html.length > MAX_HTML || !/^<!doctype html>/i.test(html) || !/NETPrep/.test(html)) return res.status(400).json({ error: "Invalid report." });
-  if (!/^day\d{1,2}$/.test(m.testId || "") || !/^(full|paper1|paper2)$/.test(m.mode || "") || !/^a\d{10,16}$/.test(m.aid || "")
+  if (!/^(day\d{1,2}|pyq-\d{4}-\d{2}-\d{2})$/.test(m.testId || "") || !/^(full|paper1|paper2)$/.test(m.mode || "") || !/^a\d{10,16}$/.test(m.aid || "")
       || !Number.isInteger(m.marks) || !Number.isInteger(m.max) || m.marks < 0 || m.max <= 0 || m.marks > m.max || m.max > 300) {
     return res.status(400).json({ error: "Invalid details." });
   }

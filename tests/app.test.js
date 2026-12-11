@@ -612,3 +612,53 @@ test("teacher copy: every submission is queued with its full report, sent, and k
   assert.match(t3.$(".share-note").textContent, /shared with your teacher/);
   t.stop(); t2.stop(); t3.stop();
 });
+
+test("previous-year papers: listed separately, source shown, answers = official NTA key (dropped / two-answer rules)", async () => {
+  const t = boot();
+  const pyqs = t.w.TESTS.filter(x => x.kind === "pyq");
+  if (!pyqs.length) { t.stop(); return; }
+  assert.equal(t.$$(".pyq-card").length, pyqs.length);
+  // every PYQ answer matches the official key file exactly
+  for (const p of pyqs) {
+    const key = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "pyq", `${p.id}.key.json`), "utf8")).key;
+    const qs = [...p.papers.paper1.questions, ...p.papers.paper2.questions];
+    assert.equal(qs.length, 150, p.id);
+    assert.deepEqual(qs.map(q => q.nta_n), [...Array(150).keys()].map(i => i + 1), `${p.id} keeps NTA order`);
+    for (const q of qs) {
+      const k = key[q.qid];
+      assert.ok(k, `${p.id} Q${q.nta_n} in key`);
+      if (k === "D") assert.equal(q.dropped, true);
+      else assert.deepEqual([q.answer, ...(q.accept || [])].map(x => x + 1).join(","), k, `${p.id} Q${q.nta_n}`);
+    }
+  }
+  // start one: the source is shown before starting
+  const p = pyqs[0];
+  t.$("#nm").value = "PYQ Taker";
+  t.click(`[data-act=start][data-mode=full][data-test=${p.id}]`);
+  assert.match(t.$(".pyq-source").textContent, new RegExp(p.exam.exam));
+  t.click("[data-act=begin]");
+  // answer: dropped → pick any wrong option (still counts); two-answer → pick the alternate; others → wrong
+  let expected = 0;
+  for (const id of ["paper1", "paper2"]) {
+    const P = t.w.PAPERS[id];
+    for (let i = 0; i < P.questions.length; i++) {
+      t.click(`[data-act=goto][data-i="${i}"]`);
+      const q = t.shown().q;
+      if (q.dropped) { t.pick((q.answer + 1) % 4); expected++; }
+      else if (q.accept) { t.pick(q.accept[0]); expected++; }
+      else if (i % 2 === 0) { t.pick(q.answer); expected++; }
+      else t.pick((q.answer + 1) % 4);
+    }
+    t.click("[data-act=ask-submit]"); t.click("[data-act=submit]");
+    if (id === "paper1") t.click("[data-act=begin]");
+  }
+  assert.equal(+t.$(".ring b").textContent, expected * 2);
+  assert.match(t.$(".result-hero .badge").textContent, new RegExp(p.exam.exam));
+  // the report names the real exam and the official key, and shows NTA Question IDs
+  let blob = null; t.w.URL.createObjectURL = b => { blob = b; return "blob:x"; }; t.w.URL.revokeObjectURL = () => {};
+  t.w.HTMLAnchorElement.prototype.click = function () {};
+  t.click(".report-cta [data-act=report]");
+  const html = await new Promise(res => { const r = new t.w.FileReader(); r.onload = () => res(r.result); r.readAsText(blob); });
+  assert.match(html, /Real previous-year paper/); assert.match(html, /official final answer key/); assert.match(html, /NTA Question ID \d+/);
+  t.stop();
+});
