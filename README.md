@@ -22,6 +22,21 @@ Every day has:
 
 It is a plain static site (HTML/CSS/JS) with no build step and no server.
 
+## Previous-year papers (real exams)
+Five real UGC-NET Politics incl. IR (090) papers, transcribed **verbatim**, with NTA's wording, option order and question order unchanged. Each carries its NTA Question IDs, and answers come **only** from NTA's official final answer keys:
+
+| Paper | Exam held | Official final key |
+|---|---|---|
+| UGC-NET December 2025 cycle | 3 Jan 2026, Shift 1 | [NTA PDF](https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/20260204406398176.pdf) |
+| UGC-NET June 2025 | 27 Jun 2025, Shift 2 | [NTA PDF](https://ugcnet.nta.ac.in/images/UGC_JUNE_2025_FINALKEY/090.pdf) |
+| UGC-NET December 2024 cycle | 16 Jan 2025, Shift 2 | [NTA PDF](https://ugcnet.nta.ac.in/images/KEY_PDF/090.PDF) |
+| UGC-NET June 2024 cycle (re-exam) | 3 Sep 2024, Shift 1 | [NTA combined key, p. 95](https://ugcnet.nta.ac.in/images/91183668c5ad0679b66b542ceacd97f0893231eac9c21287ecd5b3b10512dd70.pdf) |
+| UGC-NET December 2023 | 19 Dec 2023, Shift 2 | [NTA combined key, p. 97](https://ugcnet.nta.ac.in/images/final-answer-key.pdf) |
+
+- Sources: `tools/pyq_YYYY_MM_DD.py` (transcriptions), `data/pyq/pyq-*.key.json` (official keys), `data/pyq/pyq-*.review.json` (questions where an independent solve differs from the official key; the key is always used).
+- NTA rules are applied: a dropped question ("D") gives marks to anyone who attempted it, and where two options were accepted, both count.
+- Transcription workflow: `tools/ocr_pdf.swift` (Apple Vision OCR), `tools/render_pages.swift` (page images for checking), and `tools/PYQ_SPEC.md`.
+
 ## After the test: report, tutor and past attempts
 - **Download full report:** a self-contained HTML file (works offline; Print → Save as PDF). It covers scores, area-by-area and question-type analysis, a ranked practice plan with the questions to revisit, time analysis, every mistake with the correct answer and explanation, skipped and correct questions, progress, and the passages and tables.
 - **Past attempts:** every submitted attempt is saved on the device (last 25). On the home page, **View** reopens it and **⬇ Report** downloads its report again.

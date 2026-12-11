@@ -49,9 +49,17 @@ for day in days:
         print(f"\n{P['title']}")
         check(len(qs) == (50 if pid == "paper1" else 100), f"{len(qs)} questions")
         check([q["n"] for q in qs] == list(range(1, len(qs) + 1)), "numbering 1..N")
-        counts = [sum(q["section"] == a for q in qs) for a, _ in bp]
-        check(counts == BP.EXPECTED[pid], f"blueprint area counts {counts}")
-        check(all(len(q["options"]) == 4 and len({" ".join(o.lower().split()) for o in q["options"]}) == 4 for q in qs), "4 distinct options each")
+        if day.startswith("pyq-"):
+            import pyqformat as PF
+            allowed = PF.PAPER1_AREAS if pid == "paper1" else PF.PAPER2_AREAS
+            check(all(q["section"] in allowed for q in qs), "real paper: every question tagged with a known area")
+            check([q["nta_n"] for q in qs] == list(range(1, 51) if pid == "paper1" else range(51, 151)), "real paper: NTA question order kept")
+        else:
+            counts = [sum(q["section"] == a for q in qs) for a, _ in bp]
+            check(counts == BP.EXPECTED[pid], f"blueprint area counts {counts}")
+        dup_ok = [q for q in qs if len({" ".join(o.lower().split()) for o in q["options"]}) < 4]
+        check(all(len(q["options"]) == 4 for q in qs) and all(day.startswith("pyq-") and (q.get("accept") or q.get("dropped")) for q in dup_ok),
+              "4 distinct options each" + (f" (NTA printed duplicate options in Q{[q['nta_n'] for q in dup_ok]}, handled by its key)" if dup_ok else ""))
         check(all(0 <= q["answer"] <= 3 for q in qs), "valid answer index")
         check(all(len(q["explanation"]) > 15 for q in qs), "every question explained")
         dup = [k for k, v in Counter(norm(text(q)) + "|" + "|".join(q["options"]) for q in qs).items() if v > 1]
@@ -63,7 +71,11 @@ for day in days:
                 L = q["lists"]; n = len(L["left"])
                 ok = len(L["right"]) == n and all(re.fullmatch(r"([A-D]-(I|II|III|IV), ){%d}[A-D]-(I|II|III|IV)" % (n - 1), o) for o in q["options"])
                 ok = ok and all(sorted(x.split("-")[1] for x in o.split(", ")) == sorted(["I", "II", "III", "IV"][:n]) for o in q["options"])
-                if not ok: check(False, f"match Q{q['n']} codes malformed")
+                if not ok:
+                    if day.startswith("pyq-") and not re.fullmatch(r"([A-D]-(I|II|III|IV), ){%d}[A-D]-(I|II|III|IV)" % (n - 1), q["options"][q["answer"]]) is None:
+                        print(f"  INFO  {day} Q{q['nta_n']}: NTA printed a malformed code in a wrong option (kept verbatim)")
+                    else:
+                        check(False, f"{day} match Q{q.get('nta_n', q['n'])} codes malformed")
         check(True, f"formats: " + str(dict(Counter('match' if q.get('lists') else 'statements' if q.get('items') else 'passage/table' if q.get('group') else 'single' for q in qs))))
 
 print("\n" + "=" * 78 + "\n3. DAY 2 ANSWERS RECOMPUTED FROM DATA\n" + "=" * 78)
