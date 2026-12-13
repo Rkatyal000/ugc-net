@@ -13,8 +13,8 @@ Hard days use NTA formats: match List-I/List-II with coded options, multi-statem
 Every day has:
 
 
-- **Paper I** (General Paper on Teaching & Research Aptitude): 50 questions, **1 hour**
-- **Paper II** (Code 90, Political Science incl. International Relations): 100 questions, **2 hours**
+- **Paper I** (General Paper on Teaching & Research Aptitude): 50 questions, **90 minutes**
+- **Paper II** (Code 90, Political Science incl. International Relations): 100 questions, **90 minutes** (180 minutes in total; set in `tools/build_tests.py` → `PAPER_MINUTES`)
 - 2 marks per question, no negative marking, **auto-submit when time runs out**
 - Result page with the total score, section-wise strengths and weaknesses, time per question, revision tips, and a review of every answer with its explanation
 - **Questions and options are shuffled on every attempt**, so a retake is a fresh test

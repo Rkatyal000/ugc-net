@@ -131,6 +131,9 @@
       ? `<details class="passage"><summary>${g.table ? "Show the data table" : "Show the passage"}</summary><div class="passage-title">${esc(g.title)}</div>${body}</details>`
       : `<div class="passage"><div class="passage-title">${esc(g.title)}</div>${body}</div>`;
   }
+  // durations come from the data (90 min per paper); these format them for display
+  const P1MIN = TESTS[0].papers.paper1.minutes, P2MIN = TESTS[0].papers.paper2.minutes, TOTALMIN = P1MIN + P2MIN;
+  function fmtMin(m) { return m % 60 === 0 ? `${m / 60} hr${m > 60 ? "s" : ""}` : `${m} min`; }
   function isRight(q, a) { return a !== undefined && (a === q.answer || (q.accept || []).includes(a) || !!q.dropped); }
   function isKey(q, orig) { return orig === q.answer || (q.accept || []).includes(orig); }
   function sectionsOf(paper) {
@@ -319,7 +322,7 @@
           <div class="hero-stats">
             <div><b>150</b><span>Questions</span></div>
             <div><b>300</b><span>Marks</span></div>
-            <div><b>3 hrs</b><span>Duration</span></div>
+            <div><b>${fmtMin(TOTALMIN)}</b><span>Duration</span></div>
             <div><b>0</b><span>Negative marking</span></div>
           </div>
         </div>
@@ -335,10 +338,10 @@
             <p class="muted small">Enter your name. It appears on your result.</p>
             <label class="field" for="nm">Your name</label>
             <input id="nm" class="text" placeholder="e.g. Priya Sharma" maxlength="60" autocomplete="name" value="${esc((h[0] && h[0].name) || "")}" />
-            <button class="btn primary lg block" data-act="start" data-mode="full" data-test="${latest.id}">${ICON.play} Start ${esc(latest.label)} full test · 3 hrs</button>
+            <button class="btn primary lg block" data-act="start" data-mode="full" data-test="${latest.id}">${ICON.play} Start ${esc(latest.label)} full test · ${fmtMin(TOTALMIN)}</button>
             <div class="split">
-              <button class="btn soft" data-act="start" data-mode="paper1" data-test="${latest.id}">Paper I · 1 hr</button>
-              <button class="btn soft" data-act="start" data-mode="paper2" data-test="${latest.id}">Paper II · 2 hrs</button>
+              <button class="btn soft" data-act="start" data-mode="paper1" data-test="${latest.id}">Paper I · ${fmtMin(P1MIN)}</button>
+              <button class="btn soft" data-act="start" data-mode="paper2" data-test="${latest.id}">Paper II · ${fmtMin(P2MIN)}</button>
             </div>
             <p class="small muted center" style="margin:10px 0 0">Earlier days are listed below.</p>
             <p class="share-note">ⓘ When you submit, your name, answers and full report are shared with your teacher.</p>
@@ -350,7 +353,7 @@
 
     <main class="wrap stack">
       <section>
-        <div class="sec-title"><h2>Daily test series</h2><p class="muted">${DAILY.length} full-length papers, all open now. Each day has Paper I (50 questions, 1 hr) and Paper II (100 questions, 2 hrs).</p></div>
+        <div class="sec-title"><h2>Daily test series</h2><p class="muted">${DAILY.length} full-length papers, all open now. Each day has Paper I (50 questions, ${fmtMin(P1MIN)}) and Paper II (100 questions, ${fmtMin(P2MIN)}).</p></div>
         <div class="day-list">
           ${open.map(t => {
             const rel = relDay(t.date), mine = h.filter(r => (r.testId || "day1") === t.id);
@@ -370,7 +373,7 @@
               <div class="chips">${sectionsOf(p).map(sx => `<span class="chip">${esc(sx)} <b>${p.questions.filter(q => q.section === sx).length}</b></span>`).join("")}</div>`; }).join("")}
             </details>
             ${inProgress ? "" : `<div class="day-actions">
-              <button class="btn ${rel === "Today" ? "primary" : ""}" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full test · 3 hrs</button>
+              <button class="btn ${rel === "Today" ? "primary" : ""}" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full test · ${fmtMin(TOTALMIN)}</button>
               <button class="btn soft" data-act="start" data-mode="paper1" data-test="${t.id}">Paper I</button>
               <button class="btn soft" data-act="start" data-mode="paper2" data-test="${t.id}">Paper II</button>
             </div>`}
@@ -402,7 +405,7 @@
               <div class="chips">${sectionsOf(p).map(sx => `<span class="chip">${esc(sx)} <b>${p.questions.filter(q => q.section === sx).length}</b></span>`).join("")}</div>`; }).join("")}
             </details>
             ${inProgress ? "" : `<div class="day-actions">
-              <button class="btn" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full paper · 3 hrs</button>
+              <button class="btn" data-act="start" data-mode="full" data-test="${t.id}">${ICON.play} Full paper · ${fmtMin(TOTALMIN)}</button>
               <button class="btn soft" data-act="start" data-mode="paper1" data-test="${t.id}">Paper I</button>
               <button class="btn soft" data-act="start" data-mode="paper2" data-test="${t.id}">Paper II</button>
             </div>`}
@@ -413,7 +416,7 @@
       <section>
         <div class="sec-title"><h2>How it works</h2></div>
         <div class="steps">
-          <div class="step"><span class="step-ico">${ICON.clock}</span><h4>Timed like the real exam</h4><p>Paper I gets 1 hour and Paper II gets 2 hours. You get warnings at 10 minutes and at 1 minute left, and the paper submits automatically at zero.</p></div>
+          <div class="step"><span class="step-ico">${ICON.clock}</span><h4>Timed like the real exam</h4><p>Paper I gets ${P1MIN} minutes and Paper II gets ${P2MIN} minutes (${TOTALMIN} in all). You get warnings at 10 minutes and at 1 minute left, and the paper submits automatically at zero.</p></div>
           <div class="step"><span class="step-ico">${ICON.flag}</span><h4>Mark &amp; revisit</h4><p>The question palette shows what you've answered, skipped and marked for review. Answers are saved as you go, even if the page is refreshed.</p></div>
           <div class="step"><span class="step-ico">${ICON.chart}</span><h4>Know where to improve</h4><p>See your score for every section, your strong and weak areas, time per question, and a review of every answer with its explanation.</p></div>
         </div>
@@ -481,7 +484,7 @@
     const between = session.phase === "between";
     const prev = between ? scorePaper(session.order[session.idx - 1]) : null;
     const stepper = session.order.length > 1 ? `<div class="stepper">${session.order.map((id, i) => `
-      <div class="stp ${i < session.idx ? "done" : i === session.idx ? "now" : ""}"><span>${i < session.idx ? "✓" : i + 1}</span>${esc(PAPERS[id].title)} · ${PAPERS[id].minutes / 60} hr${PAPERS[id].minutes > 60 ? "s" : ""}</div>`).join('<i class="stp-line"></i>')}
+      <div class="stp ${i < session.idx ? "done" : i === session.idx ? "now" : ""}"><span>${i < session.idx ? "✓" : i + 1}</span>${esc(PAPERS[id].title)} · ${fmtMin(PAPERS[id].minutes)}</div>`).join('<i class="stp-line"></i>')}
       <i class="stp-line"></i><div class="stp"><span>★</span>Result</div></div>` : "";
     app.innerHTML = `
     ${navbar(`<span class="small muted">${esc(session.name)}</span>`)}
