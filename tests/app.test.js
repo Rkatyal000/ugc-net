@@ -67,8 +67,8 @@ test("question bank is complete and well-formed", () => {
   const { paper1, paper2 } = w.PAPERS;
   assert.equal(paper1.questions.length, 50);
   assert.equal(paper2.questions.length, 100);
-  assert.equal(paper1.minutes, 60);
-  assert.equal(paper2.minutes, 120);
+  assert.equal(paper1.minutes, 90);
+  assert.equal(paper2.minutes, 90);
   for (const P of [paper1, paper2]) {
     P.questions.forEach((q, i) => {
       assert.equal(q.n, i + 1);
@@ -173,7 +173,7 @@ test("refresh mid-exam keeps answers, position, shuffle and the running clock", 
   assert.deepEqual(after.papers.paper1.answers, before.papers.paper1.answers);
   assert.equal(t2.$(".qno-big").textContent, "Q6");
   assert.equal(after.papers.paper1.endsAt, before.papers.paper1.endsAt);
-  assert.ok(t2.$("#timer-txt").textContent.startsWith("59:") || t2.$("#timer-txt").textContent === "1:00:00");
+  assert.match(t2.$("#timer-txt").textContent, /^(1:30:00|1:29:\d\d)$/);
   t.stop(); t2.stop();
 });
 
@@ -378,7 +378,9 @@ test("Day 1 is exactly the frozen paper; every day is a different paper; hard da
   const frozen = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "day1.json"), "utf8"));
   const byId = Object.fromEntries(w.TESTS.map(t => [t.id, t]));
   assert.equal(byId.day1.date, "2026-12-04"); assert.equal(byId.day2.date, "2026-12-05");
-  assert.deepEqual(JSON.parse(JSON.stringify(byId.day1.papers)), frozen, "Day 1 must be byte-for-byte the frozen bank");
+  // questions are byte-for-byte the frozen bank; only the (central) paper timing may differ
+  const strip = ps => Object.fromEntries(Object.entries(JSON.parse(JSON.stringify(ps))).map(([k, v]) => [k, { ...v, minutes: undefined }]));
+  assert.deepEqual(strip(byId.day1.papers), strip(frozen), "Day 1 questions must be byte-for-byte the frozen bank");
   // newest first, one day apart
   w.TESTS.slice(0, -1).forEach((t, i) => { if (i + 1 < w.TESTS.length - 1) assert.ok(t.date > w.TESTS[i + 1].date); });
   const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -660,5 +662,19 @@ test("previous-year papers: listed separately, source shown, answers = official 
   t.click(".report-cta [data-act=report]");
   const html = await new Promise(res => { const r = new t.w.FileReader(); r.onload = () => res(r.result); r.readAsText(blob); });
   assert.match(html, /Real previous-year paper/); assert.match(html, /official final answer key/); assert.match(html, /NTA Question ID \d+/);
+  t.stop();
+});
+
+
+test("timing: every paper is 90 minutes (180 in all) and the screens say so", () => {
+  const t = boot();
+  for (const x of t.w.TESTS) { assert.equal(x.papers.paper1.minutes, 90, x.id); assert.equal(x.papers.paper2.minutes, 90, x.id); }
+  assert.match(t.$(".hero-panel").textContent, /Paper I · 90 min/);
+  assert.match(t.$(".hero-panel").textContent, /Paper II · 90 min/);
+  assert.match(t.$(".hero-stats").textContent, /3 hrs/);
+  t.start("paper1");
+  const st = t.state().papers.paper1;
+  assert.equal(st.endsAt - st.startedAt, 90 * 60 * 1000);
+  assert.match(t.$("#timer-txt").textContent, /^(1:30:00|1:29:5\d)$/);
   t.stop();
 });

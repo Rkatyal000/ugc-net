@@ -12,7 +12,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -1056,7 +1056,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -3138,7 +3138,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -4225,7 +4225,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -6365,7 +6365,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -7422,7 +7422,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -9532,7 +9532,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -10578,7 +10578,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -12756,7 +12756,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -13843,7 +13843,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -15959,7 +15959,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -17039,7 +17039,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -19157,7 +19157,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -20230,7 +20230,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -22364,7 +22364,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -23403,7 +23403,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "irp": {
@@ -25470,7 +25470,7 @@ window.TESTS = [
     "mock": "Fresh Full Practice Mock",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "reading": {
@@ -26239,7 +26239,7 @@ window.TESTS = [
     "mock": "Fresh Full Practice Mock",
     "title": "Paper II",
     "subtitle": "Code 90 — Political Science incl. International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {},
     "questions": [
@@ -27668,7 +27668,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g1": {
@@ -28924,7 +28924,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Politics including International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g3": {
@@ -31483,7 +31483,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "books": {
@@ -32772,7 +32772,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Politics including International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "sindoor": {
@@ -35221,7 +35221,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g1": {
@@ -36390,7 +36390,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Politics including International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g3": {
@@ -38896,7 +38896,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g1": {
@@ -39923,7 +39923,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Politics including International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g3": {
@@ -42515,7 +42515,7 @@ window.TESTS = [
     "id": "paper1",
     "title": "Paper I",
     "subtitle": "General Paper on Teaching & Research Aptitude",
-    "minutes": 60,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "g1": {
@@ -43726,7 +43726,7 @@ window.TESTS = [
     "id": "paper2",
     "title": "Paper II",
     "subtitle": "Code 90 — Politics including International Relations",
-    "minutes": 120,
+    "minutes": 90,
     "marksPerQ": 2,
     "groups": {
      "k1": {
