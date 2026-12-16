@@ -153,7 +153,7 @@
     const papers = {};
     order.forEach(id => {
       const perm = {};
-      PAPERS[id].questions.forEach(q => { perm[q.n] = shuffledIdx(rand); });
+      PAPERS[id].questions.forEach(q => { perm[q.n] = q.fixed ? [0, 1, 2, 3] : shuffledIdx(rand); });   // "all of the above"-type options keep NTA's order
       const order = shuffleBlocks(PAPERS[id].questions, rand);
       papers[id] = { status: "pending", answers: {}, marked: {}, visited: {}, time: {}, cur: 0, perm, order };
     });
@@ -386,8 +386,10 @@
       ${PYQS.length ? `<section>
         <div class="sec-title"><h2>Previous-year papers <span class="badge" style="vertical-align:middle">Real exams</span></h2>
         <p class="muted">The actual UGC-NET Politics incl. IR (090) papers exactly as set by NTA: same questions, same order, same topic mix. Answers are from NTA's official final answer key.</p></div>
+        ${[...new Set(PYQS.map(t => t.date.slice(0, 4)))].sort().reverse().map(yr => `
+        <div class="pyq-year"><span>${yr}</span><i></i><em>${PYQS.filter(t => t.date.startsWith(yr)).length} paper${PYQS.filter(t => t.date.startsWith(yr)).length > 1 ? "s" : ""}</em></div>
         <div class="day-list">
-          ${PYQS.map(t => {
+          ${PYQS.filter(t => t.date.startsWith(yr)).map(t => {
             const mine = h.filter(r => r.testId === t.id), top = mine.length ? Math.max(...mine.map(r => pct(r.marks, r.max))) : null;
             const d = new Date(t.date + "T00:00:00");
             return `
@@ -410,7 +412,7 @@
               <button class="btn soft" data-act="start" data-mode="paper2" data-test="${t.id}">Paper II</button>
             </div>`}
           </article>`; }).join("")}
-        </div>
+        </div>`).join("")}
       </section>` : ""}
 
       <section>

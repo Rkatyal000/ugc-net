@@ -50,7 +50,8 @@ tests.append({"id": "day1", "day": 1, "date": "2026-12-04", "label": "Day 1", "l
               "blurb": "Fresh Full Practice Mock aligned to the syllabus blueprint.", "papers": day1})
 
 # ---- real previous-year papers (tools/pyq_YYYY_MM_DD.py + data/pyq/pyq-YYYY-MM-DD.key.json) ----
-import datetime, glob
+import datetime, glob, re
+ORDER_DEP = re.compile(r"\b(all|none|both|neither)\b[^.]*\b(above|below|these|those|of them|options?)\b|^\s*(both|neither)\b|\b(1|2|3|A|B|C) (and|&) (2|3|4|B|C|D)\b(?!.*only)", re.I)
 def pyq_paper(mod, pid, key, review):
     P = getattr(mod, "P1" if pid == "paper1" else "P2")
     qs = sorted(P.qs, key=lambda q: q["nta_n"])
@@ -60,14 +61,24 @@ def pyq_paper(mod, pid, key, review):
     for i, q in enumerate(qs, 1):
         k = key.get(q["qid"])
         assert k, f"{mod.__name__} Q{q['nta_n']}: Question Id {q['qid']} not in the official key"
-        d = {"n": i, "nta_n": q["nta_n"], "qid": q["qid"], "section": q["section"], "q": q["q"], "options": q["options"]}
-        for f in ("items", "lists", "group"):
+        opts = [re.sub(r"\b([A-E])\s*-\s*([IVX]+)\b", r"\1-\2", o) if re.fullmatch(r"[\sA-E\-IVX,()]+", o) else o for o in q["options"]]
+        d = {"n": i, "nta_n": q["nta_n"], "qid": q["qid"], "section": q["section"], "q": q["q"], "options": opts}
+        # options that refer to other options ("All of the above", "None of these", "Both 1 and 2") keep NTA's order
+        if any(ORDER_DEP.search(o) for o in opts): d["fixed"] = True
+        for f in ("items", "lists", "group", "option_ids"):
             if q.get(f): d[f] = q[f]
+        if k.startswith("opt:"):                     # key gives the correct OPTION ID → map to its position
+            assert q.get("option_ids"), f"{mod.__name__} Q{q['nta_n']}: key uses option IDs but the question has no option_ids"
+            assert k[4:] in q["option_ids"], f"{mod.__name__} Q{q['nta_n']}: correct option ID {k[4:]} not among {q['option_ids']}"
+            k = str(q["option_ids"].index(k[4:]) + 1)
         if k == "D":
             d["answer"], d["dropped"] = q["mine"] - 1, True
         else:
             opts = [int(x) - 1 for x in k.split(",")]
             d["answer"] = opts[0]
+            # NTA sometimes printed the keyed option twice: a student cannot tell identical texts apart, so accept both
+            same = [j for j in range(4) if j not in opts and " ".join(d["options"][j].lower().split()) == " ".join(d["options"][opts[0]].lower().split())]
+            opts = opts + same
             if len(opts) > 1: d["accept"] = opts[1:]
             if q["mine"] - 1 not in opts:
                 review.append({"nta_n": q["nta_n"], "qid": q["qid"], "official": k, "solver": q["mine"], "q": q["q"][:120]})

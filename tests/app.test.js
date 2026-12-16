@@ -627,10 +627,17 @@ test("previous-year papers: listed separately, source shown, answers = official 
     assert.equal(qs.length, 150, p.id);
     assert.deepEqual(qs.map(q => q.nta_n), [...Array(150).keys()].map(i => i + 1), `${p.id} keeps NTA order`);
     for (const q of qs) {
-      const k = key[q.qid];
+      let k = key[q.qid];
+      if (k && k.startsWith("opt:")) { assert.ok(q.option_ids && q.option_ids.includes(k.slice(4)), `${p.id} Q${q.nta_n} option id`); k = String(q.option_ids.indexOf(k.slice(4)) + 1); }
       assert.ok(k, `${p.id} Q${q.nta_n} in key`);
       if (k === "D") assert.equal(q.dropped, true);
-      else assert.deepEqual([q.answer, ...(q.accept || [])].map(x => x + 1).join(","), k, `${p.id} Q${q.nta_n}`);
+      else {
+        // official options must all be accepted; any extra accepted option must be printed identically to a keyed one
+        const acc = [q.answer, ...(q.accept || [])].map(x => x + 1), off = k.split(",").map(Number);
+        assert.deepEqual(acc.slice(0, off.length).sort(), off.slice().sort(), `${p.id} Q${q.nta_n}`);
+        const norm = s => s.toLowerCase().replace(/\s+/g, " ").trim();
+        for (const x of acc.slice(off.length)) assert.equal(norm(q.options[x - 1]), norm(q.options[off[0] - 1]), `${p.id} Q${q.nta_n} extra`);
+      }
     }
   }
   // start one: the source is shown before starting
