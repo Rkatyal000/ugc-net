@@ -58,13 +58,14 @@ for day in days:
             counts = [sum(q["section"] == a for q in qs) for a, _ in bp]
             check(counts == BP.EXPECTED[pid], f"blueprint area counts {counts}")
         dup_ok = [q for q in qs if len({" ".join(o.lower().split()) for o in q["options"]}) < 4]
-        check(all(len(q["options"]) == 4 for q in qs) and all(day.startswith("pyq-") and (q.get("accept") or q.get("dropped")) for q in dup_ok),
+        key_dup = lambda q: sum(" ".join(o.lower().split()) == " ".join(q["options"][q["answer"]].lower().split()) for o in q["options"]) > 1
+        check(all(len(q["options"]) == 4 for q in qs) and all(day.startswith("pyq-") and (q.get("dropped") or not key_dup(q) or q.get("accept")) for q in dup_ok),
               "4 distinct options each" + (f" (NTA printed duplicate options in Q{[q['nta_n'] for q in dup_ok]}, handled by its key)" if dup_ok else ""))
         check(all(0 <= q["answer"] <= 3 for q in qs), "valid answer index")
         check(all(len(q["explanation"]) > 15 for q in qs), "every question explained")
         dup = [k for k, v in Counter(norm(text(q)) + "|" + "|".join(q["options"]) for q in qs).items() if v > 1]
         check(not dup, "no duplicate questions")
-        bad = [q["n"] for q in qs if re.search(r"\b(all|none|both) of the (above|options)\b|option \(?[1-4]\)?\b", " ".join(q["options"]), re.I)]
+        bad = [q["n"] for q in qs if not q.get("fixed") and re.search(r"\b(all|none|both|neither)\b[^.]*\b(above|below|these|options?)\b|option \(?[1-4]\)?\b", " ".join(q["options"]), re.I)]
         check(not bad, "options are shuffle-safe" + (f" {bad}" if bad else ""))
         for q in qs:
             if q.get("lists"):

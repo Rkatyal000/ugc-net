@@ -65,3 +65,15 @@ print('ids in key', sum(q['qid'] in k for q in qs)); \
 print('mine != key:', [(q['nta_n'], q['mine'], k[q['qid']]) for q in qs if k.get(q['qid']) not in ('D',) and str(q['mine']) not in k[q['qid']].split(',')])"
 ```
 Expect `50 100`, `nums True`, `ids in key 150`. Report the disagreement list in your final message with a one-line reason each.
+
+## Option-ID keys (Dec 2022 cycle papers)
+Some official keys give the correct **option ID** instead of 1–4 (the key JSON then has values like `"opt:7815"`). For those
+papers pass `option_ids=["7813","7814","7815","7816"]` (the NTA option IDs printed with options 1–4, from the page image —
+OCR often garbles them) to every `P.q(...)` call. The build maps the key's option ID to the option's position and fails if it is
+not one of the four.
+
+## Other paper layouts
+- "Test Date / Test Slot / SI. No. / QBID" response-style PDFs: the QBID is the Question Id; SI. No. is the question number.
+- "PREVIEW QUESTION BANK" HTML exports: each question row starts with its number and the client question id (e.g. `101 90051`);
+  that id is the Question Id used by the key.
+- Letter keys (A–D) are already converted to 1–4 in the key JSON.

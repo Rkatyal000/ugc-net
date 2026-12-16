@@ -23,7 +23,7 @@ Every day has:
 It is a plain static site (HTML/CSS/JS) with no build step and no server.
 
 ## Previous-year papers (real exams)
-Five real UGC-NET Politics incl. IR (090) papers, transcribed **verbatim**, with NTA's wording, option order and question order unchanged. Each carries its NTA Question IDs, and answers come **only** from NTA's official final answer keys:
+Nine real UGC-NET Politics incl. IR (090) papers (2022–2026, grouped by year on the site), transcribed **verbatim**, with NTA's wording, option order and question order unchanged. Each carries its NTA Question IDs, and answers come **only** from NTA's official final answer keys:
 
 | Paper | Exam held | Official final key |
 |---|---|---|
@@ -32,8 +32,13 @@ Five real UGC-NET Politics incl. IR (090) papers, transcribed **verbatim**, with
 | UGC-NET December 2024 cycle | 16 Jan 2025, Shift 2 | [NTA PDF](https://ugcnet.nta.ac.in/images/KEY_PDF/090.PDF) |
 | UGC-NET June 2024 cycle (re-exam) | 3 Sep 2024, Shift 1 | [NTA combined key, p. 95](https://ugcnet.nta.ac.in/images/91183668c5ad0679b66b542ceacd97f0893231eac9c21287ecd5b3b10512dd70.pdf) |
 | UGC-NET December 2023 | 19 Dec 2023, Shift 2 | [NTA combined key, p. 97](https://ugcnet.nta.ac.in/images/final-answer-key.pdf) |
+| UGC-NET December 2023 | 13 Dec 2023, Shift 2 | [NTA combined key, p. 75](https://ugcnet.nta.ac.in/images/final-answer-key.pdf) |
+| UGC-NET June 2023 | 22 Jun 2023, Shift 2 | [NTA combined key, p. 79](https://nta.ac.in/Download/Notice/Notice_20230725163955.pdf) |
+| UGC-NET December 2022 cycle | 21 Feb 2023, Shift 2 | [NTA combined key, p. 96](https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2023/04/2023041340.pdf) (correct *option IDs*) |
+| UGC-NET December 2021 & June 2022 (merged) | 9 Jul 2022, Shift 1 | [NTA combined key, p. 21](https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2022/11/2022110662.pdf) (letters A–D) |
 
 - Sources: `tools/pyq_YYYY_MM_DD.py` (transcriptions), `data/pyq/pyq-*.key.json` (official keys), `data/pyq/pyq-*.review.json` (questions where an independent solve differs from the official key; the key is always used).
+- Questions whose options refer to other options ("All of the above", Statement I/II, Assertion–Reason) keep NTA's option order; other options are shuffled. Where NTA printed the keyed option twice, both copies are accepted.
 - NTA rules are applied: a dropped question ("D") gives marks to anyone who attempted it, and where two options were accepted, both count.
 - Transcription workflow: `tools/ocr_pdf.swift` (Apple Vision OCR), `tools/render_pages.swift` (page images for checking), and `tools/PYQ_SPEC.md`.
 

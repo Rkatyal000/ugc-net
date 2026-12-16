@@ -23,7 +23,7 @@ class PYQPaper:
         self.areas = PAPER1_AREAS if paper == "paper1" else PAPER2_AREAS
         self.qs = []
 
-    def q(self, n, qid, area, text, options, mine, expl, items=None, lists=None, group=None):
+    def q(self, n, qid, area, text, options, mine, expl, items=None, lists=None, group=None, option_ids=None):
         """n = NTA question number (1–150), qid = NTA Question Id (string of digits),
         options = the 4 option texts in NTA's order (option 1 first), mine = your own answer 1–4,
         expl = 1–3 sentences explaining the OFFICIAL answer (fill after comparing with the key)."""
@@ -37,4 +37,7 @@ class PYQPaper:
         if items: d["items"] = [[k, t] for k, t in items]
         if lists: d["lists"] = lists
         if group: d["group"] = group
+        if option_ids:   # NTA option IDs in option order (needed when the key gives the correct OPTION ID, e.g. Dec 2022 cycle)
+            assert len(option_ids) == 4 and all(str(x).isdigit() for x in option_ids), f"Q{n}: option_ids must be 4 digit strings"
+            d["option_ids"] = [str(x) for x in option_ids]
         self.qs.append(d)
